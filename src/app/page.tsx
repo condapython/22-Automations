@@ -34,8 +34,8 @@ export default function Home() {
             ROBOT ARM AI TRAINING: WELDING · PAINTING
           </span>
         </div>
-        <div className="flex items-center gap-4">
-          <span className="text-accent font-semibold">PILOT UNITS AVAILABLE</span>
+        <div className="flex items-center gap-4 pl-4 shrink-0">
+          <span className="hidden lg:inline text-accent font-semibold">PILOT UNITS AVAILABLE</span>
           <Link href="/products/sensing-unit" className="text-white hover:text-primary transition-colors underline underline-offset-2">
             Inspect IndusEye RS3 →
           </Link>
@@ -52,11 +52,7 @@ export default function Home() {
       <section className="pt-24 pb-20 px-6 relative overflow-hidden min-h-[90vh] flex items-center">
         {/* Background Video */}
         <HeroVideoBackground
-          videoSources={[
-            "https://cdn.pixabay.com/video/2022/12/11/142737-777617847_large.mp4",
-            "https://cdn.pixabay.com/video/2021/08/31/87503-593720115_large.mp4",
-            "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4"
-          ]}
+          videoSources={[]}
           className="-z-20 opacity-30"
         />
 
@@ -75,7 +71,7 @@ export default function Home() {
                 Precise Identification, Autonomous Flow
               </div>
 
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold hero-text-shadow tracking-tight leading-[1.05]">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold hero-text-shadow tracking-tight leading-[1.1]">
                 <span className="block text-gradient drop-shadow-lg">Industrial Radar Sensing.</span>
                 <span className="block text-white drop-shadow-lg">AI-Trained Robot Arms.</span>
               </h1>
@@ -91,13 +87,13 @@ export default function Home() {
 
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-2">
-                <Link href="/products/sensing-unit">
-                  <Button size="lg" className="text-sm font-mono uppercase tracking-wider px-8 py-6 glow-effect animate-pulse-glow backdrop-blur-md gap-2 font-bold bg-primary text-black hover:brightness-110 shadow-[0_0_25px_rgba(0,255,255,0.4)]">
+                <Link href="/products/sensing-unit" className="w-full sm:w-auto">
+                  <Button size="lg" className="w-full sm:w-auto text-sm font-mono uppercase tracking-wider px-6 min-h-11 py-2.5 glow-effect animate-pulse-glow backdrop-blur-md gap-2 font-bold bg-primary text-black hover:brightness-110 shadow-[0_0_25px_rgba(0,255,255,0.4)]">
                     Request a 30-Day Pilot Unit <ArrowRight className="w-4 h-4" />
                   </Button>
                 </Link>
-                <a href="#ai-training">
-                  <Button size="lg" variant="outline" className="text-sm font-mono uppercase tracking-wider px-8 py-6 glass-effect backdrop-blur-md border-border/80 hover:border-accent text-white font-medium gap-2">
+                <a href="#ai-training" className="w-full sm:w-auto">
+                  <Button size="lg" variant="outline" className="w-full sm:w-auto text-sm font-mono uppercase tracking-wider px-6 min-h-11 py-2.5 glass-effect backdrop-blur-md border-border/80 hover:border-accent text-white font-medium gap-2">
                     <Bot className="w-4 h-4 text-accent" /> Explore Robot AI Training
                   </Button>
                 </a>
@@ -169,13 +165,13 @@ export default function Home() {
                 </div>
 
                 <div className="flex flex-wrap gap-4 pt-2">
-                  <Link href="/products/sensing-unit">
-                    <Button className="font-mono text-xs uppercase tracking-wider gap-2 px-6 py-5 bg-primary text-black font-bold hover:brightness-110">
+                  <Link href="/products/sensing-unit" className="w-full sm:w-auto">
+                    <Button className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider gap-2 px-5 min-h-10 py-2 bg-primary text-black font-bold hover:brightness-110">
                       Request 30-Day Pilot Unit <ArrowRight className="w-4 h-4" />
                     </Button>
                   </Link>
-                  <Link href="/contact">
-                    <Button variant="outline" className="font-mono text-xs uppercase tracking-wider border-border/80 hover:border-primary/50 text-white px-6 py-5">
+                  <Link href="/contact" className="w-full sm:w-auto">
+                    <Button variant="outline" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider border-border/80 hover:border-primary/50 text-white px-5 min-h-10 py-2">
                       Schedule Tech Consultation
                     </Button>
                   </Link>
@@ -314,8 +310,8 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">
-              <Link href="/contact">
-                <Button className="font-mono text-xs uppercase tracking-wider gap-2 px-6 py-5 bg-accent text-white font-bold hover:brightness-110 shadow-[0_0_20px_rgba(255,100,255,0.3)]">
+              <Link href="/contact" className="w-full sm:w-auto">
+                <Button className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider gap-2 px-5 min-h-10 py-2 bg-accent text-white font-bold hover:brightness-110 shadow-[0_0_20px_rgba(255,100,255,0.3)]">
                   Train My Robot Cell <ArrowRight className="w-4 h-4" />
                 </Button>
               </Link>
@@ -403,8 +399,8 @@ export default function Home() {
           </div>
 
           <div className="flex justify-center">
-            <Link href="/contact">
-              <Button variant="outline" className="font-mono text-xs uppercase tracking-wider gap-2 px-6 py-5 border-emerald-500/50 hover:border-emerald-400 text-white">
+            <Link href="/contact" className="w-full sm:w-auto">
+              <Button variant="outline" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider gap-2 px-5 min-h-10 py-2 border-emerald-500/50 hover:border-emerald-400 text-white">
                 Book a Plant Assessment <ArrowRight className="w-4 h-4" />
               </Button>
             </Link>
@@ -592,13 +588,13 @@ export default function Home() {
               Schedule an enterprise consultation with our Ontario engineering team or request an IndusEye RS3 pilot unit for your facility.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
-              <Link href="/products/sensing-unit">
-                <Button size="lg" className="font-mono text-xs uppercase tracking-wider px-8 py-6 glow-effect bg-primary text-black font-bold">
+              <Link href="/products/sensing-unit" className="w-full sm:w-auto">
+                <Button size="lg" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider px-6 min-h-11 py-2.5 glow-effect bg-primary text-black font-bold">
                   Request a 30-Day Pilot Unit
                 </Button>
               </Link>
-              <Link href="/contact">
-                <Button size="lg" variant="outline" className="font-mono text-xs uppercase tracking-wider px-8 py-6 border-border hover:border-primary text-white">
+              <Link href="/contact" className="w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider px-6 min-h-11 py-2.5 border-border hover:border-primary text-white">
                   Speak With an Engineer
                 </Button>
               </Link>

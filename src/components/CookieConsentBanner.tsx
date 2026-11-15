@@ -207,7 +207,7 @@ export default function CookieConsentBanner() {
           <summary className="cursor-pointer list-none flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors select-none">
             <span className="flex items-center gap-1.5">
               <Sliders className="w-3.5 h-3.5 text-primary" />
-              <span>Configure Cookie Categories &amp; Inspect Visitor Info</span>
+              <span><span className="sm:hidden">Cookie Settings</span><span className="hidden sm:inline">Configure Cookie Categories &amp; Inspect Visitor Info</span></span>
             </span>
             <span className="text-[10px] text-primary group-open:rotate-180 transition-transform">▼</span>
           </summary>

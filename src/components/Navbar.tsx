@@ -40,7 +40,7 @@ export default function Navbar() {
       highlightVariant: 'accent'
     },
     { label: 'Predictive Maintenance', href: '/#predictive-maintenance' },
-    { label: 'Products & Systems', href: '/products' },
+    { label: 'Products', href: '/products' },
     { label: 'Case Studies', href: '/portfolio' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: '/contact' }
@@ -48,19 +48,19 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 w-full z-50 glass-effect border-b border-border/40 font-sans">
-      <div className="container mx-auto px-6 py-4">
-        <div className="flex items-center justify-between">
+      <div className="container mx-auto px-4 sm:px-6 py-3.5">
+        <div className="flex items-center justify-between gap-6">
           {/* Brand Logo */}
           <Link
             href="/"
-            className="text-2xl font-bold tracking-tight text-white flex items-center gap-2.5 group"
+            className="text-xl font-bold tracking-tight text-white flex items-center gap-2.5 group whitespace-nowrap shrink-0"
           >
             <span className="w-3 h-3 bg-primary rounded-sm shadow-[0_0_12px_rgba(0,255,255,0.85)] group-hover:scale-110 transition-transform" />
             <span className="text-gradient">22-Automations</span>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
+          <nav className="hidden xl:flex items-center gap-5 text-sm font-medium whitespace-nowrap">
             {navLinks.map((link) => {
               const isActive = pathname === link.href
               if (link.isHighlight) {
@@ -69,7 +69,7 @@ export default function Navbar() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold uppercase tracking-wider transition-all ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] whitespace-nowrap font-mono font-semibold uppercase tracking-wider transition-all ${
                       isAccent
                         ? (isActive
                             ? 'bg-accent/20 text-accent border border-accent/40 shadow-[0_0_10px_rgba(255,100,255,0.2)]'
@@ -99,12 +99,12 @@ export default function Navbar() {
           </nav>
 
           {/* Desktop CTA Action */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3 shrink-0">
             <Link
               href="/products/sensing-unit"
-              className="px-4 py-2 rounded-lg bg-primary text-black font-bold font-mono text-xs tracking-wider uppercase hover:brightness-110 active:scale-[0.98] transition-all glow-effect flex items-center gap-1.5"
+              className="px-4 py-2 rounded-lg bg-primary text-black font-bold font-mono text-xs tracking-wider uppercase whitespace-nowrap hover:brightness-110 active:scale-[0.98] transition-all glow-effect flex items-center gap-1.5"
             >
-              [ Pilot Unit ↗ ]
+              Request Pilot ↗
             </Link>
           </div>
 
@@ -113,7 +113,7 @@ export default function Navbar() {
             type="button"
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden w-10 h-10 rounded-lg border border-border bg-card/60 flex items-center justify-center text-white hover:text-primary transition-colors focus:outline-none focus:border-primary"
+            className="xl:hidden w-10 h-10 rounded-lg border border-border bg-card/60 flex items-center justify-center text-white hover:text-primary transition-colors focus:outline-none focus:border-primary"
           >
             {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -122,7 +122,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Overlay */}
       {isOpen && (
-        <div className="md:hidden fixed inset-x-0 top-[73px] bottom-0 bg-background/95 backdrop-blur-2xl border-t border-border/40 p-6 flex flex-col justify-between overflow-y-auto animate-in fade-in slide-in-from-top-4 duration-200">
+        <div className="xl:hidden fixed inset-x-0 top-[69px] bottom-0 bg-background/95 backdrop-blur-2xl border-t border-border/40 p-6 flex flex-col justify-between overflow-y-auto animate-in fade-in slide-in-from-top-4 duration-200">
           <div className="space-y-6">
             <div className="text-xs font-mono text-muted-foreground uppercase tracking-wider">
               Navigation Menu

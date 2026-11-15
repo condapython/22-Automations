@@ -128,7 +128,7 @@ export default function Portfolio() {
             ⚡ Proven Field Deployments &amp; Case Studies
           </Badge>
 
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-6">
             Autonomous Reliability in <span className="text-gradient">Mission-Critical</span> Environments
           </h1>
 
@@ -137,13 +137,13 @@ export default function Portfolio() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4 justify-center">
-            <Link href="/products/sensing-unit">
-              <Button size="lg" className="font-mono text-xs uppercase tracking-wider bg-primary text-black font-bold hover:brightness-110 shadow-[0_0_20px_rgba(0,255,255,0.3)]">
+            <Link href="/products/sensing-unit" className="w-full sm:w-auto">
+              <Button size="lg" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider bg-primary text-black font-bold hover:brightness-110 shadow-[0_0_20px_rgba(0,255,255,0.3)]">
                 Request a 30-Day Evaluation Pilot <ArrowRight className="w-4 h-4 ml-1.5" />
               </Button>
             </Link>
-            <Link href="/contact">
-              <Button size="lg" variant="outline" className="font-mono text-xs uppercase tracking-wider glass-effect border-border/80 hover:border-accent text-white">
+            <Link href="/contact" className="w-full sm:w-auto">
+              <Button size="lg" variant="outline" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider glass-effect border-border/80 hover:border-accent text-white">
                 Train My Robot Cell
               </Button>
             </Link>
@@ -157,8 +157,8 @@ export default function Portfolio() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {stats.map((stat, index) => (
               <Card key={index} className="tech-border bg-card/40 text-center hover:border-primary/50 transition-all duration-300">
-                <CardContent className="p-6">
-                  <div className="text-3xl lg:text-4xl font-extrabold font-mono text-gradient mb-2">{stat.value}</div>
+                <CardContent className="p-4 sm:p-6">
+                  <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-mono text-gradient mb-2 break-words">{stat.value}</div>
                   <div className="text-xs font-mono text-muted-foreground uppercase tracking-wider">{stat.label}</div>
                 </CardContent>
               </Card>
@@ -266,13 +266,13 @@ export default function Portfolio() {
                 Whether deploying 24 GHz FMCW radar sensing units across your commercial bays training your 6-axis robot arms to weld and paint, or predicting equipment failures, 22-Automations delivers mission-critical execution.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
-                <Link href="/products/sensing-unit">
-                  <Button size="lg" className="font-mono text-xs uppercase tracking-wider bg-primary text-black font-bold hover:brightness-110">
+                <Link href="/products/sensing-unit" className="w-full sm:w-auto">
+                  <Button size="lg" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider bg-primary text-black font-bold hover:brightness-110">
                     Request 30-Day On-Site Pilot
                   </Button>
                 </Link>
-                <Link href="/contact">
-                  <Button size="lg" variant="outline" className="font-mono text-xs uppercase tracking-wider glass-effect text-white hover:border-accent">
+                <Link href="/contact" className="w-full sm:w-auto">
+                  <Button size="lg" variant="outline" className="w-full sm:w-auto font-mono text-xs uppercase tracking-wider glass-effect text-white hover:border-accent">
                     Contact Enterprise Procurement
                   </Button>
                 </Link>

@@ -72,8 +72,8 @@ export default function Products() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {stats.map((stat, index) => (
               <Card key={index} className="tech-border bg-card/40 text-center hover:border-primary/50 transition-all duration-300">
-                <CardContent className="p-6">
-                  <div className="text-3xl lg:text-4xl font-extrabold font-mono text-gradient mb-2">{stat.value}</div>
+                <CardContent className="p-4 sm:p-6">
+                  <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-mono text-gradient mb-2 break-words">{stat.value}</div>
                   <div className="text-xs font-mono text-muted-foreground uppercase tracking-wider">{stat.label}</div>
                 </CardContent>
               </Card>
@@ -216,13 +216,13 @@ export default function Products() {
               </div>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-              <Link href="/products/sensing-unit">
-                <Button size="lg" className="text-sm font-bold px-8 py-6 glow-effect">
+              <Link href="/products/sensing-unit" className="w-full sm:w-auto">
+                <Button size="lg" className="w-full sm:w-auto text-sm font-bold px-6 min-h-11 py-2.5 glow-effect">
                   Request a 30-Day Pilot Unit
                 </Button>
               </Link>
-              <Link href="/contact">
-                <Button size="lg" variant="outline" className="text-sm font-bold px-8 py-6 border-border hover:border-primary">
+              <Link href="/contact" className="w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="w-full sm:w-auto text-sm font-bold px-6 min-h-11 py-2.5 border-border hover:border-primary">
                   Speak With an Engineer
                 </Button>
               </Link>

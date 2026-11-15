@@ -22,7 +22,7 @@ export default function About() {
             ⚡ Industrial Robotics, Maintenance &amp; Sensing
           </Badge>
 
-          <h1 className="text-5xl md:text-7xl font-bold mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
             <span className="text-gradient">Engineering</span> Autonomous Operations
           </h1>
 

@@ -248,7 +248,7 @@ export default function Contact() {
             ⚡ Enterprise Engagement &amp; Procurement Desk
           </Badge>
 
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-white mb-4">
             Connect With Our <span className="text-gradient">Engineering Team</span>
           </h1>
 
@@ -423,7 +423,7 @@ export default function Contact() {
                     <Button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full font-mono text-xs uppercase tracking-wider bg-primary text-black font-bold py-6 hover:brightness-110 shadow-[0_0_20px_rgba(0,255,255,0.3)]"
+                      className="w-full font-mono text-xs uppercase tracking-wider bg-primary text-black font-bold min-h-11 py-3 hover:brightness-110 shadow-[0_0_20px_rgba(0,255,255,0.3)]"
                     >
                       {isSubmitting ? 'Transmitting Encrypted Payload...' : 'Submit Inquiry & Request Pilot'}
                     </Button>

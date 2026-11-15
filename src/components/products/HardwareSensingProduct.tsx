@@ -334,14 +334,14 @@ export default function HardwareSensingProduct({
                 <button
                   type="button"
                   onClick={() => openModal('30-Day Pilot Unit')}
-                  className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-lg bg-primary text-primary-foreground font-bold text-sm tracking-wide hover:brightness-110 active:scale-[0.98] transition-all glow-effect shadow-[0_0_25px_rgba(0,255,255,0.4)]"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-bold text-sm tracking-wide hover:brightness-110 active:scale-[0.98] transition-all glow-effect shadow-[0_0_25px_rgba(0,255,255,0.4)]"
                 >
-                  Request a 30-Day On-Site Pilot / Trial Unit <ArrowRight className="w-4 h-4" />
+                  Request a 30-Day Pilot Unit <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   type="button"
                   onClick={() => openModal('Technical Consultation')}
-                  className="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-lg border border-border bg-card/60 hover:bg-card text-foreground font-medium text-sm transition-all hover:border-primary/50"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-border bg-card/60 hover:bg-card text-foreground font-medium text-sm transition-all hover:border-primary/50"
                 >
                   Schedule Consultation <ExternalLink className="w-4 h-4" />
                 </button>
@@ -393,19 +393,19 @@ export default function HardwareSensingProduct({
         <div className="container mx-auto max-w-6xl">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 p-4 rounded-xl tech-border bg-card/80 backdrop-blur-xl">
             <div className="p-4 border-r border-border/40 last:border-r-0">
-              <div className="font-mono text-3xl font-extrabold text-primary">24 GHz</div>
+              <div className="font-mono text-2xl sm:text-3xl font-extrabold whitespace-nowrap text-primary">24 GHz</div>
               <div className="text-xs text-muted-foreground mt-1">Radar Sensing Frequency</div>
             </div>
             <div className="p-4 border-r border-border/40 last:border-r-0">
-              <div className="font-mono text-3xl font-extrabold text-accent">Up to 2 m</div>
+              <div className="font-mono text-2xl sm:text-3xl font-extrabold whitespace-nowrap text-accent">Up to 2 m</div>
               <div className="text-xs text-muted-foreground mt-1">Stated Detection Distance</div>
             </div>
             <div className="p-4 border-r border-border/40 last:border-r-0">
-              <div className="font-mono text-3xl font-extrabold text-primary">HD Vision</div>
+              <div className="font-mono text-2xl sm:text-3xl font-extrabold whitespace-nowrap text-primary">HD Vision</div>
               <div className="text-xs text-muted-foreground mt-1">Cat-Eye Optical Sensor</div>
             </div>
             <div className="p-4">
-              <div className="font-mono text-3xl font-extrabold text-white">1000 lb</div>
+              <div className="font-mono text-2xl sm:text-3xl font-extrabold whitespace-nowrap text-white">1000 lb</div>
               <div className="text-xs text-muted-foreground mt-1">Stated Holding-Force Rating*</div>
             </div>
           </div>
@@ -679,7 +679,7 @@ export default function HardwareSensingProduct({
             <button
               type="button"
               onClick={() => openModal('30-Day Pilot Unit')}
-              className="px-8 py-4 rounded-xl bg-primary text-primary-foreground font-bold text-sm tracking-wide hover:brightness-110 active:scale-[0.98] transition-all glow-effect shrink-0 flex items-center gap-2"
+              className="px-6 min-h-11 py-2.5 rounded-xl bg-primary text-primary-foreground font-bold text-sm tracking-wide hover:brightness-110 active:scale-[0.98] transition-all glow-effect shrink-0 flex items-center gap-2"
             >
               Request a 30-Day On-Site Pilot Unit <ArrowRight className="w-4 h-4" />
             </button>

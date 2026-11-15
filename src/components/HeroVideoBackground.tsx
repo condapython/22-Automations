@@ -35,8 +35,8 @@ export default function HeroVideoBackground({ videoSources, className = '' }: He
     }
   }, [])
 
-  // Don't render video on mobile devices for performance
-  if (typeof window !== 'undefined' && window.innerWidth < 768) {
+  // No sources, or mobile device: render the static gradient only
+  if (videoSources.length === 0 || (typeof window !== 'undefined' && window.innerWidth < 768)) {
     return (
       <div className={`absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-accent/10 ${className}`} />
     )
