@@ -12,12 +12,9 @@ describe('Tier 2 - Boundary 6: B2B Pricing Funnel Constraints', () => {
     assert.equal(combined.includes('$199'), false, 'Should not contain $199');
   });
 
-  it('T2.6.2: Corporate AI Training cohort entry price is high-ticket B2B ($25k+ or Corporate Cohorts)', () => {
+  it('T2.6.2: Robot AI Training is quoted per project, not sold as a retail price', () => {
     const prod = readProjectFile('src/app/products/page.tsx') || '';
-    assert.ok(
-      prod.includes('Corporate Cohorts') || prod.includes('$25,000') || prod.includes('$25k') || prod.includes('25,000') || prod.includes('25k'),
-      'AI Training cohort pricing must be high-ticket B2B (Corporate Cohorts or $25k+)'
-    );
+    assert.ok(prod.includes('Per-Cell Project Quote'), 'Robot AI Training must be quoted per robot cell');
   });
 
   it('T2.6.3: Contact budget dropdown options do not contain micro-budget options (<$5,000)', () => {

@@ -9,7 +9,7 @@ import { ArrowRight, CheckCircle2, ShieldCheck, Cpu, Radio, Award } from 'lucide
 
 export const metadata = {
   title: "Case Studies & Deployments | 22-Automations",
-  description: "Explore real-world enterprise deployments of IndusEye RS3 24 GHz FMCW radar sensing units and Enterprise AI Training cohorts across commercial auto spas, fleet hubs, and industrial facilities."
+  description: "Explore real-world enterprise deployments of IndusEye RS3 24 GHz FMCW radar sensing units, AI-trained 6-axis robot welding cells, and predictive maintenance across auto spas, fleet hubs, and industrial plants."
 }
 
 export default function Portfolio() {
@@ -45,19 +45,19 @@ export default function Portfolio() {
       cta: "Explore Fleet Specs"
     },
     {
-      title: "Fortune 500 Manufacturing: Enterprise AI Training Cohort",
-      category: "Enterprise AI Training",
+      title: "Auto Parts Plant: AI-Trained 6-Axis Welding Cell",
+      category: "Robot Arm AI Training",
       badgeIcon: Cpu,
-      description: "Intensive 8-week corporate training cohort upskilling 45 senior industrial engineers in edge ML, predictive maintenance telemetry pipelines, and sovereign LLM deployment.",
-      image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop",
-      technologies: ["Edge ML", "Python / PyTorch", "Sensor Fusion", "LLM Governance"],
+      description: "Trained a 6-axis robot welding cell with vision-guided seam tracking so the torch path adapts to part fit-up variation instead of relying on fixed teach-pendant points.",
+      image: "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=600&h=400&fit=crop",
+      technologies: ["6-Axis Robot Arm", "MIG Welding", "3D Seam Vision", "Digital-Twin Simulation"],
       results: [
-        "45 senior engineers certified in edge AI",
-        "4 internal autonomous pilots successfully deployed",
-        "Zero long-term reliance on third-party agencies"
+        "Adaptive weld paths across part variation",
+        "Reduced weld rework and manual touch-up",
+        "New part programs simulated before going live"
       ],
-      link: "/contact",
-      cta: "Schedule Cohort Briefing"
+      link: "/#ai-training",
+      cta: "Train My Welding Cell"
     },
     {
       title: "Commercial Fleet Depot: Sub-Zero Perimeter Radar Gate",
@@ -75,19 +75,19 @@ export default function Portfolio() {
       cta: "View Hardware Specs"
     },
     {
-      title: "National Infrastructure: Corporate AI Governance & Workforces",
-      category: "Enterprise AI Training",
+      title: "Metal Fabrication Plant: Predictive Maintenance Rollout",
+      category: "Predictive Maintenance",
       badgeIcon: Award,
-      description: "Customized technical enablement and executive AI strategy intensive covering secure autonomous data architectures, risk containment, and sovereign LLM pipelines.",
-      image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&h=400&fit=crop",
-      technologies: ["Sovereign LLMs", "Multi-Agent Architectures", "SOC2/ISO Compliance", "RAG Systems"],
+      description: "Retrofitted vibration and thermal sensors on presses, compressors, and robot cells, and trained failure-prediction models on PLC data to warn the maintenance team before breakdowns.",
+      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop",
+      technologies: ["Vibration Sensing", "OPC UA / Modbus", "Anomaly Detection", "Health Dashboards"],
       results: [
-        "$420,000 verified operational cost reduction",
-        "Air-gapped security and compliance verified",
-        "Comprehensive workforce capability playbooks"
+        "Early warnings on bearing and motor wear",
+        "Repairs scheduled around production shifts",
+        "Fewer unplanned line stoppages"
       ],
-      link: "/contact",
-      cta: "Request Curriculum"
+      link: "/#predictive-maintenance",
+      cta: "Book Plant Assessment"
     },
     {
       title: "Industrial Facility: Overhead Crane Anti-Collision Radar",
@@ -133,7 +133,7 @@ export default function Portfolio() {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-            From high-volume commercial car-wash bays and industrial fleet loading docks to intensive Fortune 500 AI engineering cohorts, explore how 22-Automations eliminates operational downtime and scales enterprise capability.
+            From high-volume commercial car-wash bays and industrial fleet loading docks to AI-trained robot welding cells and predictive maintenance on the plant floor, explore how 22-Automations eliminates operational downtime.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4 justify-center">
@@ -144,7 +144,7 @@ export default function Portfolio() {
             </Link>
             <Link href="/contact">
               <Button size="lg" variant="outline" className="font-mono text-xs uppercase tracking-wider glass-effect border-border/80 hover:border-accent text-white">
-                Book Corporate AI Training Briefing
+                Train My Robot Cell
               </Button>
             </Link>
           </div>
@@ -260,10 +260,10 @@ export default function Portfolio() {
                 Evaluation &amp; Procurement
               </Badge>
               <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
-                Scale Your Facility Flow or Engineering Capacity
+                Automate Your Facility, Robot Cells, and Maintenance
               </h3>
               <p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-                Whether deploying 24 GHz FMCW radar sensing units across your commercial bays or training your engineering team in sovereign AI architectures, 22-Automations delivers mission-critical execution.
+                Whether deploying 24 GHz FMCW radar sensing units across your commercial bays training your 6-axis robot arms to weld and paint, or predicting equipment failures, 22-Automations delivers mission-critical execution.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
                 <Link href="/products/sensing-unit">

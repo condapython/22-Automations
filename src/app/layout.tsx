@@ -19,8 +19,8 @@ const sourceCodePro = Source_Code_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "22-Automations | IndusEye RS3 Radar & Enterprise AI Training",
-  description: "Flagship IndusEye RS3 24 GHz millimeter-wave radar access hardware and corporate Enterprise AI Training by 22-Automations. Engineered in Ontario for commercial auto spas, fleet bays, and high-duty entrances.",
+  title: "22-Automations | Robot Arm AI Training, Predictive Maintenance & IndusEye RS3",
+  description: "22-Automations trains 6-axis robot arms for welding, painting, and other jobs, delivers AI predictive maintenance for industries, and builds IndusEye RS3 24 GHz radar access hardware. Engineered in Ontario.",
 };
 
 const organizationSchema = {
@@ -28,11 +28,12 @@ const organizationSchema = {
   "@type": "Organization",
   "name": "22-Automations",
   "url": "https://22automations.com",
-  "description": "Precision 24 GHz FMCW millimeter-wave radar access hardware (IndusEye RS3) and corporate Enterprise AI Training.",
+  "description": "AI training for 6-axis robot arms (welding, painting), predictive maintenance for industries, and IndusEye RS3 24 GHz FMCW radar access hardware.",
   "knowsAbout": [
     "IndusEye RS3 24 GHz FMCW Radar",
-    "Enterprise AI Training",
-    "Edge AI & Sensor Fusion",
+    "AI Training for 6-Axis Robot Arms",
+    "Robotic Welding & Painting",
+    "Predictive Maintenance",
     "Auto Spa & Car Wash Access Automation",
     "Industrial Entrance Sensing"
   ]

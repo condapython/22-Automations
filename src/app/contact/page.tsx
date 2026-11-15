@@ -253,7 +253,7 @@ export default function Contact() {
           </h1>
 
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-            Request an IndusEye RS3 30-Day On-Site Pilot, initiate a multi-bay commercial fleet RFQ, or schedule an Enterprise AI Training cohort briefing.
+            Request an IndusEye RS3 30-Day On-Site Pilot, initiate a multi-bay commercial fleet RFQ, scope AI training for your 6-axis robot cells, or book a predictive maintenance assessment.
           </p>
         </div>
       </section>
@@ -358,8 +358,8 @@ export default function Contact() {
                         >
                           <option value="">Select budget range</option>
                           <option value="pilot-evaluation">Pilot Evaluation ($2,500 – $5,000)</option>
-                          <option value="25k-50k">$25k – $50k (Single site / Initial cohort)</option>
-                          <option value="50k-100k">$50k – $100k (Multi-bay rollout / Full cohort)</option>
+                          <option value="25k-50k">$25k – $50k (Single site / Single robot cell)</option>
+                          <option value="50k-100k">$50k – $100k (Multi-bay rollout / Multi-cell line)</option>
                           <option value="100k-250k+">$100k – $250k+ (Enterprise fleet / Multi-facility)</option>
                         </select>
                       </div>
@@ -394,8 +394,10 @@ export default function Contact() {
                         <option value="">Select primary requirement</option>
                         <option value="induseye-pilot">IndusEye RS3 — 30-Day On-Site Evaluation Pilot</option>
                         <option value="induseye-rollout">IndusEye RS3 — Multi-Bay Car Wash / Fleet Rollout RFQ</option>
-                        <option value="ai-training-cohort">Enterprise AI Training — Engineering Workforce Cohort</option>
-                        <option value="ai-training-executive">Enterprise AI Training — Executive Strategy Intensive</option>
+                        <option value="robot-ai-welding">Robot Arm AI Training — Welding Cell</option>
+                        <option value="robot-ai-painting">Robot Arm AI Training — Painting / Coating Cell</option>
+                        <option value="robot-ai-other">Robot Arm AI Training — Other Job (Palletizing, Tending, Finishing)</option>
+                        <option value="predictive-maintenance">Predictive Maintenance — Plant Assessment</option>
                         <option value="custom-hardware">Custom 24 GHz Industrial Sensor Fusion &amp; Embedded I/O</option>
                       </select>
                     </div>
@@ -407,7 +409,7 @@ export default function Contact() {
                         value={formData.message}
                         onChange={(e) => handleInputChange('message', e.target.value)}
                         className={`bg-background/60 border-border/80 focus:border-primary text-sm min-h-[120px] ${errors.message ? 'border-red-500' : ''}`}
-                        placeholder="Specify bay dimensions, wash chemical exposure, number of engineers to train, or target timeline..."
+                        placeholder="Specify bay dimensions, wash chemical exposure, robot model and job (welding/painting), machines to monitor, or target timeline..."
                       />
                       {errors.message && (
                         <p className="text-[11px] text-red-400 font-mono">{errors.message}</p>
@@ -445,8 +447,8 @@ export default function Contact() {
                   <div className="flex items-start gap-3">
                     <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="font-bold text-xs text-white">Zero Third-Party Lock-in</h4>
-                      <p className="text-xs text-muted-foreground mt-0.5">Our AI Training imparts sovereign capabilities directly to your team.</p>
+                      <h4 className="font-bold text-xs text-white">Robots Trained for Your Parts</h4>
+                      <p className="text-xs text-muted-foreground mt-0.5">Robot AI models are trained and tested on your own parts and welds before going live.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
@@ -468,11 +470,11 @@ export default function Contact() {
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="w-5 h-5 rounded-full bg-accent/20 text-accent flex items-center justify-center text-[10px] font-bold">2</span>
-                    <span className="text-white">Pilot Unit Dispatch / Curriculum Plan</span>
+                    <span className="text-white">Pilot Unit Dispatch / Cell Simulation</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="w-5 h-5 rounded-full bg-secondary/20 text-foreground flex items-center justify-center text-[10px] font-bold">3</span>
-                    <span className="text-white">Field Evaluation / Cohort Launch</span>
+                    <span className="text-white">Field Evaluation / Robot Commissioning</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-[10px] font-bold">4</span>

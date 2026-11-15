@@ -8,11 +8,11 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowRight, Radio, Eye, Sun, ShieldCheck, Sparkles, Cpu, Layers, ExternalLink, Zap, Building2, Sliders, CheckCircle2, GraduationCap, Award, Check } from 'lucide-react'
+import { ArrowRight, Radio, ShieldCheck, Cpu, Sliders, Bot, Activity } from 'lucide-react'
 
 export const metadata = {
-  title: "22-Automations | IndusEye RS3 Radar & Enterprise AI Training",
-  description: "Precise Identification, Autonomous Flow. Engineered for Auto Spas, Fleet Bays & High-Duty Access. Industrial 24 GHz FMCW radar hardware and Enterprise AI Training."
+  title: "22-Automations | Robot Arm AI Training, Predictive Maintenance & IndusEye RS3",
+  description: "Precise Identification, Autonomous Flow. Engineered for Auto Spas, Fleet Bays & High-Duty Access. AI training for 6-axis robot arms (welding, painting), predictive maintenance for industries, and IndusEye RS3 24 GHz radar hardware."
 }
 
 export default function Home() {
@@ -31,7 +31,7 @@ export default function Home() {
           </span>
           <span className="hidden md:inline text-border">|</span>
           <span className="hidden md:inline text-accent">
-            ENTERPRISE AI TRAINING: CORPORATE COHORTS OPEN
+            ROBOT ARM AI TRAINING: WELDING · PAINTING
           </span>
         </div>
         <div className="flex items-center gap-4">
@@ -77,15 +77,15 @@ export default function Home() {
 
               <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold hero-text-shadow tracking-tight leading-[1.05]">
                 <span className="block text-gradient drop-shadow-lg">Industrial Radar Sensing.</span>
-                <span className="block text-white drop-shadow-lg">Enterprise AI Training.</span>
+                <span className="block text-white drop-shadow-lg">AI-Trained Robot Arms.</span>
               </h1>
 
               <div className="space-y-2">
                 <p className="text-lg md:text-xl font-semibold text-white/90">
-                  Engineered for Auto Spas, Fleet Bays, High-Duty Entrances, and Enterprise Engineering Workforces.
+                  Engineered for Factories, Robot Cells, Auto Spas, Fleet Bays, and High-Duty Entrances.
                 </p>
                 <p className="text-sm md:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed backdrop-blur-sm bg-background/30 rounded-xl p-4 border border-white/10 font-sans">
-                  From proprietary 24 GHz millimeter-wave sensing enclosures that ignore soap foam and steam to intensive Enterprise AI Training cohorts, 22-Automations bridges physical facilities and technical teams with mission-critical intelligence.
+                  From training 6-axis robot arms to weld and paint, to predicting machine failures before they happen, to 24 GHz radar sensing that ignores soap foam and steam, 22-Automations brings intelligence to the factory floor.
                 </p>
               </div>
 
@@ -98,7 +98,7 @@ export default function Home() {
                 </Link>
                 <a href="#ai-training">
                   <Button size="lg" variant="outline" className="text-sm font-mono uppercase tracking-wider px-8 py-6 glass-effect backdrop-blur-md border-border/80 hover:border-accent text-white font-medium gap-2">
-                    <GraduationCap className="w-4 h-4 text-accent" /> Explore AI Training
+                    <Bot className="w-4 h-4 text-accent" /> Explore Robot AI Training
                   </Button>
                 </a>
               </div>
@@ -201,40 +201,40 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Enterprise AI Training Flagship Showcase Section */}
+      {/* Robotic AI Training: 6-Axis Robot Arms */}
       <section id="ai-training" className="py-20 px-6 bg-secondary/20 border-b border-border/40">
         <div className="container mx-auto max-w-6xl space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-mono font-semibold tracking-wider uppercase">
-              <GraduationCap className="w-4 h-4 text-accent" />
-              Corporate Technical Enablement
+              <Bot className="w-4 h-4 text-accent" />
+              Robotic AI Training
             </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white">
-              Enterprise <span className="text-gradient">AI Training</span> Cohorts
+              AI Training for <span className="text-gradient">6-Axis Robot Arms</span>
             </h2>
             <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-              Upskill corporate engineering departments and automation leadership to internalize mission-critical AI. From edge sensor signal processing to enterprise agent systems, our curriculum eliminates agency dependencies and drives immediate ROI.
+              We train the AI that drives your 6-axis industrial robot arms for the job at hand. Whether the cell welds, paints, palletizes, or tends a machine, we teach the robot the task, tune its vision and path models, and commission it on your floor.
             </p>
           </div>
 
-          {/* 4-Module Curriculum Grid */}
+          {/* Job-Specific Training Grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-accent/50 transition-all duration-300">
               <CardHeader className="p-6">
                 <div className="text-xs font-mono text-accent font-bold uppercase tracking-wider mb-2">
-                  Module 01
+                  Job 01
                 </div>
-                <CardTitle className="text-lg text-white">Edge AI &amp; Sensor Fusion</CardTitle>
+                <CardTitle className="text-lg text-white">Robotic Welding</CardTitle>
                 <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
-                  Radar FMCW Doppler spectral analysis, optical flow verification, and sub-15ms edge inference.
+                  Vision-guided seam finding and adaptive weld paths that hold bead quality when part fit-up varies.
                 </CardDescription>
               </CardHeader>
               <CardContent className="p-6 pt-0">
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• FMCW Radar Signal DSP</li>
-                  <li>• ESP32-S3 / ARM Deployment</li>
-                  <li>• Noise &amp; Clutter Rejection</li>
-                  <li>• Hardware-in-the-Loop Labs</li>
+                  <li>• MIG / TIG / Spot Welding</li>
+                  <li>• Seam Tracking &amp; Joint Detection</li>
+                  <li>• Adaptive Torch Path Correction</li>
+                  <li>• Weld Defect Inspection</li>
                 </ul>
               </CardContent>
             </Card>
@@ -242,19 +242,19 @@ export default function Home() {
             <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-accent/50 transition-all duration-300">
               <CardHeader className="p-6">
                 <div className="text-xs font-mono text-accent font-bold uppercase tracking-wider mb-2">
-                  Module 02
+                  Job 02
                 </div>
-                <CardTitle className="text-lg text-white">Enterprise LLMs &amp; Agents</CardTitle>
+                <CardTitle className="text-lg text-white">Spray Painting &amp; Coating</CardTitle>
                 <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
-                  Production RAG pipelines, private on-premise model serving, and autonomous tool calling.
+                  Spray trajectories generated from the part geometry for even film build, less overspray, and less wasted paint.
                 </CardDescription>
               </CardHeader>
               <CardContent className="p-6 pt-0">
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• Private Data Boundaries</li>
-                  <li>• Autonomous Tool Calling</li>
-                  <li>• Model Quantization (GGUF)</li>
-                  <li>• Real-Time Alert Synthesis</li>
+                  <li>• Automatic Spray Path Planning</li>
+                  <li>• Uniform Film Thickness</li>
+                  <li>• Overspray &amp; Material Reduction</li>
+                  <li>• Coating Defect Detection</li>
                 </ul>
               </CardContent>
             </Card>
@@ -262,19 +262,19 @@ export default function Home() {
             <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-accent/50 transition-all duration-300">
               <CardHeader className="p-6">
                 <div className="text-xs font-mono text-accent font-bold uppercase tracking-wider mb-2">
-                  Module 03
+                  Job 03
                 </div>
-                <CardTitle className="text-lg text-white">Predictive Maintenance</CardTitle>
+                <CardTitle className="text-lg text-white">Pick, Place &amp; Palletizing</CardTitle>
                 <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
-                  Time-series anomaly detection on PLC telemetry streams, sensor drift, and degradation models.
+                  3D vision grasp models that pick mixed and randomly placed parts and stack loads to pattern.
                 </CardDescription>
               </CardHeader>
               <CardContent className="p-6 pt-0">
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• CAN &amp; Modbus Streaming</li>
-                  <li>• Vibration &amp; Thermal Drift</li>
-                  <li>• Preventative Trigger Logic</li>
-                  <li>• Downtime Prevention ROI</li>
+                  <li>• Bin Picking &amp; Grasp Models</li>
+                  <li>• Mixed-SKU Palletizing</li>
+                  <li>• Conveyor Tracking</li>
+                  <li>• Collision-Free Motion</li>
                 </ul>
               </CardContent>
             </Card>
@@ -282,41 +282,41 @@ export default function Home() {
             <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-accent/50 transition-all duration-300">
               <CardHeader className="p-6">
                 <div className="text-xs font-mono text-accent font-bold uppercase tracking-wider mb-2">
-                  Module 04
+                  Job 04
                 </div>
-                <CardTitle className="text-lg text-white">AI Governance &amp; Security</CardTitle>
+                <CardTitle className="text-lg text-white">Machine Tending &amp; Finishing</CardTitle>
                 <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
-                  Zero-trust telemetry isolation, audit trails, tamper-resistant API gateways, and executive risk control.
+                  CNC load and unload, deburring, grinding, and polishing with force-controlled contact.
                 </CardDescription>
               </CardHeader>
               <CardContent className="p-6 pt-0">
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• Zero-Trust Telemetry Logs</li>
-                  <li>• Adversarial Red-Teaming</li>
-                  <li>• Executive AI Strategy</li>
-                  <li>• Regulatory Compliance</li>
+                  <li>• CNC Load / Unload Cells</li>
+                  <li>• Deburring &amp; Grinding</li>
+                  <li>• Force-Controlled Polishing</li>
+                  <li>• Assembly &amp; Screwdriving</li>
                 </ul>
               </CardContent>
             </Card>
           </div>
 
-          {/* Delivery Options & Booking Callout */}
+          {/* Delivery & Booking Callout */}
           <div className="tech-border rounded-xl p-8 bg-card/80 flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-2 text-left">
               <div className="text-xs font-mono uppercase tracking-wider text-accent font-bold">
-                Cohort Packages Available
+                How We Deliver
               </div>
               <h3 className="text-2xl font-bold text-white">
-                6-Week Technical Cohorts &amp; 2-Day Executive Strategy Intensives
+                Cell Assessment → Simulation &amp; Training → On-Site Commissioning
               </h3>
               <p className="text-xs sm:text-sm text-muted-foreground max-w-2xl leading-relaxed">
-                Tailored for engineering teams up to 20 seats. Includes dedicated sandbox environments, code reviews, and enterprise architecture blueprints.
+                We work with all major 6-axis industrial arm platforms, new cells or existing ones. Each project includes digital-twin simulation, AI model training on your parts, PLC integration, and operator handover.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">
               <Link href="/contact">
                 <Button className="font-mono text-xs uppercase tracking-wider gap-2 px-6 py-5 bg-accent text-white font-bold hover:brightness-110 shadow-[0_0_20px_rgba(255,100,255,0.3)]">
-                  Inquire Corporate Cohort <ArrowRight className="w-4 h-4" />
+                  Train My Robot Cell <ArrowRight className="w-4 h-4" />
                 </Button>
               </Link>
             </div>
@@ -324,106 +324,179 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services & Core Capabilities Section */}
-      <section id="services" className="py-20 px-6">
-        <div className="container mx-auto max-w-6xl">
-          <div className="text-center mb-16 space-y-3">
-            <div className="text-xs font-mono uppercase tracking-wider text-primary">Core Engineering Disciplines</div>
+      {/* Predictive Maintenance For Industries */}
+      <section id="predictive-maintenance" className="py-20 px-6 border-b border-border/40">
+        <div className="container mx-auto max-w-6xl space-y-12">
+          <div className="text-center space-y-4 max-w-3xl mx-auto">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-mono font-semibold tracking-wider uppercase">
+              <Activity className="w-4 h-4" />
+              Industrial Reliability
+            </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white">
-              <span className="text-gradient">End-to-End</span> Automation &amp; AI
+              <span className="text-gradient">Predictive Maintenance</span> For Industries
             </h2>
-            <p className="text-base text-muted-foreground max-w-2xl mx-auto">
-              From embedded microcontrollers to scalable cloud platforms, we engineer solutions that eliminate friction and scale effortlessly.
+            <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+              We turn machine data into early warnings. AI models watch vibration, temperature, current, and PLC signals and flag a failing motor, bearing, gearbox, or robot joint weeks before it stops your line.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* App Development */}
-            <Card className="tech-border bg-card/40 hover:bg-card/70 hover:border-primary/50 transition-all duration-300">
-              <CardHeader>
-                <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-4 text-primary">
-                  <Layers className="w-6 h-6" />
+          <div className="grid md:grid-cols-3 gap-6">
+            <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-emerald-500/50 transition-all duration-300">
+              <CardHeader className="p-6">
+                <div className="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center mb-3 text-emerald-400">
+                  <Radio className="w-5 h-5" />
                 </div>
-                <CardTitle className="text-xl text-white">App Development</CardTitle>
-                <CardDescription className="text-xs text-muted-foreground leading-relaxed">
-                  Native iOS, Android, and cross-platform applications engineered for low latency and high reliability.
+                <CardTitle className="text-lg text-white">Sensor &amp; PLC Data Capture</CardTitle>
+                <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
+                  We retrofit sensors and connect to your existing controllers without stopping production.
                 </CardDescription>
               </CardHeader>
-              <CardContent>
+              <CardContent className="p-6 pt-0">
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• iOS &amp; Android Platforms</li>
-                  <li>• React Native &amp; Flutter</li>
-                  <li>• Real-Time WebSocket Feeds</li>
-                  <li>• Industrial Tablet UIs</li>
+                  <li>• Vibration &amp; Thermal Sensors</li>
+                  <li>• Motor Current Monitoring</li>
+                  <li>• Modbus / OPC UA / CAN</li>
+                  <li>• Edge Gateways</li>
                 </ul>
               </CardContent>
             </Card>
 
-            {/* Web Development */}
+            <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-emerald-500/50 transition-all duration-300">
+              <CardHeader className="p-6">
+                <div className="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center mb-3 text-emerald-400">
+                  <Cpu className="w-5 h-5" />
+                </div>
+                <CardTitle className="text-lg text-white">AI Failure Prediction</CardTitle>
+                <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
+                  Anomaly detection and remaining-useful-life models trained on your own equipment history.
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="p-6 pt-0">
+                <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
+                  <li>• Time-Series Anomaly Detection</li>
+                  <li>• Remaining Useful Life (RUL)</li>
+                  <li>• Bearing &amp; Gearbox Wear</li>
+                  <li>• Robot Joint Health</li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="tech-border bg-card/60 hover:bg-card/90 hover:border-emerald-500/50 transition-all duration-300">
+              <CardHeader className="p-6">
+                <div className="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center mb-3 text-emerald-400">
+                  <Sliders className="w-5 h-5" />
+                </div>
+                <CardTitle className="text-lg text-white">Alerts &amp; Maintenance Planning</CardTitle>
+                <CardDescription className="text-xs text-muted-foreground leading-relaxed pt-1">
+                  Live dashboards and alerts so your team plans repairs instead of reacting to breakdowns.
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="p-6 pt-0">
+                <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
+                  <li>• Real-Time Health Dashboards</li>
+                  <li>• SMS / Email Alerts</li>
+                  <li>• Spare-Parts Planning</li>
+                  <li>• Downtime Reduction ROI</li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="flex justify-center">
+            <Link href="/contact">
+              <Button variant="outline" className="font-mono text-xs uppercase tracking-wider gap-2 px-6 py-5 border-emerald-500/50 hover:border-emerald-400 text-white">
+                Book a Plant Assessment <ArrowRight className="w-4 h-4" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Overview */}
+      <section id="services" className="py-20 px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-16 space-y-3">
+            <div className="text-xs font-mono uppercase tracking-wider text-primary">Our Services</div>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-white">
+              <span className="text-gradient">Three Ways</span> We Automate Your Facility
+            </h2>
+            <p className="text-base text-muted-foreground max-w-2xl mx-auto">
+              Robots that learn the job, machines that warn you before they fail, and access sensing that keeps working in steam, foam, and glare.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
             <Card className="tech-border bg-card/40 hover:bg-card/70 hover:border-accent/50 transition-all duration-300">
               <CardHeader>
                 <div className="w-12 h-12 rounded-lg bg-accent/20 flex items-center justify-center mb-4 text-accent">
-                  <Cpu className="w-6 h-6" />
+                  <Bot className="w-6 h-6" />
                 </div>
-                <CardTitle className="text-xl text-white">Web &amp; Cloud Platforms</CardTitle>
+                <CardTitle className="text-xl text-white">AI Training for 6-Axis Robot Arms</CardTitle>
                 <CardDescription className="text-xs text-muted-foreground leading-relaxed">
-                  High-performance web apps, administrative portals, and client portals built on Next.js.
+                  Job-specific AI training and commissioning for industrial robot cells.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• Next.js 15 App Router</li>
-                  <li>• High-Throughput APIs</li>
-                  <li>• Responsive Telemetry UIs</li>
-                  <li>• Secure RBAC Portals</li>
+                  <li>• Welding</li>
+                  <li>• Painting &amp; Coating</li>
+                  <li>• Pick, Place &amp; Palletizing</li>
+                  <li>• Machine Tending &amp; Finishing</li>
                 </ul>
+                <a href="#ai-training" className="inline-flex items-center gap-1 text-xs font-mono text-accent mt-4 hover:underline">
+                  Learn more <ArrowRight className="w-3 h-3" />
+                </a>
               </CardContent>
             </Card>
 
-            {/* AI Training & Neural Models */}
-            <Card className="tech-border bg-card/40 hover:bg-card/70 hover:border-primary/50 transition-all duration-300">
-              <CardHeader>
-                <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-4 text-primary">
-                  <Sparkles className="w-6 h-6" />
-                </div>
-                <CardTitle className="text-xl text-white">AI Training &amp; Neural Models</CardTitle>
-                <CardDescription className="text-xs text-muted-foreground leading-relaxed">
-                  Intelligent predictive models, fine-tuning, and corporate engineering enablement programs.
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• Predictive Maintenance</li>
-                  <li>• Optical Inspection Models</li>
-                  <li>• Enterprise Cohorts</li>
-                  <li>• Multi-Modal AI Agents</li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            {/* IOT & Hardware Solutions */}
-            <Card className="tech-border bg-card/40 hover:bg-card/70 hover:border-emerald-500/50 transition-all duration-300 relative overflow-hidden">
+            <Card className="tech-border bg-card/40 hover:bg-card/70 hover:border-emerald-500/50 transition-all duration-300">
               <CardHeader>
                 <div className="w-12 h-12 rounded-lg bg-emerald-500/20 flex items-center justify-center mb-4 text-emerald-400">
-                  <Radio className="w-6 h-6" />
+                  <Activity className="w-6 h-6" />
+                </div>
+                <CardTitle className="text-xl text-white">Predictive Maintenance For Industries</CardTitle>
+                <CardDescription className="text-xs text-muted-foreground leading-relaxed">
+                  AI that predicts equipment failure before it causes unplanned downtime.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
+                  <li>• Vibration &amp; Thermal Monitoring</li>
+                  <li>• Failure Prediction Models</li>
+                  <li>• PLC / SCADA Integration</li>
+                  <li>• Maintenance Dashboards</li>
+                </ul>
+                <a href="#predictive-maintenance" className="inline-flex items-center gap-1 text-xs font-mono text-emerald-400 mt-4 hover:underline">
+                  Learn more <ArrowRight className="w-3 h-3" />
+                </a>
+              </CardContent>
+            </Card>
+
+            <Card className="tech-border bg-card/40 hover:bg-card/70 hover:border-primary/50 transition-all duration-300 relative overflow-hidden">
+              <CardHeader>
+                <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-4 text-primary">
+                  <ShieldCheck className="w-6 h-6" />
                 </div>
                 <CardTitle className="text-xl text-white flex items-center justify-between gap-2">
-                  IoT &amp; Hardware
+                  IndusEye RS3
                   <Badge variant="secondary" className="text-[10px] bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-mono">
                     ACTIVE
                   </Badge>
                 </CardTitle>
                 <CardDescription className="text-xs text-muted-foreground leading-relaxed">
-                  Embedded radar, camera verification, and single-board electronics engineered in Ontario.
+                  24 GHz radar security and access sensing hardware engineered in Ontario.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-1.5 text-xs text-muted-foreground font-mono">
-                  <li>• 24 GHz Radar Sensing</li>
-                  <li>• ESP32-S3 PCB Firmware</li>
-                  <li>• Industrial Enclosure Tooling</li>
-                  <li>• CAN / Modbus Integration</li>
+                  <li>• 24 GHz FMCW Radar</li>
+                  <li>• HD Cat-Eye Optical Tracking</li>
+                  <li>• 1000 lb Magnetic Lock</li>
+                  <li>• Auto Spa &amp; Fleet Bays</li>
                 </ul>
+                <Link href="/products/sensing-unit" className="inline-flex items-center gap-1 text-xs font-mono text-primary mt-4 hover:underline">
+                  Learn more <ArrowRight className="w-3 h-3" />
+                </Link>
               </CardContent>
             </Card>
           </div>
@@ -446,7 +519,7 @@ export default function Home() {
               Frequently Asked Questions
             </h2>
             <p className="text-xs font-mono text-muted-foreground">
-              Verified answers regarding IndusEye RS3 radar specifications and Enterprise AI Training.
+              Answers about robot arm AI training, predictive maintenance, and IndusEye RS3.
             </p>
           </div>
           <div className="space-y-4">
@@ -464,11 +537,22 @@ export default function Home() {
             <Card className="tech-border bg-card/40">
               <CardHeader className="p-6">
                 <CardTitle className="text-lg text-primary">
-                  What formats and curriculum are available for Enterprise AI Training?
+                  Which robot arms and jobs can you train?
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6 pt-0 text-sm text-muted-foreground leading-relaxed">
-                We deliver 6-Week Technical Engineering Cohorts (up to 20 seats) with dedicated labs in Edge AI, LLM Agent Architectures, Predictive Maintenance Telemetry, and AI Governance, as well as 2-Day Executive Strategy Intensives for operational leadership.
+                We train 6-axis industrial robot arms from all major platforms, in new or existing cells. Typical jobs are MIG/TIG/spot welding, spray painting and coating, pick-and-place and palletizing, machine tending, and deburring or polishing. Every project starts with a cell assessment and simulation before on-site commissioning.
+              </CardContent>
+            </Card>
+
+            <Card className="tech-border bg-card/40">
+              <CardHeader className="p-6">
+                <CardTitle className="text-lg text-primary">
+                  How does Predictive Maintenance work on my existing machines?
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-6 pt-0 text-sm text-muted-foreground leading-relaxed">
+                We add vibration, temperature, and current sensors where needed and connect to your PLCs over Modbus, OPC UA, or CAN, without stopping production. AI models learn each machine's normal behaviour and alert your team when a motor, bearing, gearbox, or robot joint starts drifting toward failure.
               </CardContent>
             </Card>
 

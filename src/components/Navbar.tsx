@@ -34,11 +34,12 @@ export default function Navbar() {
       highlightVariant: 'primary'
     },
     {
-      label: 'AI Training',
+      label: 'Robot AI Training',
       href: '/#ai-training',
       isHighlight: true,
       highlightVariant: 'accent'
     },
+    { label: 'Predictive Maintenance', href: '/#predictive-maintenance' },
     { label: 'Products & Systems', href: '/products' },
     { label: 'Case Studies', href: '/portfolio' },
     { label: 'About', href: '/about' },
@@ -144,7 +145,7 @@ export default function Navbar() {
                     >
                       <span className="flex items-center gap-2">
                         <span className={`w-2 h-2 rounded-full ${isAccent ? 'bg-accent' : 'bg-primary'} animate-pulse`} />
-                        {link.label} · {isAccent ? 'Corporate Cohorts' : '24 GHz Hardware'}
+                        {link.label} · {isAccent ? 'Welding · Painting' : '24 GHz Hardware'}
                       </span>
                       <ArrowRight className="w-4 h-4" />
                     </Link>

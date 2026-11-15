@@ -13,14 +13,10 @@ describe('Tier 1 - Feature 8: $1.1M B2B Value Proposition & High-Ticket Pricing'
     );
   });
 
-  it('T1.8.2: Corporate AI Training specifies high-ticket cohort pricing ($25k+ or Corporate Cohorts)', () => {
+  it('T1.8.2: Robot AI Training and Predictive Maintenance use project-quote B2B pricing', () => {
     const prodContent = readProjectFile('src/app/products/page.tsx') || '';
-    const pageContent = readProjectFile('src/app/page.tsx') || '';
-    const combined = prodContent + pageContent;
-    assert.ok(
-      combined.includes('Corporate Cohorts') || combined.includes('$25k') || combined.includes('$25,000') || combined.includes('25,000'),
-      'AI Training must specify high-ticket cohort pricing ($25k+ or Corporate Cohorts)'
-    );
+    assert.ok(prodContent.includes('Per-Cell Project Quote'), 'Robot AI Training must use per-cell project quotes');
+    assert.ok(prodContent.includes('Plant Assessment / Annual Plan'), 'Predictive Maintenance must use assessment / annual plan pricing');
   });
 
   it('T1.8.3: IndusEye RS3 specifies Pilot Evaluation / Volume RFQ pricing model', () => {
@@ -44,11 +40,11 @@ describe('Tier 1 - Feature 8: $1.1M B2B Value Proposition & High-Ticket Pricing'
     );
   });
 
-  it('T1.8.5: Contact form project selector includes B2B offerings (Pilot, Rollout, AI Training Cohort)', () => {
+  it('T1.8.5: Contact form project selector includes B2B offerings (Pilot, Rollout, Robot AI Training)', () => {
     const contactContent = readProjectFile('src/app/contact/page.tsx');
     assert.ok(contactContent, 'src/app/contact/page.tsx must exist');
     assert.ok(
-      contactContent.toLowerCase().includes('pilot') || contactContent.toLowerCase().includes('cohort') || contactContent.toLowerCase().includes('induseye'),
+      contactContent.toLowerCase().includes('pilot') || contactContent.toLowerCase().includes('robot arm ai training') || contactContent.toLowerCase().includes('induseye'),
       'Contact form project selector must feature enterprise B2B options'
     );
   });

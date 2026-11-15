@@ -2,54 +2,31 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { readProjectFile } from '../helpers/artifact-loader.mjs';
 
-describe('Tier 1 - Feature 7: Enterprise AI Training Showcase', () => {
-  it('T1.7.1: Module 1 covers Edge AI & Radar/Sensor Fusion', () => {
-    const pageContent = readProjectFile('src/app/page.tsx') || '';
-    const prodContent = readProjectFile('src/app/products/page.tsx') || '';
-    const combined = pageContent + prodContent;
-    assert.ok(
-      combined.toLowerCase().includes('edge ai') || combined.toLowerCase().includes('sensor fusion') || combined.toLowerCase().includes('radar'),
-      'AI Training must cover Edge AI / Sensor Fusion'
-    );
+const combined = () =>
+  ((readProjectFile('src/app/page.tsx') || '') + (readProjectFile('src/app/products/page.tsx') || '')).toLowerCase();
+
+describe('Tier 1 - Feature 7: Robot Arm AI Training & Predictive Maintenance Services', () => {
+  it('T1.7.1: AI Training targets 6-axis robot arms', () => {
+    assert.ok(combined().includes('6-axis robot arm'), 'AI Training must target 6-axis robot arms');
   });
 
-  it('T1.7.2: Module 2 covers Enterprise LLM & Agent Systems', () => {
-    const pageContent = readProjectFile('src/app/page.tsx') || '';
-    const prodContent = readProjectFile('src/app/products/page.tsx') || '';
-    const combined = pageContent + prodContent;
-    assert.ok(
-      combined.toLowerCase().includes('llm') || combined.toLowerCase().includes('agent'),
-      'AI Training must cover Enterprise LLMs / Agent Systems'
-    );
+  it('T1.7.2: Robot AI Training covers welding jobs', () => {
+    assert.ok(combined().includes('welding'), 'Robot AI Training must cover welding');
   });
 
-  it('T1.7.3: Module 3 covers Predictive Maintenance & Telemetry Anomaly Detection', () => {
-    const pageContent = readProjectFile('src/app/page.tsx') || '';
-    const prodContent = readProjectFile('src/app/products/page.tsx') || '';
-    const combined = pageContent + prodContent;
-    assert.ok(
-      combined.toLowerCase().includes('telemetry') || combined.toLowerCase().includes('predictive') || combined.toLowerCase().includes('anomaly'),
-      'AI Training must cover Predictive Telemetry / Anomaly Detection'
-    );
+  it('T1.7.3: Robot AI Training covers painting / coating jobs', () => {
+    assert.ok(combined().includes('painting'), 'Robot AI Training must cover painting');
   });
 
-  it('T1.7.4: Module 4 covers AI Governance, Ethics, or Enterprise ROI Frameworks', () => {
-    const pageContent = readProjectFile('src/app/page.tsx') || '';
-    const prodContent = readProjectFile('src/app/products/page.tsx') || '';
-    const combined = pageContent + prodContent;
-    assert.ok(
-      combined.toLowerCase().includes('governance') || combined.toLowerCase().includes('roi') || combined.toLowerCase().includes('operational'),
-      'AI Training must cover Governance or ROI Frameworks'
-    );
+  it('T1.7.4: Predictive Maintenance For Industries is offered as a service', () => {
+    const c = combined();
+    assert.ok(c.includes('predictive maintenance for industries'), 'Must offer Predictive Maintenance For Industries');
+    assert.ok(c.includes('id="predictive-maintenance"'), 'Homepage must have a #predictive-maintenance section');
   });
 
-  it('T1.7.5: Enterprise AI Training highlights corporate workforce enablement without agency lock-in', () => {
-    const pageContent = readProjectFile('src/app/page.tsx') || '';
-    const prodContent = readProjectFile('src/app/products/page.tsx') || '';
-    const combined = pageContent + prodContent;
-    assert.ok(
-      combined.toLowerCase().includes('cohort') || combined.toLowerCase().includes('enablement') || combined.toLowerCase().includes('workforce'),
-      'AI Training must emphasize corporate cohort / workforce enablement'
-    );
+  it('T1.7.5: Legacy corporate cohort training is removed', () => {
+    const c = combined();
+    assert.equal(c.includes('cohort'), false, 'Corporate cohort training must no longer be offered');
+    assert.equal(c.includes('enterprise ai training'), false, 'Enterprise AI Training must be replaced');
   });
 });

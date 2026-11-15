@@ -22,7 +22,7 @@ export default function Footer() {
               <span className="text-gradient">22-Automations</span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
-              Industrial Automation, Embedded Radar Hardware &amp; Enterprise AI Training.
+              Robot Arm AI Training, Predictive Maintenance &amp; Embedded Radar Hardware.
               Engineered and commissioned in Brampton &amp; the Greater Toronto Area.
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/80 border border-border/60 text-xs font-mono text-muted-foreground">
@@ -44,7 +44,12 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/#ai-training" className="hover:text-primary transition-colors flex items-center gap-1.5 text-white font-medium">
-                  <span className="w-2 h-2 rounded-full bg-accent" /> Enterprise AI Training
+                  <span className="w-2 h-2 rounded-full bg-accent" /> Robot Arm AI Training
+                </Link>
+              </li>
+              <li>
+                <Link href="/#predictive-maintenance" className="hover:text-primary transition-colors flex items-center gap-1.5 text-white font-medium">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400" /> Predictive Maintenance
                 </Link>
               </li>
               <li>

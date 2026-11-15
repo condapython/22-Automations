@@ -163,7 +163,7 @@ export default function CookieConsentBanner() {
                 )}
               </div>
               <p className="text-xs text-muted-foreground leading-snug max-w-2xl">
-                We use secure first-party cookies (`SameSite=Lax`) to protect form integrity and understand which organizations and regions visit our hardware &amp; AI training pages.
+                We use secure first-party cookies (`SameSite=Lax`) to protect form integrity and understand which organizations and regions visit our hardware, robotics &amp; maintenance pages.
               </p>
             </div>
           </div>

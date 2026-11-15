@@ -5,8 +5,8 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
 export const metadata = {
-  title: "About 22-Automations | Industrial Radar & Enterprise AI Training",
-  description: "Learn about 22-Automations: Ontario-based creators of IndusEye RS3 radar sensing hardware and providers of Enterprise AI Training programs."
+  title: "About 22-Automations | Robot AI Training, Predictive Maintenance & Radar",
+  description: "Learn about 22-Automations: Ontario-based creators of IndusEye RS3 radar sensing hardware and providers of AI training for 6-axis robot arms and predictive maintenance for industries."
 }
 
 export default function About() {
@@ -19,7 +19,7 @@ export default function About() {
       <section className="pt-32 pb-20 px-6">
         <div className="container mx-auto text-center">
           <Badge className="animate-pulse-glow mb-8" variant="secondary">
-            ⚡ Industrial Sensing &amp; Enterprise AI
+            ⚡ Industrial Robotics, Maintenance &amp; Sensing
           </Badge>
 
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
@@ -27,7 +27,7 @@ export default function About() {
           </h1>
 
           <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            We engineer ruggedized 24 GHz FMCW millimeter-wave radar hardware and deliver intensive Enterprise AI Training cohorts for commercial operators and corporate engineering departments.
+            We engineer ruggedized 24 GHz FMCW millimeter-wave radar hardware train 6-axis robot arms for welding, painting, and other jobs, and deliver AI predictive maintenance for industrial facilities.
           </p>
         </div>
       </section>
@@ -44,7 +44,7 @@ export default function About() {
                 Founded with a mission to solve critical physical sensing bottlenecks and upskill engineering workforces, 22-Automations emerged from the frontline challenges of high-duty industrial environments and rapid AI transformation.
               </p>
               <p className="text-lg text-muted-foreground mb-6">
-                We've helped industrial facilities and corporate engineering teams transform operations with autonomous radar sensing and enterprise AI training. Our systems have processed millions of vehicle and access cycles, saved countless hours of manual intervention, and delivered rapid ROI for our enterprise clients.
+                We've helped industrial facilities and corporate engineering teams transform operations with autonomous radar sensing, AI-trained robot cells, and predictive maintenance. Our systems have processed millions of vehicle and access cycles, saved countless hours of manual intervention, and delivered rapid ROI for our enterprise clients.
               </p>
               <div className="grid grid-cols-3 gap-4 mt-8">
                 <div className="text-center">
@@ -65,7 +65,7 @@ export default function About() {
               <div className="glass-effect p-8 rounded-2xl tech-border">
                 <h3 className="text-2xl font-bold text-gradient mb-4">Our Mission</h3>
                 <p className="text-muted-foreground mb-6">
-                  To engineer high-reliability 24 GHz industrial radar sensing systems and deliver world-class Enterprise AI Training, equipping organizations with sovereign technical capabilities and autonomous operations.
+                  To engineer high-reliability 24 GHz industrial radar sensing systems train 6-axis robot arms for real production jobs, and predict equipment failures before they stop the line.
                 </p>
                 <div className="space-y-3">
                   <div className="flex items-center space-x-3">
@@ -74,11 +74,11 @@ export default function About() {
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-accent rounded-full"></div>
-                    <span className="text-sm">Enterprise AI Training Cohorts</span>
+                    <span className="text-sm">AI Training for 6-Axis Robot Arms</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-primary rounded-full"></div>
-                    <span className="text-sm">Sovereign Industrial Capabilities</span>
+                    <span className="text-sm">Predictive Maintenance For Industries</span>
                   </div>
                 </div>
               </div>
@@ -120,11 +120,11 @@ export default function About() {
                     <div className="absolute inset-1 bg-accent/60 rounded-sm"></div>
                   </div>
                 </div>
-                <CardTitle className="text-2xl text-gradient">Workforce Empowerment</CardTitle>
+                <CardTitle className="text-2xl text-gradient">Robots That Learn the Job</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Through hands-on corporate engineering cohorts, we internalize AI competence within client teams, eliminating expensive consulting dependencies.
+                  We train robot arms on your real parts, welds, and coatings, and back every line with predictive maintenance so it keeps running.
                 </p>
               </CardContent>
             </Card>

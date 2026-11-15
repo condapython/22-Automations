@@ -17,7 +17,7 @@ const SUITE_STRUCTURE = [
       { name: 'Feature 4: AI Workflows -> AI Training Transition', file: 'tier1-features/feat4_ai_training_transition.test.mjs' },
       { name: 'Feature 5: Primary Offerings Navigation', file: 'tier1-features/feat5_primary_offerings_nav.test.mjs' },
       { name: 'Feature 6: IndusEye RS3 Enterprise Specifications', file: 'tier1-features/feat6_induseye_rs3_specs.test.mjs' },
-      { name: 'Feature 7: Enterprise AI Training Showcase', file: 'tier1-features/feat7_enterprise_ai_training.test.mjs' },
+      { name: 'Feature 7: Robot Arm AI Training & Predictive Maintenance', file: 'tier1-features/feat7_enterprise_ai_training.test.mjs' },
       { name: 'Feature 8: $1.1M B2B Value Proposition & High-Ticket Funnel', file: 'tier1-features/feat8_b2b_value_prop.test.mjs' },
       { name: 'Feature 9: Multi-Layer CSP & Security Headers', file: 'tier1-features/feat9_security_headers_csp.test.mjs' },
       { name: 'Feature 10: Form Validation & Anti-Tamper Security', file: 'tier1-features/feat10_form_anti_tamper.test.mjs' }
@@ -43,7 +43,7 @@ const SUITE_STRUCTURE = [
     files: [
       { name: 'Flow 3.1: Nav -> IndusEye RS3 -> Pilot Modal -> Form Dispatch', file: 'tier3-interactions/flow_nav_to_induseye_pilot.test.mjs' },
       { name: 'Flow 3.2: Nav -> AI Training -> Curriculum -> Contact RFQ', file: 'tier3-interactions/flow_nav_to_ai_training_inquiry.test.mjs' },
-      { name: 'Flow 3.3: Products Catalog 2-Column Grid -> Offering Detail -> RFQ', file: 'tier3-interactions/flow_catalog_to_enterprise_rfq.test.mjs' },
+      { name: 'Flow 3.3: Products Catalog 3-Column Grid -> Offering Detail -> RFQ', file: 'tier3-interactions/flow_catalog_to_enterprise_rfq.test.mjs' },
       { name: 'Flow 3.4: Multi-Layer Security Header Consistency Flow', file: 'tier3-interactions/flow_security_header_chain.test.mjs' },
       { name: 'Flow 3.5: Anti-Tamper Submission Lifecycle Flow', file: 'tier3-interactions/flow_anti_tamper_lifecycle.test.mjs' }
     ]
@@ -52,7 +52,7 @@ const SUITE_STRUCTURE = [
     tier: 'Tier 4: Real-World Enterprise Application Scenarios',
     files: [
       { name: 'Scenario 4.1: Auto Spa Multi-Bay Retrofit Procurement', file: 'tier4-scenarios/scenario_autospa_retrofit_procurement.test.mjs' },
-      { name: 'Scenario 4.2: Enterprise AI Training Corporate Cohort Booking', file: 'tier4-scenarios/scenario_enterprise_ai_cohort_booking.test.mjs' },
+      { name: 'Scenario 4.2: Robot Welding Cell AI Training Inquiry', file: 'tier4-scenarios/scenario_enterprise_ai_cohort_booking.test.mjs' },
       { name: 'Scenario 4.3: Corporate InfoSec Penetration & Security Audit Simulation', file: 'tier4-scenarios/scenario_corporate_security_audit.test.mjs' }
     ]
   }

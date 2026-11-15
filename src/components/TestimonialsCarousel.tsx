@@ -199,7 +199,7 @@ export default function TestimonialsCarousel() {
                     value={review}
                     onChange={(e) => setReview(e.target.value)}
                     className="bg-background/60 border-border/80 min-h-[80px] text-sm"
-                    placeholder="Share how IndusEye RS3 or Enterprise AI Training impacted your facility..."
+                    placeholder="Share how IndusEye RS3, robot AI training, or predictive maintenance impacted your facility..."
                   />
                 </div>
                 <Button

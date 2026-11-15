@@ -9,7 +9,7 @@ import { ArrowRight, ExternalLink } from 'lucide-react'
 
 export const metadata = {
   title: "Flagship Products & Offerings | 22-Automations",
-  description: "Explore 22-Automations flagship offerings: IndusEye RS3 24 GHz FMCW radar sensing hardware for auto spas, car washes, and fleet bays, and Enterprise AI Training programs."
+  description: "Explore 22-Automations flagship offerings: IndusEye RS3 24 GHz FMCW radar sensing hardware for auto spas, car washes, and fleet bays, AI training for 6-axis robot arms, and predictive maintenance for industries."
 }
 
 export default function Products() {
@@ -26,14 +26,25 @@ export default function Products() {
       isHardware: true
     },
     {
-      title: "Enterprise AI Training",
-      category: "Corporate Technical Enablement",
-      description: "Intensive, customized enterprise AI training programs for corporate engineering departments and operations leadership. Covering edge AI sensor fusion, enterprise LLMs, predictive maintenance telemetry, and AI governance.",
-      image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop",
-      features: ["Edge AI & FMCW Sensor Fusion", "Enterprise LLMs & Agent Architectures", "Predictive Maintenance Telemetry", "AI Governance & Security Controls"],
-      benefits: ["Internalize AI capabilities without agency lock-in", "Immediate engineering productivity gains", "Executive ROI & risk containment frameworks"],
-      price: "Corporate Cohorts & Intensives",
-      link: "/contact",
+      title: "AI Training for 6-Axis Robot Arms",
+      category: "Robotic AI Training",
+      description: "Job-specific AI training and commissioning for 6-axis industrial robot arms. We teach your robot cell to weld, paint, palletize, or tend machines, with vision-guided paths that adapt to real parts.",
+      image: "https://images.unsplash.com/photo-1647427060118-4911c9821b82?w=600&h=400&fit=crop",
+      features: ["Robotic Welding (MIG/TIG/Spot)", "Spray Painting & Coating", "Pick, Place & Palletizing", "Machine Tending & Finishing"],
+      benefits: ["Consistent weld and finish quality", "Less rework, overspray, and scrap", "Simulation-tested before on-site commissioning"],
+      price: "Per-Cell Project Quote",
+      link: "/#ai-training",
+      isHardware: false
+    },
+    {
+      title: "Predictive Maintenance For Industries",
+      category: "Industrial Reliability",
+      description: "AI models that watch vibration, temperature, current, and PLC data to predict motor, bearing, gearbox, and robot joint failures before they stop production.",
+      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop",
+      features: ["Vibration & Thermal Sensing", "Failure Prediction (RUL) Models", "PLC / SCADA / OPC UA", "Live Health Dashboards"],
+      benefits: ["Fewer unplanned breakdowns", "Repairs planned around production", "Longer equipment life"],
+      price: "Plant Assessment / Annual Plan",
+      link: "/#predictive-maintenance",
       isHardware: false
     }
   ]
@@ -77,14 +88,14 @@ export default function Products() {
           <div className="text-center mb-16 space-y-3">
             <div className="text-xs font-mono uppercase tracking-wider text-primary">Flagship B2B Offerings</div>
             <h2 className="text-4xl md:text-5xl font-bold text-white tracking-tight">
-              Industrial Hardware &amp; Enterprise AI Training
+              Robot AI Training, Predictive Maintenance &amp; Radar Hardware
             </h2>
             <p className="text-base text-muted-foreground max-w-2xl mx-auto">
-              Engineered systems and workforce enablement built to eliminate operational bottlenecks, automate physical access, and scale performance.
+              Robots trained for the job, machines that warn before they fail, and access sensing that never false-triggers.
             </p>
           </div>
 
-          <div id="ai-training" className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div id="ai-training" className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {products.map((product, index) => (
               <Card key={index} className="tech-border bg-card/40 hover:bg-card/70 hover:border-primary/50 transition-all duration-300 group overflow-hidden flex flex-col justify-between">
                 <div>
@@ -154,7 +165,7 @@ export default function Products() {
                     {product.link ? (
                       <Link href={product.link} className="flex-1">
                         <Button variant="default" size="sm" className="w-full text-xs font-bold gap-1">
-                          {product.isHardware ? 'IndusEye RS3 Deep Dive' : 'Explore Cohorts'} <ArrowRight className="w-3.5 h-3.5" />
+                          {product.isHardware ? 'IndusEye RS3 Deep Dive' : 'Learn More'} <ArrowRight className="w-3.5 h-3.5" />
                         </Button>
                       </Link>
                     ) : (
