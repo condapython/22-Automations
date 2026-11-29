@@ -36,7 +36,7 @@ about: 2 to 4 comma-separated entities (products, technologies)
 - Product facts come only from this repo's pages (`src/app/`, `src/components/`) or `public/llms.txt`. Never invent specs, prices, client names or results.
 - General engineering explanations (how radar, sensors, PLCs or welding work) are fine; keep them accurate and modest.
 - Do not use these unverified claims: "100% reliability", "100% trigger accuracy", "99.98%", "34+ bays", "$180,000" or other case-study dollar figures, "SOC2". They can be added once the owner confirms the source.
-- The only approved testimonial: "The radar increased our bay throughput by 340%." — Jay, owner, IN N OUT Carwash.
+- No customer testimonials or client names are approved for the blog. Do not quote or name any customer (including the IN N OUT Carwash quote on the homepage) unless the owner adds written approval here.
 - Never put IndusEye RS3 prices in a post. Point readers to a consultation or the 30-day pilot.
 - Do not write the strings "AI-GEO" or "POS CRM" anywhere (the test suite forbids them).
 

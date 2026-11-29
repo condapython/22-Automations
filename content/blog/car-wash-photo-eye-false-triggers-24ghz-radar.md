@@ -51,10 +51,6 @@ The stated detection distance is up to 2 m.
 
 The same problem shows up wherever light sensors meet weather or vapour: transit and fleet maintenance bays with constant traffic, loading docks in rain and sun, and high-speed rolling doors. Radar keeps detecting when the air is full of spray, dust or fog.
 
-## What do operators say?
-
-> "The radar increased our bay throughput by 340%." — Jay, owner, IN N OUT Carwash
-
 ## How can you test it in your own bay?
 
 22-Automations offers a [30-day on-site pilot unit](/products/sensing-unit/). The unit ships pre-calibrated, so you can run it in a live bay and compare it against your current sensors before deciding.
