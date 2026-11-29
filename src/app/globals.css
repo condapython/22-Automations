@@ -188,3 +188,81 @@
     box-shadow: 0 0 30px hsla(var(--primary), 0.6);
   }
 }
+/* Engineering blog article body (Markdown rendered from /content/blog) */
+.blog-content {
+  color: hsl(var(--foreground) / 0.9);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+.blog-content > * + * {
+  margin-top: 1.25rem;
+}
+.blog-content h2 {
+  margin-top: 3rem;
+  font-size: 1.75rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #fff;
+}
+.blog-content h3 {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #fff;
+}
+.blog-content a {
+  color: hsl(var(--primary));
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.blog-content strong {
+  color: #fff;
+  font-weight: 600;
+}
+.blog-content ul,
+.blog-content ol {
+  padding-left: 1.5rem;
+}
+.blog-content ul {
+  list-style: disc;
+}
+.blog-content ol {
+  list-style: decimal;
+}
+.blog-content li + li {
+  margin-top: 0.5rem;
+}
+.blog-content blockquote {
+  border-left: 3px solid hsl(var(--primary));
+  padding: 0.75rem 1.25rem;
+  background: hsl(var(--card) / 0.6);
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: italic;
+}
+.blog-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+.blog-content th,
+.blog-content td {
+  border: 1px solid hsl(var(--border));
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+  vertical-align: top;
+}
+.blog-content th {
+  background: hsl(var(--secondary));
+  color: #fff;
+  font-weight: 600;
+}
+.blog-content code {
+  font-family: var(--font-source-code-pro), monospace;
+  font-size: 0.9em;
+  background: hsl(var(--secondary));
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+}

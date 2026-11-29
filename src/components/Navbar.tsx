@@ -43,6 +43,7 @@ export default function Navbar() {
     { label: 'Products', href: '/products' },
     { label: 'Case Studies', href: '/portfolio' },
     { label: 'About', href: '/about' },
+    { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' }
   ]
 
