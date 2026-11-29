@@ -35,7 +35,14 @@ about: 2 to 4 comma-separated entities (products, technologies)
 
 - Product facts come only from this repo's pages (`src/app/`, `src/components/`) or `public/llms.txt`. Never invent specs, prices, client names or results.
 - General engineering explanations (how radar, sensors, PLCs or welding work) are fine; keep them accurate and modest.
-- Do not use these unverified claims: "100% reliability", "100% trigger accuracy", "99.98%", "34+ bays", "$180,000" or other case-study dollar figures, "SOC2". They can be added once the owner confirms the source.
+- Approved figures (the owner confirmed on 2026-11-29 that these can be backed up). Always say which deployment a figure comes from and link [/portfolio/](/portfolio/). Keep clients anonymous, as the case studies do.
+  - Commercial car wash rollout: IndusEye RS3 replaced photoelectric sensors across 34 high-volume wash bays; 99.98% vehicle detection accuracy under heavy foam; zero optical wash-tunnel false stops; an estimated $180,000 in annual downtime savings.
+  - Tier-1 logistics hub: radar dock access across 18 dock bays with 1000 lb holding-force interlocks; 4.2-minute reduction in dock entry turnaround; $220,000 annualized throughput gain.
+  - Commercial fleet depot perimeter gate: replaced saw-cut ground loops; zero cold-weather misfires down to -35°C; $65,000 saved in civil asphalt cutting costs.
+  - Site-wide figures: 34+ commercial auto spa bays active; 99.98% sensor uptime and detection; 99.9% uptime delivered; payback typically under 90 days (never as a guarantee).
+  - "100% foam and steam immunity" / "100% reliability": only as a field-test result (for example, "zero false stops across the 34-bay rollout"), never as a blanket promise for every site.
+  - SOC 2: mention only in content about data security or procurement, worded as the contact page states it.
+- Never use "$1.1M+ Target B2B Pipeline Impact": it is an internal sales target, not a customer result.
 - No customer testimonials or client names are approved for the blog. Do not quote or name any customer (including the IN N OUT Carwash quote on the homepage) unless the owner adds written approval here.
 - Never put IndusEye RS3 prices in a post. Point readers to a consultation or the 30-day pilot.
 - Do not write the strings "AI-GEO" or "POS CRM" anywhere (the test suite forbids them).

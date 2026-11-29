@@ -51,6 +51,10 @@ The stated detection distance is up to 2 m.
 
 The same problem shows up wherever light sensors meet weather or vapour: transit and fleet maintenance bays with constant traffic, loading docks in rain and sun, and high-speed rolling doors. Radar keeps detecting when the air is full of spray, dust or fog.
 
+## What results has radar sensing delivered in wash bays?
+
+In a commercial multi-bay car wash rollout, IndusEye RS3 units replaced photoelectric sensors across 34 high-volume wash bays. The [case study](/portfolio/) reports 99.98% vehicle detection accuracy under heavy foam, zero optical wash-tunnel false stops, and an estimated $180,000 in annual downtime savings.
+
 ## How can you test it in your own bay?
 
 22-Automations offers a [30-day on-site pilot unit](/products/sensing-unit/). The unit ships pre-calibrated, so you can run it in a live bay and compare it against your current sensors before deciding.
@@ -59,7 +63,7 @@ The same problem shows up wherever light sensors meet weather or vapour: transit
 
 ### Does 24 GHz radar work in a car wash tunnel full of foam?
 
-Yes. Radio waves at 24 GHz are far less affected by foam, mist and steam than the light beam a photo-eye uses.
+Yes. Radio waves at 24 GHz are far less affected by foam, mist and steam than the light beam a photo-eye uses. In a 34-bay commercial rollout, IndusEye RS3 recorded 99.98% detection accuracy under heavy foam.
 
 ### How far does IndusEye RS3 detect?
 
