@@ -1,6 +1,6 @@
 # Weekly Instagram reels: rules for the automated run
 
-Every week the scheduled run makes **4 reels** (posted every other day: Mon, Wed, Fri, Sun at 12:00 Toronto = 17:00 UTC)
+Every week the scheduled run fills **4 slots** (Mon, Wed, Fri, Sun of next week at 12:00 Toronto; a slot that already has a Scheduled reel is kept and not filled again)
 and adds them to `public/reels/queue.json`. The owner's Mac posts each one when its time comes, unless the owner marked it
 **Removed** in the Lead Tracker "Reel Queue" tab or paused posting.
 
