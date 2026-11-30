@@ -1,0 +1,61 @@
+# Weekly Instagram reels: rules for the automated run
+
+Every week the scheduled run makes **4 reels** (posted every other day: Mon, Wed, Fri, Sun at 12:00 Toronto = 17:00 UTC)
+and adds them to `public/reels/queue.json`. The owner's Mac posts each one when its time comes, unless the owner marked it
+**Removed** in the Lead Tracker "Reel Queue" tab or paused posting.
+
+## Audiences (rotate, at least 3 different ones per week)
+- **IndusEye RS3** (`"product": "rs3"`): car washes & detailers, window/entry door/patio door manufacturers and installers,
+  construction sites, realtors, jewellery shops, fleet bays and industrial docks.
+- **POS + payments, powered by Helcim** (`"product": "pos"`): any retail shop. At most 1 POS reel per week.
+
+## Topics: from this week's trends
+Research with web search before writing (news, trade columns, Reddit/LinkedIn/Instagram/TikTok trend round-ups, Canadian/GTA news):
+weather (freeze-thaw, snow, salt season), retail theft and break-in news, construction site theft, holiday rush, card-fee news,
+car-wash season, a popular meme *format* or hook ("POV:", "Nobody: / Your photo eye:", "Things that live rent-free…").
+Each reel needs one clear link from the trend to the product. Put the source URL(s) in `"sources"`.
+
+Allowed: original text and visuals using a trend's format. **Not allowed:** meme images, video clips, logos, characters, song
+lyrics or trending audio from others; real people's names or faces; naming or mocking competitors; politics or tragedies
+(no "after the shooting/fire…" hooks); fake news or statistics.
+
+## Facts: only these (anything else is banned)
+- RS3: 24 GHz FMCW radar + infrared sensor + HD camera; drives a 1,000 lb mag-lock; wires into standard relays and PLCs;
+  ESP32-S3 controller, 10A relay; built in the GTA with local parts and engineering support; 30-day on-site pilot.
+- RS3 field results, always with their attribution in the `source` line:
+  34-bay car wash: 99.98% detection under heavy foam, zero false stops; 18-bay logistics: 4.2 min faster;
+  fleet depot perimeter gate: zero misfires down to −35°C.
+- **Never** an RS3 price. Never "$1.1M+", never customer testimonials or quotes, never "guaranteed" results for RS3.
+- POS: hardware $1,199 one-time; software $599 one-time or $49.92/month for 12 months; payments powered by Helcim;
+  Interac debit from 9¢ (12¢ tap); credit at interchange-plus; accepts tap, chip, Apple Pay, Google Pay;
+  with hardware + software: 1 year hardware replacement + software support.
+- A number from the news may appear only in a `stat` scene with its source (publisher + year) on screen and the URL in `sources`.
+- No fake urgency ("only 2 left", "ends tonight").
+
+## Spec format (`tools/reels/specs/<id>.json`)
+`id` = `YYYY-MM-DD-short-slug` (the publish date). Fields: `product`, `accent` (rs3: cyan/gold/orange; pos: green),
+`voice` (rotate: am_michael, am_fenrir, af_heart, af_bella, bm_george, af_nicole), `speed` 1.05–1.15, `publish_at`,
+`topic`, `sources`, `caption`, `scenes`.
+
+Each scene has `type` and `vo` (one spoken sentence, spell acronyms like "R S 3", "H D", "P O S"; numbers in words).
+Scene types:
+- `hook` {lines[], bg: door|gate|rain|blueprint|counter|grid, alert?}: first 2 seconds; a punchy question or POV line.
+- `text` {lines[], alert?}: short kinetic text (max 3 lines, ~14 characters per line).
+- `product` {lines[], radar?, rain?}: RS3 3D reveal (rs3 only).
+- `sensors` {lines[], labels{radar, ir, camera}}: the three sensors (rs3 only).
+- `pcb` {lines[]}: real controller board with relay + ESP32 callouts (rs3 only).
+- `truck` {lines[]}: truck confirmed at a gate (rs3 only).
+- `stat` {big, lines[], source}: one big number with its source.
+- `pos_rates`, `pos_exploded` {title}, `pos_pricing`, `pos_guarantee`: POS scenes (pos only).
+- `cta` {word, sub, lines?}: always last. Words: SECURE, GATE, WASH, PARTNER, DOOR, POS, PILOT.
+
+Length: 6–8 scenes, 18–30 seconds. The first scene must hook in under 2 seconds.
+
+## Caption
+Hook line, 2–3 short lines of value, CTA "Comment <WORD> …", 5–6 hashtags incl. #22Automations, max 2,200 characters.
+POS captions must say "powered by Helcim".
+
+## Checks before pushing
+1. `python3 tools/reels/make_reel.py <spec> --stills`, then look at every still: no cut-off or overlapping text.
+2. Full render; `ffprobe` shows 1080x1920, 30 fps, AAC audio; duration 15–35 s.
+3. Re-read every caption and VO line against the Facts list. Remove anything not on it.
