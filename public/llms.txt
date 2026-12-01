@@ -1,0 +1,23 @@
+# 22-Automations
+
+> 22-Automations is an industrial automation company in Brampton and the Greater Toronto Area, Ontario, Canada. It builds IndusEye RS3, a 24 GHz FMCW radar sensing and access-control unit for car washes, auto spas, fleet bays and high-duty doors, and provides AI training for 6-axis robot arms and AI predictive maintenance for industrial facilities.
+
+## Products and services
+
+- [IndusEye RS3](https://22automations.com/products/sensing-unit/): Sensing and access controller combining 24 GHz FMCW radar, an HD cat-eye optical sensor and ambient light sensing. Stated detection distance up to 2 m. Integrates with 1000 lb (about 500 kg-force) magnetic locks and industrial gate motors; PLC, CAN bus and relay interfaces. Detergent-resistant polymer enclosure made from recycled industrial polymers in the Greater Toronto Area. A 30-day on-site pilot unit is available.
+- [Robot arm AI training](https://22automations.com/#ai-training): Training the AI that drives 6-axis industrial robot arms for welding, spray painting and coating, pick-and-place and palletizing, and machine tending. Delivered as cell assessment, simulation and training, then on-site commissioning.
+- [Predictive maintenance](https://22automations.com/#predictive-maintenance): Vibration, thermal and motor-current sensors connected to PLCs over Modbus, OPC UA or CAN, with AI models that flag developing motor, bearing, gearbox and robot-joint faults.
+
+## Key pages
+
+- [Products](https://22automations.com/products/)
+- [Case studies](https://22automations.com/portfolio/)
+- [About](https://22automations.com/about/)
+- [Contact and pilot requests](https://22automations.com/contact/)
+- [Engineering blog](https://22automations.com/blog/)
+
+## Contact
+
+- Location: Brampton and the Greater Toronto Area, Ontario, Canada
+- Phone: +1 (437) 808-4197
+- Email: automations.22@outlook.com
