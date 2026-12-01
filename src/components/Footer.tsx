@@ -106,8 +106,8 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-accent shrink-0" />
-                <a href="mailto:automations.22@outlook.com" className="hover:text-primary transition-colors break-all">
-                  automations.22@outlook.com
+                <a href="mailto:ashutoshmodh@22automations.ca" className="hover:text-primary transition-colors break-all">
+                  ashutoshmodh@22automations.ca
                 </a>
               </li>
             </ul>

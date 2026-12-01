@@ -2,7 +2,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import type { ReactNode } from 'react'
 
-export const LEGAL_EMAIL = 'automations.22@outlook.com'
+export const LEGAL_EMAIL = 'ashutoshmodh@22automations.ca'
 export const LEGAL_UPDATED = 'November 29, 2026'
 
 export default function LegalPage({ title, intro, children }: { title: string; intro: string; children: ReactNode }) {

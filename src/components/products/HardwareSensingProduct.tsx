@@ -61,7 +61,7 @@ export default function HardwareSensingProduct({
     fax_number: ''
   })
 
-  const RECIPIENT_EMAIL = 'automations.22@outlook.com'
+  const RECIPIENT_EMAIL = 'ashutoshmodh@22automations.ca'
 
   const getDeploymentLabel = (mode: DeploymentEnvironment) => {
     switch (mode) {

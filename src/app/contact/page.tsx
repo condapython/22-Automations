@@ -116,7 +116,7 @@ export default function Contact() {
       return
     }
 
-    const RECIPIENT_EMAIL = 'automations.22@outlook.com'
+    const RECIPIENT_EMAIL = 'ashutoshmodh@22automations.ca'
     const visitorSummary = getVisitorSummaryForLead()
     const visitorBlock = Object.entries(visitorSummary)
       .map(([k, v]) => `${k.padEnd(24, ' ')}: ${v}`)
@@ -181,8 +181,8 @@ export default function Contact() {
     {
       title: "Direct Email",
       description: "Enterprise inquiries & RFQs",
-      value: "automations.22@outlook.com",
-      href: "mailto:automations.22@outlook.com",
+      value: "ashutoshmodh@22automations.ca",
+      href: "mailto:ashutoshmodh@22automations.ca",
       icon: Mail
     },
     {
