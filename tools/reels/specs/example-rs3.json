@@ -1,0 +1,59 @@
+{
+ "id": "example-rs3",
+ "product": "rs3",
+ "accent": "cyan",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "publish_at": "2026-12-09T17:00:00Z",
+ "topic": "Winter foam and salt spray at car washes",
+ "caption": "Example spec (not queued).",
+ "sources": [],
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "rain",
+   "vo": "Salt season is here.",
+   "lines": [
+    "SALT SEASON",
+    "IS HERE."
+   ]
+  },
+  {
+   "type": "text",
+   "vo": "And your photo eyes are already guessing.",
+   "lines": [
+    "YOUR PHOTO EYES",
+    "ARE GUESSING."
+   ],
+   "alert": true
+  },
+  {
+   "type": "product",
+   "vo": "IndusEye R S 3 sees through foam and spray.",
+   "lines": [
+    "SEES THROUGH",
+    "FOAM & SPRAY."
+   ]
+  },
+  {
+   "type": "sensors",
+   "vo": "Radar, infrared and an H D camera confirm every car."
+  },
+  {
+   "type": "stat",
+   "vo": "At one thirty-four bay wash: ninety-nine point nine eight percent detection under heavy foam.",
+   "big": "99.98%",
+   "lines": [
+    "DETECTION",
+    "UNDER HEAVY FOAM"
+   ],
+   "source": "34-bay car wash field test"
+  },
+  {
+   "type": "cta",
+   "vo": "Comment, wash, for a thirty-day on-site pilot.",
+   "word": "WASH",
+   "sub": "for a 30-day on-site pilot"
+  }
+ ]
+}
