@@ -120,6 +120,8 @@ export default function Footer() {
             <Link href="/about" className="hover:text-primary transition-colors">Security &amp; Safety</Link>
             <Link href="/products/sensing-unit" className="hover:text-primary transition-colors">Hardware Specs</Link>
             <Link href="/contact" className="hover:text-primary transition-colors">Support</Link>
+            <Link href="/privacy/" className="hover:text-primary transition-colors">Privacy</Link>
+            <Link href="/data-deletion/" className="hover:text-primary transition-colors">Data Deletion</Link>
             <button
               type="button"
               onClick={handleOpenCookieSettings}
