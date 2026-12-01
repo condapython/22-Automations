@@ -182,8 +182,8 @@ export default function Navbar() {
               <a href="tel:4378084197" className="flex items-center gap-2 hover:text-primary transition-colors">
                 <Phone className="w-3.5 h-3.5 text-primary" /> +1 (437) 808-4197
               </a>
-              <a href="mailto:automations.22@outlook.com" className="flex items-center gap-2 hover:text-primary transition-colors">
-                <Mail className="w-3.5 h-3.5 text-accent" /> automations.22@outlook.com
+              <a href="mailto:ashutoshmodh@22automations.ca" className="flex items-center gap-2 hover:text-primary transition-colors">
+                <Mail className="w-3.5 h-3.5 text-accent" /> ashutoshmodh@22automations.ca
               </a>
             </div>
           </div>

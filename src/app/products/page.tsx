@@ -229,8 +229,8 @@ export default function Products() {
             </div>
             <div className="text-xs font-mono text-muted-foreground border-t border-border/40 pt-6">
               Engineering desk:{' '}
-              <a href="mailto:automations.22@outlook.com" className="text-primary hover:underline font-semibold mx-1">
-                automations.22@outlook.com
+              <a href="mailto:ashutoshmodh@22automations.ca" className="text-primary hover:underline font-semibold mx-1">
+                ashutoshmodh@22automations.ca
               </a>{' '}
               | Tel:{' '}
               <a href="tel:4378084197" className="text-primary hover:underline font-semibold mx-1">
