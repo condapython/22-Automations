@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-04-salt-season-wash",
+ "product": "rs3",
+ "accent": "cyan",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "publish_at": "2026-12-04T16:11:00Z",
+ "topic": "Salt season rush at GTA car washes: foam and spray vs entrance sensors",
+ "sources": [
+  "https://www.toronto.ca/news/city-of-toronto-winter-road-operations/",
+  "https://caaneo.ca/magazine/drive/7-tips-keeping-your-car-clean-winter/"
+ ],
+ "caption": "Salt trucks are out. The car wash line is about to get long.\nWinter washes mean heavy foam, spray and steam, exactly when cheap entrance sensors start guessing and false stops pile up.\nIndusEye RS3 uses radar, infrared and an HD camera to confirm every car. At a 34-bay car wash: 99.98% detection under heavy foam, zero false stops.\nComment WASH for a 30-day on-site pilot.\n#carwash #carwashbusiness #autodetailing #wintercarcare #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "rain",
+   "vo": "P O V: the salt trucks just came out.",
+   "lines": [
+    "POV: SALT",
+    "TRUCKS ARE OUT"
+   ]
+  },
+  {
+   "type": "text",
+   "vo": "Every car in the city needs a wash. Your line is about to explode.",
+   "lines": [
+    "YOUR WASH LINE",
+    "IS ABOUT TO",
+    "EXPLODE."
+   ]
+  },
+  {
+   "type": "text",
+   "vo": "And in heavy foam and steam, your entrance sensor starts guessing.",
+   "lines": [
+    "FOAM + STEAM =",
+    "SENSOR",
+    "GUESSING."
+   ],
+   "alert": true
+  },
+  {
+   "type": "product",
+   "vo": "IndusEye R S 3 sees through foam and spray.",
+   "lines": [
+    "SEES THROUGH",
+    "FOAM & SPRAY."
+   ],
+   "rain": true
+  },
+  {
+   "type": "sensors",
+   "vo": "Radar, infrared and an H D camera confirm every car."
+  },
+  {
+   "type": "stat",
+   "vo": "At one thirty-four bay wash: ninety-nine point nine eight percent detection under heavy foam, and zero false stops.",
+   "big": "99.98%",
+   "lines": [
+    "DETECTION",
+    "UNDER HEAVY FOAM"
+   ],
+   "source": "34-bay car wash field test"
+  },
+  {
+   "type": "cta",
+   "vo": "Comment, wash, for a thirty-day on-site pilot.",
+   "word": "WASH",
+   "sub": "for a 30-day on-site pilot"
+  }
+ ]
+}

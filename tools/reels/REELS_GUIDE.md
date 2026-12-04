@@ -1,15 +1,16 @@
-# Weekly Instagram reels: rules for the automated run
+# Daily Instagram reels: rules for the automated run
 
-Every week the scheduled run fills **4 slots** (Mon, Wed, Fri, Sun of next week at 12:00 Toronto; a slot that already has a Scheduled reel is kept and not filled again)
-and adds them to `public/reels/queue.json`. The owner's Mac posts each one when its time comes, unless the owner marked it
+Every evening the scheduled run makes **1 reel for tomorrow at 11:11 Toronto** (16:11Z in winter/EST, 15:11Z in summer/EDT),
+ready by 19:30 so the owner can check it at night. If tomorrow already has a Scheduled reel, the run makes nothing.
+New reels are added to `public/reels/queue.json`. The owner's Mac posts each one when its time comes, unless the owner marked it
 **Removed** in the Lead Tracker "Reel Queue" tab or paused posting.
 
-## Audiences (rotate, at least 3 different ones per week)
+## Audiences (rotate: never the same audience two days in a row, at least 4 different ones per 7 days)
 - **IndusEye RS3** (`"product": "rs3"`): car washes & detailers, window/entry door/patio door manufacturers and installers,
   construction sites, realtors, jewellery shops, fleet bays and industrial docks.
-- **POS + payments, powered by Helcim** (`"product": "pos"`): any retail shop. At most 1 POS reel per week.
+- **POS + payments, powered by Helcim** (`"product": "pos"`): any retail shop. At most 2 POS reels per 7 days, never two days in a row.
 
-## Topics: from this week's trends
+## Topics: from this week's trends (last 7 days)
 Research with web search before writing (news, trade columns, Reddit/LinkedIn/Instagram/TikTok trend round-ups, Canadian/GTA news):
 weather (freeze-thaw, snow, salt season), retail theft and break-in news, construction site theft, holiday rush, card-fee news,
 car-wash season, a popular meme *format* or hook ("POV:", "Nobody: / Your photo eye:", "Things that live rent-free…").
