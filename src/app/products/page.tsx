@@ -9,7 +9,7 @@ import { ArrowRight, ExternalLink } from 'lucide-react'
 
 export const metadata = {
   title: "Flagship Products & Offerings | 22-Automations",
-  description: "Explore 22-Automations flagship offerings: IndusEye RS3 24 GHz FMCW radar sensing hardware for auto spas, car washes, and fleet bays, AI training for 6-axis robot arms, and predictive maintenance for industries."
+  description: "Explore 22-Automations flagship offerings: IndusEye RS3 24 GHz FMCW radar sensing hardware for auto spas, car washes, and fleet bays, AI training for 6-axis robot arms, predictive maintenance for industries, and a retail POS that also takes crypto."
 }
 
 export default function Products() {
@@ -45,6 +45,17 @@ export default function Products() {
       benefits: ["Fewer unplanned breakdowns", "Repairs planned around production", "Longer equipment life"],
       price: "Plant Assessment / Annual Plan",
       link: "/#predictive-maintenance",
+      isHardware: false
+    },
+    {
+      title: "Retail POS with Crypto",
+      category: "Retail POS",
+      description: "A retail POS from an Ontario team that also takes crypto. Card payments are powered by Helcim: Interac debit from 9¢ (12¢ tap) and credit at interchange-plus. Crypto runs on our own checkout.",
+      image: "/assets/products/pos-terminal.png",
+      features: ["Tap & Chip", "Apple & Google Pay", "Crypto Payments", "Interchange-Plus"],
+      benefits: ["Hardware $1,199 one-time", "Software $599 one-time or $49.92/mo for 12 months", "Hardware + software: 1 year replacement & support"],
+      price: "From $1,199",
+      link: "",
       isHardware: false
     }
   ]

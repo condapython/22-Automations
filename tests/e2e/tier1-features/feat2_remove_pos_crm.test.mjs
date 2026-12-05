@@ -48,14 +48,22 @@ describe('Tier 1 - Feature 2: Complete Removal of POS CRM Software', () => {
     );
   });
 
-  it('T1.2.5: Product catalog items array contains zero POS category items', () => {
+  it('T1.2.5: Product catalog has no POS CRM / auto spa POS software items', () => {
+    // The retail POS terminal (card payments powered by Helcim + crypto) is allowed back in
+    // the catalog as of Dec 2026 (owner decision). The old POS CRM software stays removed.
     const content = readProjectFile('src/app/products/page.tsx');
     assert.ok(content, 'src/app/products/page.tsx must exist');
-    const hasPosCategory = /category:\s*["'][^"']*POS[^"']*["']/i.test(content);
+    const hasPosCrmCategory = /category:\s*["'][^"']*(POS\s*&?\s*CRM|Auto Spa POS)[^"']*["']/i.test(content);
     assert.equal(
-      hasPosCategory,
+      hasPosCrmCategory,
       false,
-      'Products catalog should have no product with category containing POS'
+      'Products catalog should have no POS CRM software category'
     );
+  });
+
+  it('T1.2.6: Retail POS card says card payments are powered by Helcim and makes no exclusivity claim', () => {
+    const content = readProjectFile('src/app/products/page.tsx');
+    assert.ok(content.includes('powered by Helcim'), 'POS card must say card payments are powered by Helcim');
+    assert.equal(/only (one|pos)|first in ontario/i.test(content), false, 'No exclusivity claims');
   });
 });
