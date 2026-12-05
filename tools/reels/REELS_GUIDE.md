@@ -30,6 +30,10 @@ lyrics or trending audio from others; real people's names or faces; naming or mo
 - POS: hardware $1,199 one-time; software $599 one-time or $49.92/month for 12 months; payments powered by Helcim;
   Interac debit from 9¢ (12¢ tap); credit at interchange-plus; accepts tap, chip, Apple Pay, Google Pay;
   with hardware + software: 1 year hardware replacement + software support.
+- POS crypto: the POS also accepts crypto through 22.Automations' own crypto checkout (Helcim handles card payments
+  only, never say Helcim processes crypto). Allowed wording: "accepts crypto", "a POS from an Ontario team that also
+  takes crypto". Never "the only one in Ontario", "first", "only" or any other exclusivity claim. Never name a coin,
+  network, fee or settlement time for crypto (none confirmed yet).
 - A number from the news may appear only in a `stat` scene with its source (publisher + year) on screen and the URL in `sources`.
 - No fake urgency ("only 2 left", "ends tonight").
 
