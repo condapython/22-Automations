@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-06-truck-yard-3am",
+ "product": "rs3",
+ "accent": "gold",
+ "voice": "bm_george",
+ "speed": 1.15,
+ "publish_at": "2026-12-06T16:11:00Z",
+ "topic": "Truck yard theft in the GTA: know what's at your yard gate at 3 AM",
+ "sources": [
+  "https://www.yrp.ca/news/four-charged-two-wanted-36-million-stolen-tractor-trailers-investigation",
+  "https://www.trucknews.com/transportation/police-recover-stolen-trucks-trailers-worth-3-6-million-from-brampton-ont-yard/1003225160/"
+ ],
+ "caption": "3 AM at your truck yard. Do you know what's at the gate?\nThis fall, York Regional Police recovered 37 stolen or re-VINed tractor-trailers, worth an estimated $3.6M, from one GTA trucking yard.\nIndusEye RS3 checks what's at your gate with radar, infrared and an HD camera, and drives a 1,000 lb mag-lock. At a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA. Comment PILOT and we'll DM you about a 30-day on-site pilot.\n#fleetmanagement #trucking #cargotheft #yardsecurity #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "gate",
+   "alert": true,
+   "vo": "P O V: it's three A M at your truck yard.",
+   "lines": [
+    "POV: 3 AM",
+    "AT YOUR",
+    "TRUCK YARD"
+   ]
+  },
+  {
+   "type": "stat",
+   "vo": "This fall, York police recovered three point six million in stolen rigs from one G T A yard.",
+   "big": "$3.6M",
+   "lines": [
+    "STOLEN RIGS",
+    "RECOVERED"
+   ],
+   "source": "York Regional Police, 2026"
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "vo": "So who's at your gate right now?",
+   "lines": [
+    "WHO'S AT",
+    "YOUR GATE",
+    "RIGHT NOW?"
+   ]
+  },
+  {
+   "type": "truck",
+   "vo": "IndusEye R S 3 checks what's at the gate with radar, infrared and an H D camera.",
+   "lines": [
+    "TRUCK",
+    "CONFIRMED."
+   ]
+  },
+  {
+   "type": "product",
+   "vo": "And it drives a one thousand pound mag-lock.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK."
+   ]
+  },
+  {
+   "type": "stat",
+   "vo": "One fleet depot gate: zero misfires, down to minus thirty-five.",
+   "big": "−35°C",
+   "lines": [
+    "ZERO MISFIRES"
+   ],
+   "source": "Fleet depot perimeter gate field test"
+  },
+  {
+   "type": "cta",
+   "vo": "Comment, pilot, for a thirty-day on-site pilot.",
+   "word": "PILOT",
+   "sub": "for a 30-day on-site pilot"
+  }
+ ]
+}
