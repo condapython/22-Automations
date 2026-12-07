@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-08-dock-peak-week",
+ "product": "rs3",
+ "accent": "orange",
+ "voice": "af_bella",
+ "speed": 1.1,
+ "publish_at": "2026-12-08T16:11:00Z",
+ "topic": "Holiday shipping peak at warehouse loading docks: every minute at the dock door counts",
+ "sources": [
+  "https://partnparcel.com/shipping-optimization/holiday-shipping-deadlines-canada/",
+  "https://www.thecanadastory.com/2026/11/canada-post-holiday-shipping-deadlines-2026-domestic-international.html"
+ ],
+ "caption": "POV: peak shipping week at your loading dock.\nCanada Post's last regular cross-country parcel day is Dec 10 (via PartnParcel, 2026). Every minute a truck waits at the door counts.\nIndusEye RS3 confirms the truck with radar, infrared and an HD camera, and wires into standard relays and PLCs. At an 18-bay logistics site: 4.2 min faster dock entry.\nBuilt in the GTA. Comment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #supplychain #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "gate",
+   "alert": true,
+   "vo": "P O V: it's peak shipping week at your loading dock.",
+   "lines": ["POV: PEAK", "SHIPPING", "WEEK"]
+  },
+  {
+   "type": "stat",
+   "vo": "December tenth is Canada Post's last regular parcel day, cross-country.",
+   "big": "DEC 10",
+   "lines": ["LAST REGULAR", "PARCEL DAY"],
+   "source": "Canada Post dates via PartnParcel, 2026"
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "vo": "So every minute a truck waits at your dock door counts.",
+   "lines": ["EVERY", "MINUTE AT", "THE DOOR"]
+  },
+  {
+   "type": "truck",
+   "vo": "IndusEye R S 3 confirms the truck with radar, infrared and an H D camera.",
+   "lines": ["TRUCK", "CONFIRMED."]
+  },
+  {
+   "type": "pcb",
+   "vo": "And it wires into standard relays and P L Cs.",
+   "lines": ["RELAYS", "+ PLCs."]
+  },
+  {
+   "type": "stat",
+   "vo": "At an eighteen-bay logistics site: four point two minutes faster dock entry.",
+   "big": "4.2 MIN",
+   "lines": ["FASTER", "DOCK ENTRY"],
+   "source": "18-bay logistics field result"
+  },
+  {
+   "type": "cta",
+   "vo": "Comment, pilot, for a thirty-day on-site pilot.",
+   "word": "PILOT",
+   "sub": "for a 30-day on-site pilot"
+  }
+ ]
+}
