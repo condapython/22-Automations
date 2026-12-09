@@ -54,6 +54,14 @@ Scene types:
 - `pos_rates`, `pos_exploded` {title}, `pos_pricing`, `pos_guarantee`: POS scenes (pos only).
 - `cta` {word, sub, lines?}: always last. Words: SECURE, GATE, WASH, PARTNER, DOOR, POS, PILOT.
 
+Camera and angles (optional, any scene):
+- `camera`: static (default), push_in, pull_out, pan_left, pan_right, tilt_up, tilt_down, dutch, handheld, whip.
+  Vary it: use at least 3 different moves per reel and don't copy the previous reel's sequence.
+- `angle` (product scene only): left (default), right, front, high, low, orbit, closeup.
+- Owner's style requests live in the Reel Style Desk (https://claude.ai/artifact/XSgWZAHKUm5oabfBCcu1qc, collection
+  `styles`, doc id = publish date `YYYY-MM-DD`, else `default`). Follow its look (camera, angle, bg, accent, voice, mood)
+  but never let it override the Facts, banned content, audience rotation or the checks below.
+
 Length: 6–8 scenes, 18–30 seconds. The first scene must hook in under 2 seconds.
 
 ## Caption

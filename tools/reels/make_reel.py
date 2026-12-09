@@ -88,12 +88,20 @@ def sc_text(img, t, t0, t1, s):
     headline(img, t, t0, s.get("lines", []), s.get("accent_line", 1), top=s.get("top", 520), glitch=s.get("alert", False))
 
 
+# product angle: (yaw start, yaw end, pitch start, pitch end, scale start, scale end)
+ANGLES = {"left": (-50, -10, 36, 28, 0.50, 0.75), "right": (50, 10, 36, 28, 0.50, 0.75),
+          "front": (-14, 0, 24, 18, 0.55, 0.72), "high": (-30, -12, 52, 42, 0.50, 0.72),
+          "low": (-30, -12, 14, 8, 0.50, 0.72), "orbit": (-60, 40, 32, 28, 0.62, 0.70),
+          "closeup": (-24, -8, 30, 24, 0.80, 0.92)}
+
+
 def sc_product(img, t, t0, t1, s):
     lt = t - t0
     add_grid(img, t, 0.9, speed=1.2)
     if s.get("rain"): K.rain(img, t, 1.0)
-    p = ease_out(prog(lt, 0, 1.2))
-    M = R.product(img, ENCLOSED, lt, -50 + 40 * p, 36 - 8 * p, W / 2, 1060, 0.5 + 0.25 * p, sweep=prog(lt, 0.6, 0.8), opacity=ease_out(prog(lt, 0, 0.3)))
+    y0, y1, p0, p1, s0, s1 = ANGLES.get(s.get("angle", "left"), ANGLES["left"])
+    p = ease_out(prog(lt, 0, 1.2)) if s.get("angle") != "orbit" else ease_in_out(prog(lt, 0, max(1.2, t1 - t0)))
+    M = R.product(img, ENCLOSED, lt, y0 + (y1 - y0) * p, p0 + (p1 - p0) * p, W / 2, 1060, s0 + (s1 - s0) * p, sweep=prog(lt, 0.6, 0.8), opacity=ease_out(prog(lt, 0, 0.3)))
     if s.get("radar", True): R.radar_rings(img, t, map_point(M, *LENS_ENCLOSED), t0 + 0.6, every=0.8, count=4)
     headline(img, t, t0, s.get("lines", ["INDUSEYE RS3"]), s.get("accent_line", 1))
     flash(img, t, t0, 0.18)
@@ -197,11 +205,45 @@ SCENES = {"hook": sc_hook, "text": sc_text, "product": sc_product, "sensors": sc
           "pos_pricing": sc_pos_pricing, "pos_guarantee": sc_pos_guarantee, "cta": sc_cta}
 
 
+# ---------------- camera ----------------
+# Virtual camera applied to the finished scene frame. Moves are small on purpose so text
+# (max ~990 px wide) never leaves the 1080 px frame. Edges are filled by reflecting the background.
+CAMERAS = ("static", "push_in", "pull_out", "pan_left", "pan_right", "tilt_up", "tilt_down", "dutch", "handheld", "whip")
+
+
+def camera(img, t, t0, t1, move):
+    if not move or move == "static":
+        return img
+    d = max(t1 - t0, 0.1); p = ease_in_out(min(max((t - t0) / d, 0.0), 1.0))
+    z, dx, dy, rot = 1.0, 0.0, 0.0, 0.0
+    if move == "push_in":   z = 1.0 + 0.06 * p
+    elif move == "pull_out": z = 1.06 - 0.06 * p
+    elif move == "pan_left":  z, dx = 1.06, 28 - 56 * p
+    elif move == "pan_right": z, dx = 1.06, -28 + 56 * p
+    elif move == "tilt_up":   z, dy = 1.06, -50 + 100 * p
+    elif move == "tilt_down": z, dy = 1.06, 50 - 100 * p
+    elif move == "dutch":     z, rot = 1.05, 2.5 - 1.0 * p
+    elif move == "handheld":
+        z = 1.04; dx = 9 * math.sin(t * 2.3) + 5 * math.sin(t * 5.1); dy = 7 * math.sin(t * 1.7 + 1) + 4 * math.sin(t * 4.3)
+        rot = 0.35 * math.sin(t * 1.3)
+    elif move == "whip":
+        w = 1.0 - ease_out(min((t - t0) / 0.35, 1.0)); z, dx = 1.0 + 0.04 * w, 260 * w
+        if w > 0.02:
+            k = max(1, int(60 * w)) | 1
+            img = cv2.blur(img, (k, 1))
+    else:
+        return img
+    M = cv2.getRotationMatrix2D((W / 2, H / 2), rot, z)
+    M[0, 2] += dx; M[1, 2] += dy
+    return cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
 def frame(t, dur):
     img = R.BG.copy()
     for t0, t1, s in SC:
         if t0 <= t < t1:
             SCENES[s["type"]](img, t, t0, t1, s)
+            img = camera(img, t, t0, t1, s.get("camera", "static"))
             flash(img, t, t0, 0.12)
             break
     K.end_fade(img, t, dur)
