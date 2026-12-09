@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-10-jobsite-holiday-shutdown",
+ "product": "rs3",
+ "accent": "cyan",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "publish_at": "2026-12-10T16:11:00Z",
+ "topic": "Construction holiday shutdown: 'Dear Santa' wish for a smarter jobsite gate",
+ "sources": [
+  "https://insurance-edge.net/2026/10/05/winter-warning-thefts-vandalism-risk-on-building-sites/",
+  "https://www.gardaworld.com/news/as-holiday-shutdowns-approach-ecam-urges-construction-firms-to-shift-from-recording-jobsite-theft-to-stopping-it",
+  "https://newengen.com/insights/instagram-trends/"
+ ],
+ "caption": "Dear Santa, my jobsite needs a smarter gate.\nHoliday shutdown is coming, and your site is about to go quiet. Do you know what's at the gate?\nIndusEye RS3 checks with radar, infrared and an HD camera, confirms it's a truck before the gate moves, and drives a 1,000 lb mag-lock. At a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA. Comment GATE and we'll DM you about a 30-day on-site pilot.\n#construction #jobsitesecurity #contractors #gateautomation #GTA #22Automations",
+ "scenes": [
+  {"type": "hook", "bg": "gate", "camera": "push_in", "vo": "Dear Santa: my jobsite needs a smarter gate.", "lines": ["DEAR SANTA,", "I NEED A", "SMARTER GATE"], "accent_line": 2},
+  {"type": "text", "alert": true, "camera": "handheld", "vo": "Holiday shutdown is coming, and your site goes quiet.", "lines": ["HOLIDAY", "SHUTDOWN", "IS COMING"]},
+  {"type": "sensors", "camera": "tilt_up", "vo": "IndusEye R S 3 checks the gate with radar, infrared and an H D camera.", "lines": ["WHO'S AT", "YOUR GATE?"], "labels": {"radar": "Senses motion", "ir": "Reads body heat", "camera": "Confirms what's there"}},
+  {"type": "truck", "camera": "pan_right", "vo": "It confirms it's a truck before the gate moves.", "lines": ["TRUCK? YES.", "THEN OPEN."]},
+  {"type": "product", "angle": "high", "radar": false, "camera": "pull_out", "vo": "And it drives a one thousand pound mag-lock.", "lines": ["1,000 LB", "MAG-LOCK."]},
+  {"type": "stat", "camera": "whip", "vo": "At a fleet depot gate: zero misfires, down to minus thirty-five.", "big": "−35°C", "lines": ["ZERO MISFIRES"], "source": "Fleet depot perimeter gate field result"},
+  {"type": "cta", "camera": "static", "vo": "Comment, gate, for a thirty-day on-site pilot.", "word": "GATE", "sub": "for a 30-day on-site pilot"}
+ ]
+}
