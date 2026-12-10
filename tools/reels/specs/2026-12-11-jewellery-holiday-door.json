@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-11-jewellery-holiday-door",
+ "product": "rs3",
+ "accent": "gold",
+ "voice": "af_nicole",
+ "speed": 1.15,
+ "publish_at": "2026-12-11T16:11:00Z",
+ "topic": "Holiday rush at jewellery store doors: know who's at the door before it unlocks",
+ "sources": [
+  "https://www.chrisd.ca/2026/12/10/winnipeg-police-holiday-retail-theft-arrests/",
+  "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-9-2026/"
+ ],
+ "caption": "Nobody: / Your jewellery store door in December:\nThe holiday rush means the door never stops. Holiday theft crackdowns are in the news again this month.\nIndusEye RS3 watches your entry door with radar, infrared and an HD camera, and drives a 1,000 lb mag-lock. Built in the GTA with local parts and engineering support.\nComment DOOR and we'll DM you about a 30-day on-site pilot.\n#jewellerystore #jewelrystore #retailsecurity #holidayretail #GTAbusiness #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "door",
+   "camera": "dutch",
+   "vo": "Nobody. Your jewellery store door in December:",
+   "lines": [
+    "NOBODY:",
+    "YOUR DOOR",
+    "IN DECEMBER:"
+   ],
+   "accent_line": 1
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "camera": "whip",
+   "vo": "Buzz. Buzz. Buzz.",
+   "lines": [
+    "BUZZ.",
+    "BUZZ.",
+    "BUZZ."
+   ],
+   "accent_line": 2
+  },
+  {
+   "type": "stat",
+   "camera": "push_in",
+   "vo": "Holiday theft crackdowns are back: one hundred fourteen arrests in Winnipeg since December first.",
+   "big": "114",
+   "lines": [
+    "THEFT ARRESTS",
+    "SINCE DEC 1"
+   ],
+   "source": "Winnipeg Police via ChrisD.ca, 2026"
+  },
+  {
+   "type": "sensors",
+   "camera": "pan_left",
+   "vo": "R S 3 watches your door with radar, infrared and an H D camera.",
+   "lines": [
+    "WHO'S AT",
+    "YOUR DOOR?"
+   ],
+   "labels": {
+    "radar": "Senses motion",
+    "ir": "Reads body heat",
+    "camera": "Shows who's there"
+   }
+  },
+  {
+   "type": "product",
+   "angle": "closeup",
+   "radar": true,
+   "camera": "tilt_down",
+   "vo": "And drives a one thousand pound mag-lock.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK."
+   ],
+   "accent_line": 0
+  },
+  {
+   "type": "cta",
+   "camera": "pull_out",
+   "vo": "Comment, door, for a thirty-day on-site pilot.",
+   "word": "DOOR",
+   "sub": "for a 30-day on-site pilot"
+  }
+ ]
+}
