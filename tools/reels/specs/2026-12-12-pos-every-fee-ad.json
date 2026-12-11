@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-12-pos-every-fee-ad",
+ "product": "pos",
+ "style": "ad",
+ "pill": [
+  "MEET THE POS THAT SHOWS",
+  "YOU EVERY FEE"
+ ],
+ "pill_scenes": 2,
+ "voice": "bf_emma",
+ "speed": 1.08,
+ "publish_at": "2026-12-12T16:11:00Z",
+ "topic": "Product-ad style: POS that shows every fee (holiday rush card payments)",
+ "sources": [
+  "https://www.helcim.com/pricing/"
+ ],
+ "caption": "Meet the POS that shows you every fee.\nInterac debit from 9¢ a transaction (12¢ tap), credit at interchange-plus, and tap, chip, Apple Pay and Google Pay at the counter. Payments powered by Helcim, set up for GTA shops by 22.Automations.\nComment POS and we'll compare your current statement for free.\n#POS #smallbusiness #Toronto #GTA #retail #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Meet the checkout that shows you every single fee.",
+   "warm": true,
+   "camera": "push_in"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "Interac debit from nine cents a transaction. Twelve cents on tap.",
+   "screen": {
+    "title": "Interac debit",
+    "big": "9¢",
+    "small": "per transaction · 12¢ tap",
+    "rows": [
+     "Tap",
+     "Chip",
+     "Apple Pay",
+     "Google Pay"
+    ],
+    "button": "Approved"
+   },
+   "cap": "Interac debit from 9¢ a transaction. 12¢ on tap."
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "Customers pay any way they like. Credit runs at interchange plus, crypto goes through our own checkout, and your hardware is covered for a year.",
+   "card": {
+    "title": "Your counter",
+    "sub": "Payments powered by Helcim",
+    "icon": "card"
+   },
+   "steps": [
+    {
+     "label": "Customer pays",
+     "text": "Tap · chip · Apple Pay · Google Pay",
+     "icon": "check"
+    },
+    {
+     "label": "Credit cards",
+     "text": "Interchange-plus pricing",
+     "icon": "card"
+    },
+    {
+     "label": "Want crypto?",
+     "text": "Our own crypto checkout",
+     "icon": "dot"
+    },
+    {
+     "label": "Covered",
+     "text": "1-year hardware replacement",
+     "icon": "check"
+    }
+   ],
+   "cap": "Customers pay any way they like. Credit at interchange-plus, crypto through our own checkout, hardware covered for a year."
+  },
+  {
+   "type": "ad_product",
+   "vo": "Set up for G T A shops by twenty two Automations.",
+   "ok": true,
+   "warm": true,
+   "camera": "pan_right",
+   "cap": "Set up for GTA shops by 22.Automations."
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment P O S, and we'll compare your current statement for free.",
+   "checks": [
+    "Every fee shown.",
+    "Powered by Helcim."
+   ],
+   "button": "COMMENT “POS”",
+   "sub": "Free statement comparison"
+  }
+ ]
+}

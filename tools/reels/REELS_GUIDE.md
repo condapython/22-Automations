@@ -64,6 +64,21 @@ Camera and angles (optional, any scene):
 
 Length: 6–8 scenes, 18–30 seconds. The first scene must hook in under 2 seconds.
 
+## Style: "ad" (product ad, like premium POS/SaaS ads) — use for at least 3 of every 7 reels
+Set `"style": "ad"` in the spec. Calm, bright, product-first: brand-colour grounds (RS3 teal, POS green),
+a headline pill on top for the first scenes, word-by-word captions under the picture, animated UI cards,
+and a checkmark + button end card. Keep VO warm and simple; ~20–25 s; 4–6 scenes.
+Spec keys: `"pill": ["LINE ONE", "LINE TWO"]` (max ~26 characters a line, caps), `"pill_scenes": 2`.
+Scene types:
+- `ad_product`: the product on a warm venue background. Keys: `warm` (bool), `ok` (POS shows Approved), `camera`.
+- `ad_screen`: a countertop screen with one big number. Key `screen`: {"title", "big", "small", "rows": [≤4 short items], "button"}.
+- `ad_timeline`: white card, then up to 5 steps appearing one by one. Keys: `card` {"title","sub","icon"}, `steps` [{"label","text","icon"}].
+  Icons: radar, card, check, bell, dot. RS3 example: card "Wash entrance" / steps "Car detected → Foam ignored → Gate opens → Car confirmed".
+- `ad_checks`: end card. Keys: `checks` [2–3 short lines], `button` (e.g. COMMENT “PILOT”), `sub`.
+Every scene can have `cap`: the caption text when the spoken words differ from how they should read
+(numbers, "22.Automations", "GTA"). Every step, number and check line must come from the Facts list.
+Example: `specs/2026-12-12-pos-every-fee-ad.json`.
+
 ## Caption
 Hook line, 2–3 short lines of value, CTA "Comment <WORD> …", 5–6 hashtags incl. #22Automations, max 2,200 characters.
 POS captions must say "powered by Helcim".

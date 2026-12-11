@@ -18,6 +18,7 @@ sys.path.insert(0, HERE)
 import render as R
 import reelkit as K
 import pos as P
+import adkit as A
 from render import (W, H, FPS, ANTON, INTER_BOLD, MONO, WHITE, MUTED, RED, font, ease_out, ease_in_out, prog,
                     add_mist, add_grid, map_point, draw_text, flash, ENCLOSED, LENS_ENCLOSED)
 
@@ -25,6 +26,7 @@ ACCENTS = {"cyan": (0, 240, 255), "gold": (255, 200, 90), "orange": (255, 150, 4
 SPEC = None
 AC = ACCENTS["cyan"]
 SC = []  # [(t0, t1, scene)]
+TIMES = []  # [(vo_start, vo_end)] per scene
 
 
 # ---------------- voiceover ----------------
@@ -200,7 +202,15 @@ def sc_cta(img, t, t0, t1, s):
         draw_text(img, "Payments powered by Helcim", INTER_BOLD, 38, MUTED, W / 2, 1540, t0 + 0.9, t, align="center", scale_from=1.0, rise=10)
 
 
-SCENES = {"hook": sc_hook, "text": sc_text, "product": sc_product, "sensors": sc_sensors, "pcb": sc_pcb,
+# ---- "ad" style scenes (adkit.py): brand grounds, UI cards, checkmark CTA ----
+def sc_ad_product(img, t, t0, t1, s):  A.product_shot(img, t, t0, t1, s, SPEC.get("product", "rs3"))
+def sc_ad_timeline(img, t, t0, t1, s): A.timeline(img, t, t0, t1, s, SPEC.get("product", "rs3"))
+def sc_ad_screen(img, t, t0, t1, s):   A.screen(img, t, t0, t1, s, SPEC.get("product", "rs3"))
+def sc_ad_checks(img, t, t0, t1, s):   A.checks_cta(img, t, t0, t1, s, SPEC.get("product", "rs3"))
+
+
+SCENES = {"ad_product": sc_ad_product, "ad_timeline": sc_ad_timeline, "ad_screen": sc_ad_screen, "ad_checks": sc_ad_checks,
+          "hook": sc_hook, "text": sc_text, "product": sc_product, "sensors": sc_sensors, "pcb": sc_pcb,
           "truck": sc_truck, "stat": sc_stat, "pos_rates": sc_pos_rates, "pos_exploded": sc_pos_exploded,
           "pos_pricing": sc_pos_pricing, "pos_guarantee": sc_pos_guarantee, "cta": sc_cta}
 
@@ -240,20 +250,28 @@ def camera(img, t, t0, t1, move):
 
 def frame(t, dur):
     img = R.BG.copy()
-    for t0, t1, s in SC:
+    ad = SPEC.get("style") == "ad"
+    for i, (t0, t1, s) in enumerate(SC):
         if t0 <= t < t1:
             SCENES[s["type"]](img, t, t0, t1, s)
             img = camera(img, t, t0, t1, s.get("camera", "static"))
-            flash(img, t, t0, 0.12)
+            if ad:
+                # headline pill stays on the first scenes (like the reference ad); captions follow the voiceover
+                if SPEC.get("pill") and s.get("pill", i < SPEC.get("pill_scenes", 3)):
+                    A.headline_pill(img, t, 0.15, SPEC["pill"], SPEC.get("product", "rs3"))
+                if s.get("captions", True) and s["type"] != "ad_checks":
+                    A.caption(img, t, TIMES[i][0], TIMES[i][1], s.get("cap", s["vo"]))
+            else:
+                flash(img, t, t0, 0.12)
             break
     K.end_fade(img, t, dur)
-    img += np.random.default_rng(int(t * 1000)).normal(0, 2.5, (H, W, 1)).astype(np.float32)
+    img += np.random.default_rng(int(t * 1000)).normal(0, 1.2 if ad else 2.5, (H, W, 1)).astype(np.float32)
     return np.clip(img, 0, 255).astype(np.uint8)
 
 
 def setup(spec, times, dur):
-    global SPEC, AC, SC
-    SPEC = spec; AC = ACCENTS.get(spec.get("accent", "cyan"), ACCENTS["cyan"]); R.CYAN = AC
+    global SPEC, AC, SC, TIMES
+    SPEC = spec; TIMES = times; AC = ACCENTS.get(spec.get("accent", "cyan"), ACCENTS["cyan"]); R.CYAN = AC
     starts = [a for a, _ in times]
     SC = [(0.0 if i == 0 else starts[i] - 0.15, (starts[i + 1] - 0.15) if i + 1 < len(starts) else dur, s) for i, s in enumerate(spec["scenes"])]
 
