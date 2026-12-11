@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POS + Sellbird marketing demo</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f5f6f8; color: #16181d; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 18px 56px; }
+  .top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+  .top a { color: #4a4f5a; text-decoration: none; font-size: 14px; }
+  .pill { font-size: 12px; font-weight: 600; background: #eef0ff; color: #3b3fb6; padding: 4px 10px; border-radius: 999px; }
+  h1 { font-size: clamp(24px, 3.4vw, 34px); margin: 8px 0 8px; letter-spacing: -0.02em; }
+  .lead { color: #4a4f5a; max-width: 760px; line-height: 1.5; margin: 0 0 24px; }
+  .steps { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+  .step { background: #fff; border-radius: 10px; padding: 8px 12px; font-size: 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .step b { color: #5b4bd6; margin-right: 4px; }
+  .cols { display: grid; grid-template-columns: minmax(300px, 400px) 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 820px) { .cols { grid-template-columns: 1fr; } }
+  .panel { background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.05); overflow: hidden; }
+  .ph { padding: 12px 18px; font-weight: 700; font-size: 14px; display: flex; justify-content: space-between; align-items: center; }
+  .pos .ph { background: #0b5cad; color: #fff; }
+  .mk .ph { background: #2a2350; color: #fff; }
+  .pb { padding: 18px; }
+  .receipt { background: #f7f8fa; border: 1px dashed #c9ced8; border-radius: 12px; padding: 14px; font-size: 14px; margin-bottom: 16px; }
+  .receipt .row { display: flex; justify-content: space-between; padding: 2px 0; }
+  .receipt .tot { font-weight: 700; border-top: 1px solid #dde1e8; margin-top: 6px; padding-top: 6px; }
+  .paid { color: #137a3a; font-weight: 600; margin-top: 6px; }
+  label { display: block; font-size: 13px; color: #4a4f5a; margin: 10px 0 4px; }
+  input[type=text], input[type=email], input[type=tel] { width: 100%; padding: 10px 12px; border: 1px solid #cfd4dd; border-radius: 10px; font: inherit; }
+  .consent { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0; font-size: 13px; color: #333; line-height: 1.4; background: #fffbea; border: 1px solid #f1e2a6; border-radius: 10px; padding: 10px; }
+  .consent input { margin-top: 2px; width: 18px; height: 18px; flex: none; }
+  button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; padding: 11px 16px; font-weight: 600; }
+  .primary { background: #0b5cad; color: #fff; width: 100%; }
+  .ghost { background: #eef0f4; color: #16181d; }
+  .small { padding: 6px 10px; font-size: 13px; }
+  .hint { font-size: 12px; color: #6b7080; margin-top: 10px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+  .stat { background: #f5f4ff; border-radius: 12px; padding: 10px 12px; }
+  .stat span { font-size: 12px; color: #5d5a7a; display: block; }
+  .stat b { font-size: 22px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #eceef2; vertical-align: middle; }
+  th { font-size: 12px; color: #6b7080; font-weight: 600; }
+  .tag { font-size: 11px; background: #ece9ff; color: #4537b5; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+  .st { font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .st.ok { color: #137a3a; } .st.wait { color: #a36200; } .st.no { color: #6b7080; } .st.off { color: #b42318; }
+  .empty { color: #6b7080; font-size: 14px; padding: 12px 0; }
+  h3 { font-size: 15px; margin: 22px 0 10px; }
+  .flows { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .flow { border: 1px solid #e3e1f5; border-radius: 12px; padding: 12px; font-size: 13px; }
+  .flow b { display: block; margin-bottom: 4px; font-size: 14px; }
+  .flow .when { color: #5b4bd6; font-weight: 600; font-size: 12px; }
+  .mail { border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden; margin-top: 10px; }
+  .mail .mh { background: #f7f8fa; padding: 10px 14px; font-size: 13px; color: #4a4f5a; border-bottom: 1px solid #e3e6ec; }
+  .mail .mb { padding: 14px; font-size: 14px; line-height: 1.5; }
+  .mail .cta { display: inline-block; background: #2a2350; color: #fff; padding: 8px 14px; border-radius: 8px; margin-top: 6px; font-weight: 600; font-size: 13px; }
+  .mail .unsub { font-size: 11px; color: #8a8fa0; margin-top: 12px; }
+  .foot { font-size: 13px; color: #6b7080; margin-top: 22px; line-height: 1.5; }
+  .flash { animation: flash 1.2s ease; }
+  @keyframes flash { from { background: #fff7cc; } to { background: transparent; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="/pos-demos/">&larr; All demos</a><span class="pill">Demo mode: nothing is really sent</span></div>
+  <h1>POS + Sellbird: turn every sale into a repeat customer</h1>
+  <p class="lead">When a customer pays, they can join your rewards program on the receipt screen. If they tick the marketing box, they are added to your Sellbird contacts automatically, and your email and SMS automations start bringing them back. Try it below.</p>
+  <div class="steps">
+    <div class="step"><b>1</b>Customer pays at the POS</div>
+    <div class="step"><b>2</b>Joins rewards in 10 seconds</div>
+    <div class="step"><b>3</b>Contact syncs to Sellbird</div>
+    <div class="step"><b>4</b>Automations bring them back</div>
+  </div>
+
+  <div class="cols">
+    <section class="panel pos">
+      <div class="ph"><span id="shopName">Demo Cafe</span><span>POS receipt</span></div>
+      <div class="pb">
+        <div class="receipt">
+          <div class="row"><span>Latte</span><span>$5.25</span></div>
+          <div class="row"><span>Croissant</span><span>$3.75</span></div>
+          <div class="row tot"><span>Total</span><span>$9.00</span></div>
+          <div class="paid">✓ Paid with USDC</div>
+        </div>
+        <form id="join" autocomplete="off">
+          <strong>Join our rewards, earn 9 points today</strong>
+          <label for="nm">Name</label>
+          <input id="nm" type="text" required placeholder="Asha Rao">
+          <label for="em">Email</label>
+          <input id="em" type="email" placeholder="asha@example.com">
+          <label for="ph">Phone (optional)</label>
+          <input id="ph" type="tel" placeholder="+1 416 555 0199">
+          <div class="consent">
+            <input id="ok" type="checkbox">
+            <label for="ok" style="margin:0;color:inherit;font-size:inherit"><span id="consentText">Yes, Demo Cafe may send me offers and news by email and SMS. I can unsubscribe at any time.</span></label>
+          </div>
+          <button class="primary" type="submit">Join rewards</button>
+          <p class="hint">The box starts unticked. Only customers who tick it are sent to Sellbird, with proof of consent saved.</p>
+        </form>
+        <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+          <button class="ghost small" type="button" id="sample">Fill a sample customer</button>
+          <button class="ghost small" type="button" id="reset">Reset demo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel mk">
+      <div class="ph"><span>Sellbird contacts (simulated)</span><span class="tag" style="background:#ffffff22;color:#fff">tag: pos-rewards</span></div>
+      <div class="pb">
+        <div class="stats">
+          <div class="stat"><span>Rewards members</span><b id="sMembers">0</b></div>
+          <div class="stat"><span>Said yes to marketing</span><b id="sOpt">0</b></div>
+          <div class="stat"><span>In Sellbird</span><b id="sSync">0</b></div>
+        </div>
+        <div style="overflow-x:auto">
+          <table>
+            <thead><tr><th>Customer</th><th>Contact</th><th>Points</th><th>Sellbird</th><th></th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div class="empty" id="empty">No customers yet. Join rewards on the left to see the contact arrive here.</div>
+        </div>
+
+        <h3>Automations that start on the pos-rewards tag</h3>
+        <div class="flows">
+          <div class="flow"><span class="when">Right away</span><b>Welcome + points</b>Thanks them and shows their points balance.</div>
+          <div class="flow"><span class="when">After 14 days without a visit</span><b>We miss you</b>A small offer to bring them back.</div>
+          <div class="flow"><span class="when">At 100 points</span><b>Reward unlocked</b>Tells them a free item is waiting.</div>
+        </div>
+
+        <div id="mailWrap" hidden>
+          <h3>Welcome email the customer just got</h3>
+          <div class="mail">
+            <div class="mh">To: <span id="mTo"></span><br>Subject: Welcome to <span class="mShop"></span> rewards, you have <span id="mPts"></span> points</div>
+            <div class="mb">
+              Hi <span id="mName"></span>,<br><br>
+              Thanks for joining <span class="mShop"></span> rewards! You earned <b><span id="mPts2"></span> points</b> today. Collect 100 points and your next coffee is on us.<br>
+              <span class="cta">See my points</span>
+              <div class="unsub">You get this because you said yes at <span class="mShop"></span>. Unsubscribe any time.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <p class="foot">How it works for real: the POS saves every signup first, so a sale never waits for marketing. Opted-in contacts are then sent to your Sellbird account in the background, with no duplicates and automatic retries if Sellbird is busy. "Stop marketing" on the POS unsubscribes the customer in Sellbird too. This page is an illustration with sample data.</p>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const shop = new URLSearchParams(location.search).get('shop') || 'Demo Cafe';
+  $('shopName').textContent = shop;
+  $('consentText').textContent = `Yes, ${shop} may send me offers and news by email and SMS. I can unsubscribe at any time.`;
+  document.querySelectorAll('.mShop').forEach((e) => { e.textContent = shop; });
+  let members = [];
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const LABEL = { sending: ['wait', 'Sending…'], synced: ['ok', '✓ Added'], no: ['no', 'Not sent (no consent)'], off: ['off', 'Unsubscribed'] };
+
+  function render(flashId) {
+    $('sMembers').textContent = members.length;
+    $('sOpt').textContent = members.filter((m) => m.marketing).length;
+    $('sSync').textContent = members.filter((m) => m.status === 'synced').length;
+    $('empty').hidden = members.length > 0;
+    $('rows').innerHTML = members.map((m) => {
+      const [cls, txt] = LABEL[m.status];
+      const btn = m.status === 'synced' ? `<button class="ghost small" data-stop="${m.id}">Stop marketing</button>` : '';
+      return `<tr id="r${m.id}"><td>${esc(m.name)}</td><td>${esc(m.email || m.phone || '')}</td><td>${m.points}</td><td><span class="st ${cls}">${txt}</span></td><td>${btn}</td></tr>`;
+    }).join('');
+    if (flashId) $('r' + flashId)?.classList.add('flash');
+  }
+
+  $('join').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = $('nm').value.trim(), email = $('em').value.trim(), phone = $('ph').value.trim();
+    if (!name || (!email && !phone)) { alertBox('Add a name and an email or phone.'); return; }
+    const key = (email || phone).toLowerCase();
+    let m = members.find((x) => x.key === key);
+    const marketing = $('ok').checked;
+    if (m) { m.points += 9; if (marketing && !m.marketing) { m.marketing = true; m.status = 'sending'; } }
+    else { m = { id: Date.now(), key, name, email, phone, points: 9, marketing, status: marketing ? 'sending' : 'no' }; members.unshift(m); }
+    render(m.id);
+    if (m.status === 'sending') setTimeout(() => { m.status = 'synced'; render(m.id); showMail(m); }, 1200);
+    else $('mailWrap').hidden = true;
+    e.target.reset();
+  });
+
+  function showMail(m) {
+    $('mTo').textContent = m.email || m.phone;
+    $('mName').textContent = m.name.split(/\s+/)[0];
+    $('mPts').textContent = $('mPts2').textContent = m.points;
+    $('mailWrap').hidden = false;
+  }
+  function alertBox(msg) { const h = document.querySelector('.hint'); h.textContent = msg; h.style.color = '#b42318'; }
+
+  $('rows').addEventListener('click', (e) => {
+    const id = Number(e.target.dataset.stop); if (!id) return;
+    const m = members.find((x) => x.id === id); m.marketing = false; m.status = 'off'; render(id);
+  });
+  $('sample').addEventListener('click', () => {
+    const s = [['Asha Rao', 'asha@example.com'], ['Liam Chen', 'liam@example.com'], ['Priya Singh', 'priya@example.com'], ['Noah Martin', 'noah@example.com']];
+    const [n, em] = s[members.length % s.length];
+    $('nm').value = n; $('em').value = em; $('ok').checked = true;
+  });
+  $('reset').addEventListener('click', () => { members = []; $('mailWrap').hidden = true; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
