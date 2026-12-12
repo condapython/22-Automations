@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-13-rainy-sunday-fleet-bay",
+ "product": "rs3",
+ "style": "ad",
+ "accent": "orange",
+ "pill": [
+  "RAIN ALL DAY IN THE GTA",
+  "WHAT'S AT YOUR BAY DOOR?"
+ ],
+ "pill_scenes": 2,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "publish_at": "2026-12-13T16:11:00Z",
+ "topic": "Rainy, gusty Sunday in the GTA: fleet bay doors that confirm the vehicle before they move",
+ "sources": [
+  "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-13-december"
+ ],
+ "caption": "Rain all day in the GTA. Do you know what's at your fleet bay door?\nIndusEye RS3 checks three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA, with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#fleet #fleetmanagement #trucking #warehouse #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Rain all day across the G T A. What's at your fleet bay door?",
+   "cap": "Rain all day across the GTA. What's at your fleet bay door?",
+   "warm": false,
+   "camera": "push_in"
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "R S 3 checks three ways: radar, infrared and an H D camera, then signals your door.",
+   "cap": "RS3 checks three ways: radar, infrared and an HD camera, then signals your door.",
+   "card": {
+    "title": "Fleet bay door",
+    "sub": "IndusEye RS3",
+    "icon": "radar"
+   },
+   "steps": [
+    {"label": "Radar", "text": "24 GHz FMCW radar", "icon": "radar"},
+    {"label": "Infrared", "text": "Infrared sensor", "icon": "dot"},
+    {"label": "Camera", "text": "HD camera", "icon": "check"},
+    {"label": "Your door", "text": "Relays and PLCs", "icon": "bell"}
+   ],
+   "camera": "tilt_up"
+  },
+  {
+   "type": "product",
+   "vo": "It wires into standard relays and P L Cs.",
+   "cap": "It wires into standard relays and PLCs.",
+   "lines": ["RELAYS", "+ PLCs"],
+   "rain": true,
+   "angle": "low",
+   "camera": "pan_left"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "Field result at a fleet depot gate: zero misfires, down to minus thirty five.",
+   "cap": "Field result at a fleet depot gate: zero misfires, down to −35°C.",
+   "warm": false,
+   "screen": {
+    "title": "Fleet depot gate",
+    "big": "0",
+    "small": "misfires to −35°C",
+    "rows": ["Field result", "Perimeter gate", "Radar + IR + HD"],
+    "button": "Confirmed"
+   },
+   "camera": "handheld"
+  },
+  {
+   "type": "ad_product",
+   "vo": "Built in the G T A, with local parts and engineering support.",
+   "cap": "Built in the GTA, with local parts and engineering support.",
+   "warm": false,
+   "camera": "whip"
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment pilot, and we'll D M you about a thirty day on-site pilot.",
+   "checks": [
+    "Radar + IR + HD camera",
+    "Relays and PLCs",
+    "Built in the GTA"
+   ],
+   "button": "COMMENT “PILOT”",
+   "sub": "30-day on-site pilot"
+  }
+ ]
+}
