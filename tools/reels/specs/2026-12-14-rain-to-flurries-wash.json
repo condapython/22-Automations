@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-14-rain-to-flurries-wash",
+ "product": "rs3",
+ "style": "ad",
+ "accent": "cyan",
+ "pill": [
+  "RAIN TODAY, FLURRIES NEXT",
+  "IS YOUR WASH LINE READY?"
+ ],
+ "pill_scenes": 2,
+ "voice": "bm_george",
+ "speed": 1.15,
+ "publish_at": "2026-12-14T16:11:00Z",
+ "topic": "Rain-to-flurries swing in Toronto: car wash entrances that confirm every car through foam and spray",
+ "sources": [
+  "https://weather.gc.ca/en/location/index.html?coords=43.655%2C-79.383",
+  "https://www.netnewsledger.com/2026/12/12/december-12-14-2026-toronto-to-winnipeg-travel-weather-snow-squalls-freezing-drizzle-and-icy-road-risks/"
+ ],
+ "caption": "Rain today, flurries next. Is your car wash line ready?\nToronto's forecast goes from rain today to a chance of flurries next (Environment Canada). When the salt goes back on the roads, cars come back to your wash.\nIndusEye RS3 confirms every car three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at a 34-bay car wash: 99.98% detection under heavy foam, zero false stops.\nBuilt in the GTA. Comment WASH and we'll DM you about a 30-day on-site pilot.\n#carwash #carwashbusiness #autodetailing #wintercarcare #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Rain today, flurries next. Is your car wash line ready?",
+   "warm": false,
+   "camera": "tilt_down"
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "R S 3 checks every car three ways: radar, infrared and an H D camera.",
+   "cap": "RS3 checks every car three ways: radar, infrared and an HD camera.",
+   "card": {
+    "title": "Wash entrance",
+    "sub": "IndusEye RS3",
+    "icon": "radar"
+   },
+   "steps": [
+    {
+     "label": "Radar",
+     "text": "24 GHz FMCW radar",
+     "icon": "radar"
+    },
+    {
+     "label": "Infrared",
+     "text": "Infrared sensor",
+     "icon": "dot"
+    },
+    {
+     "label": "HD camera",
+     "text": "Car confirmed",
+     "icon": "check"
+    },
+    {
+     "label": "Entrance",
+     "text": "Relays and PLCs",
+     "icon": "bell"
+    }
+   ],
+   "camera": "pan_right"
+  },
+  {
+   "type": "product",
+   "vo": "It wires into standard relays and P L Cs.",
+   "cap": "It wires into standard relays and PLCs.",
+   "lines": [
+    "RELAYS",
+    "+ PLCs"
+   ],
+   "rain": true,
+   "angle": "orbit",
+   "camera": "pull_out"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "At a thirty four bay car wash: ninety nine point nine eight percent detection under heavy foam.",
+   "cap": "At a 34-bay car wash: 99.98% detection under heavy foam.",
+   "warm": false,
+   "screen": {
+    "title": "34-bay car wash",
+    "big": "99.98%",
+    "small": "detection",
+    "rows": [
+     "Under heavy foam",
+     "Zero false stops",
+     "Field result"
+    ],
+    "button": "Confirmed"
+   },
+   "camera": "dutch"
+  },
+  {
+   "type": "ad_product",
+   "vo": "Built in the G T A, with local parts and engineering support.",
+   "cap": "Built in the GTA, with local parts and engineering support.",
+   "warm": true,
+   "camera": "handheld"
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment wash, and we'll D M you about a thirty day on-site pilot.",
+   "cap": "Comment WASH, and we'll DM you about a 30-day on-site pilot.",
+   "checks": [
+    "Radar + IR + HD camera",
+    "Relays and PLCs",
+    "Built in the GTA"
+   ],
+   "button": "COMMENT “WASH”",
+   "sub": "30-day on-site pilot",
+   "camera": "static"
+  }
+ ]
+}
