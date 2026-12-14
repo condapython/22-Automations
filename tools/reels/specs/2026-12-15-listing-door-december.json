@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-15-listing-door-december",
+ "product": "rs3",
+ "accent": "gold",
+ "voice": "am_fenrir",
+ "speed": 1.1,
+ "publish_at": "2026-12-15T16:11:00Z",
+ "topic": "Realtors: 22,396 GTA homes for sale in a slow December market, know who's at the listing's door",
+ "sources": [
+  "https://www.cp24.com/local/toronto/2026/12/03/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027/",
+  "https://www.bnnbloomberg.ca/press-releases/2026/12/03/trreb-consumer-confidence-remains-key-factor-in-november-gta-real-estate-market/"
+ ],
+ "caption": "POV: you're selling a GTA home in December.\n22,396 homes were for sale across the GTA in November (TRREB via CP24, 2026). Showings, lockboxes, quiet nights: do you know who's at the door?\nIndusEye RS3 checks the entry door with 24 GHz radar, an infrared sensor and an HD camera, and drives a 1,000 lb mag-lock. It wires into standard relays and PLCs.\nBuilt in the GTA, with local parts and engineering support.\nComment SECURE and we'll DM you about a 30-day on-site pilot.\n#realtor #realestate #torontorealestate #homesecurity #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "door",
+   "camera": "pull_out",
+   "vo": "P O V: you're selling a G T A home in December.",
+   "lines": [
+    "POV:",
+    "YOUR LISTING",
+    "IN DECEMBER"
+   ],
+   "accent_line": 1
+  },
+  {
+   "type": "stat",
+   "camera": "tilt_down",
+   "vo": "Twenty two thousand, three hundred ninety six homes were for sale across the G T A last month.",
+   "big": "22,396",
+   "lines": [
+    "GTA HOMES",
+    "FOR SALE"
+   ],
+   "source": "TRREB via CP24, Nov 2026"
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "camera": "pan_right",
+   "vo": "Showings. Lockboxes. Quiet nights. Who's at the door?",
+   "lines": [
+    "SHOWINGS.",
+    "LOCKBOXES.",
+    "QUIET NIGHTS."
+   ],
+   "accent_line": 2
+  },
+  {
+   "type": "sensors",
+   "camera": "push_in",
+   "vo": "R S 3 checks the entry door with radar, infrared and an H D camera.",
+   "lines": [
+    "KNOW WHO'S",
+    "THERE."
+   ],
+   "labels": {
+    "radar": "Senses motion",
+    "ir": "Reads body heat",
+    "camera": "Shows who's there"
+   }
+  },
+  {
+   "type": "product",
+   "angle": "front",
+   "radar": true,
+   "camera": "handheld",
+   "vo": "It drives a one thousand pound mag-lock, and wires into standard relays and P L Cs.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK."
+   ],
+   "accent_line": 0
+  },
+  {
+   "type": "pcb",
+   "camera": "dutch",
+   "vo": "Built in the G T A, with local parts and engineering support.",
+   "lines": [
+    "BUILT IN",
+    "THE GTA."
+   ]
+  },
+  {
+   "type": "cta",
+   "camera": "tilt_up",
+   "vo": "Comment, secure, for a thirty-day on-site pilot.",
+   "word": "SECURE",
+   "sub": "for a 30-day on-site pilot"
+  }
+ ]
+}
