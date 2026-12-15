@@ -2,14 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-01-jewellery-2am",
-   "publish_at": "2026-12-01T15:30:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-01-jewellery-2am.mp4",
-   "caption": "2:14 AM. Something moves at your door. Burglar, or just headlights?\nIndusEye RS3 tells them apart: radar for motion, infrared for body heat, an HD camera to confirm. Then it holds a 1,000 lb mag-lock.\nComment SECURE and we'll DM you about a 30-day on-site pilot.\n#jewellerystore #retailsecurity #accesscontrol #storesecurity #GTAbusiness #22Automations",
-   "topic": "After-hours security for jewellery stores",
-   "sources": []
-  },
-  {
    "id": "2026-12-03-construction-gate",
    "publish_at": "2026-12-03T17:00:00Z",
    "video_url": "https://22automations.com/reels/2026-12-03-construction-gate.mp4",
@@ -150,6 +142,16 @@
    "sources": [
     "https://www.cp24.com/local/toronto/2026/12/03/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027/",
     "https://www.bnnbloomberg.ca/press-releases/2026/12/03/trreb-consumer-confidence-remains-key-factor-in-november-gta-real-estate-market/"
+   ]
+  },
+  {
+   "id": "2026-12-16-windy-day-doors",
+   "publish_at": "2026-12-16T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-16-windy-day-doors.mp4",
+   "caption": "Windy day. Is your automatic door opening for nobody?\nToronto's forecast: gusts up to 46 km/h today (The Weather Network, 2026). Blowing leaves and debris can fool a basic motion sensor, and the cold walks right in.\nIndusEye RS3 checks three ways: 24 GHz radar for motion, an infrared sensor for body heat, and an HD camera to confirm. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nBuilt in the GTA, with local parts and engineering support.\nInstall doors? Comment PARTNER and we'll DM you the details.\n#doorinstaller #automaticdoors #windowsanddoors #contractors #GTA #22Automations",
+   "topic": "Windy day in Toronto (gusts to 46 km/h): automatic doors that confirm a person before they open, for door installers",
+   "sources": [
+    "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-16-december"
    ]
   }
  ]

@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-16-windy-day-doors",
+ "product": "rs3",
+ "accent": "orange",
+ "voice": "af_bella",
+ "speed": 1.15,
+ "publish_at": "2026-12-16T16:11:00Z",
+ "topic": "Windy day in Toronto (gusts to 46 km/h): automatic doors that confirm a person before they open, for door installers",
+ "sources": [
+  "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-16-december"
+ ],
+ "caption": "Windy day. Is your automatic door opening for nobody?\nToronto's forecast: gusts up to 46 km/h today (The Weather Network, 2026). Blowing leaves and debris can fool a basic motion sensor, and the cold walks right in.\nIndusEye RS3 checks three ways: 24 GHz radar for motion, an infrared sensor for body heat, and an HD camera to confirm. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nBuilt in the GTA, with local parts and engineering support.\nInstall doors? Comment PARTNER and we'll DM you the details.\n#doorinstaller #automaticdoors #windowsanddoors #contractors #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "door",
+   "camera": "whip",
+   "alert": true,
+   "vo": "Windy day. Your door opens for nobody?",
+   "lines": [
+    "WINDY DAY.",
+    "DOOR OPENS",
+    "FOR NOBODY?"
+   ],
+   "accent_line": 2
+  },
+  {
+   "type": "stat",
+   "camera": "push_in",
+   "vo": "Gusts up to forty six kilometres an hour in Toronto today.",
+   "big": "46 KM/H",
+   "lines": [
+    "WIND GUSTS",
+    "IN TORONTO"
+   ],
+   "source": "The Weather Network, Dec 2026"
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "camera": "tilt_up",
+   "vo": "Leaves and debris can fool a basic sensor. Cold air walks in.",
+   "lines": [
+    "LEAVES.",
+    "DEBRIS.",
+    "COLD AIR IN."
+   ],
+   "accent_line": 2
+  },
+  {
+   "type": "sensors",
+   "camera": "pan_left",
+   "vo": "R S 3 checks three ways: radar, infrared, and an H D camera.",
+   "lines": [
+    "IS IT A",
+    "PERSON?"
+   ],
+   "labels": {
+    "radar": "Senses motion",
+    "ir": "Reads body heat",
+    "camera": "Confirms who"
+   }
+  },
+  {
+   "type": "product",
+   "angle": "right",
+   "radar": true,
+   "camera": "pull_out",
+   "vo": "Standard relays, P L Cs, and a one thousand pound mag-lock.",
+   "lines": [
+    "RELAYS, PLCs,",
+    "MAG-LOCK."
+   ],
+   "accent_line": 1
+  },
+  {
+   "type": "pcb",
+   "camera": "handheld",
+   "vo": "Built in the G T A.",
+   "lines": [
+    "BUILT IN",
+    "THE GTA."
+   ]
+  },
+  {
+   "type": "cta",
+   "camera": "static",
+   "vo": "Install doors? Comment, partner.",
+   "word": "PARTNER",
+   "sub": "we'll DM you the details"
+  }
+ ]
+}
