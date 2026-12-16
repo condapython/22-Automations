@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-17-flurries-shop-local",
+ "product": "pos",
+ "accent": "green",
+ "voice": "af_heart",
+ "speed": 1.13,
+ "publish_at": "2026-12-17T16:11:00Z",
+ "topic": "Flurries + shop-local season: most Canadians do their holiday shopping in person, so the line ends at your counter (POS powered by Helcim)",
+ "sources": [
+  "https://retail-insider.com/retail-insider/2026/12/canadian-small-businesses-rely-on-buy-local-trend-to-compete-during-holiday-shopping-season-constant-contact/",
+  "https://www.narcity.com/toronto/ontario-weather-winter-snow-gta-december-17-18"
+ ],
+ "caption": "Flurries outside. A shop-local line at your counter.\nConstant Contact's 2026 holiday report: 45.7% of Canadians do all or most of their holiday shopping in person. That line ends at your checkout.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9¢ (12¢ tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nWith hardware + software, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#shoplocal #smallbusiness #retail #POS #Toronto #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "counter",
+   "camera": "tilt_down",
+   "vo": "Flurries outside. A shop-local line at your counter.",
+   "lines": [
+    "FLURRIES OUT.",
+    "SHOP-LOCAL",
+    "LINE IN."
+   ],
+   "accent_line": 1
+  },
+  {
+   "type": "stat",
+   "camera": "static",
+   "vo": "Forty five point seven percent of Canadians holiday shop mostly in person.",
+   "big": "45.7%",
+   "lines": [
+    "SHOP MOSTLY",
+    "IN PERSON"
+   ],
+   "source": "Constant Contact holiday report, 2026"
+  },
+  {
+   "type": "text",
+   "camera": "pan_right",
+   "vo": "Is your counter ready for every tap?",
+   "lines": [
+    "IS YOUR",
+    "COUNTER",
+    "READY?"
+   ],
+   "accent_line": 2
+  },
+  {
+   "type": "pos_exploded",
+   "camera": "push_in",
+   "title": "ONE TERMINAL.",
+   "vo": "Our P O S takes tap, chip, Apple Pay, Google Pay. Powered by Helcim."
+  },
+  {
+   "type": "pos_rates",
+   "camera": "handheld",
+   "vo": "Interac debit from nine cents, and credit at interchange plus."
+  },
+  {
+   "type": "text",
+   "camera": "whip",
+   "vo": "A P O S from an Ontario team that also takes crypto.",
+   "lines": [
+    "ONTARIO TEAM.",
+    "ALSO TAKES",
+    "CRYPTO."
+   ],
+   "accent_line": 2
+  },
+  {
+   "type": "pos_guarantee",
+   "camera": "dutch",
+   "vo": "Get both, and you get one year of hardware replacement and software support."
+  },
+  {
+   "type": "cta",
+   "camera": "pull_out",
+   "vo": "Comment, P O S, and we'll D M you the details.",
+   "word": "POS",
+   "sub": "and we'll DM you the details"
+  }
+ ]
+}
