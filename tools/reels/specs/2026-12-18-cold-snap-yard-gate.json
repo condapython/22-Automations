@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-18-cold-snap-yard-gate",
+ "product": "rs3",
+ "style": "ad",
+ "accent": "cyan",
+ "pill": [
+  "YARD GATE, COLD SNAP.",
+  "WHAT I BRING TO THE TABLE:"
+ ],
+ "pill_scenes": 2,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "publish_at": "2026-12-18T16:11:00Z",
+ "topic": "Wet snow then a cold front in southern Ontario: 'What I bring to the table' meme format for fleet yards, a gate that confirms the truck in the cold",
+ "sources": [
+  "https://www.narcity.com/toronto/ontario-weather-winter-snow-gta-december-17-18",
+  "https://socialbee.com/blog/trending-instagram-memes-this-week/"
+ ],
+ "caption": "Cold snap at the yard gate. What IndusEye RS3 brings to the table:\nWet snow across southern Ontario this week, then a cold front.\nIt checks every arrival three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nAt a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#fleetmanagement #trucking #yardsecurity #gateautomation #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "warm": false,
+   "camera": "push_in",
+   "vo": "Cold snap at the yard gate. What I bring to the table:"
+  },
+  {
+   "type": "ad_timeline",
+   "camera": "static",
+   "vo": "Radar senses motion. Infrared reads heat. The H D camera confirms the truck.",
+   "cap": "Radar senses motion. Infrared reads heat. The HD camera confirms the truck.",
+   "card": {
+    "title": "Yard gate",
+    "sub": "IndusEye RS3",
+    "icon": "radar"
+   },
+   "steps": [
+    {
+     "label": "Truck arrives",
+     "text": "24 GHz radar senses motion",
+     "icon": "radar"
+    },
+    {
+     "label": "Heat check",
+     "text": "Infrared sensor",
+     "icon": "dot"
+    },
+    {
+     "label": "Confirmed",
+     "text": "HD camera sees the truck",
+     "icon": "check"
+    },
+    {
+     "label": "Gate moves",
+     "text": "Standard relays and PLCs",
+     "icon": "bell"
+    }
+   ],
+   "captions": false
+  },
+  {
+   "type": "product",
+   "angle": "high",
+   "radar": true,
+   "camera": "pan_left",
+   "vo": "Standard relays, P L Cs, and a one thousand pound mag-lock.",
+   "cap": "Standard relays, PLCs, and a 1,000 lb mag-lock.",
+   "lines": [
+    "RELAYS. PLCs.",
+    "MAG-LOCK."
+   ],
+   "accent_line": 1
+  },
+  {
+   "type": "ad_screen",
+   "warm": false,
+   "camera": "tilt_up",
+   "vo": "Fleet depot perimeter gate: zero misfires, down to minus thirty five.",
+   "cap": "Fleet depot perimeter gate: zero misfires down to −35°C.",
+   "screen": {
+    "title": "Fleet depot gate",
+    "big": "−35°C",
+    "small": "zero misfires",
+    "rows": [
+     "Radar",
+     "Infrared",
+     "HD camera",
+     "Mag-lock"
+    ],
+    "button": "Confirmed"
+   }
+  },
+  {
+   "type": "pcb",
+   "camera": "handheld",
+   "vo": "Built in the G T A, with local engineering support.",
+   "cap": "Built in the GTA, with local engineering support.",
+   "lines": [
+    "BUILT IN",
+    "THE GTA."
+   ],
+   "captions": false
+  },
+  {
+   "type": "ad_checks",
+   "camera": "pull_out",
+   "vo": "Comment pilot for a thirty day on-site pilot.",
+   "checks": [
+    "Radar + IR + HD camera.",
+    "Zero misfires to −35°C."
+   ],
+   "button": "COMMENT “PILOT”",
+   "sub": "30-day on-site pilot"
+  }
+ ]
+}

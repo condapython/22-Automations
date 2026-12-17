@@ -2,14 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-03-construction-gate",
-   "publish_at": "2026-12-03T17:00:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-03-construction-gate.mp4",
-   "caption": "Your gate opened\u2026 for dust.\nRain, dust and frost fool ordinary sensors, and ground loops fail every freeze-thaw. IndusEye RS3 confirms it's a truck before the gate moves.\nFleet depot gate rollout: zero misfires down to \u221235\u00b0C.\nComment GATE for a 30-day on-site pilot.\n#construction #jobsitesecurity #gateautomation #fleet #GTA #22Automations",
-   "topic": "Construction site gates fooled by dust, rain and frost",
-   "sources": []
-  },
-  {
    "id": "2026-12-04-salt-season-wash",
    "publish_at": "2026-12-04T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-04-salt-season-wash.mp4",
@@ -163,6 +155,17 @@
    "sources": [
     "https://retail-insider.com/retail-insider/2026/12/canadian-small-businesses-rely-on-buy-local-trend-to-compete-during-holiday-shopping-season-constant-contact/",
     "https://www.narcity.com/toronto/ontario-weather-winter-snow-gta-december-17-18"
+   ]
+  },
+  {
+   "id": "2026-12-18-cold-snap-yard-gate",
+   "publish_at": "2026-12-18T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-18-cold-snap-yard-gate.mp4",
+   "caption": "Cold snap at the yard gate. What IndusEye RS3 brings to the table:\nWet snow across southern Ontario this week, then a cold front.\nIt checks every arrival three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nAt a fleet depot perimeter gate: zero misfires down to \u221235\u00b0C.\nBuilt in the GTA with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#fleetmanagement #trucking #yardsecurity #gateautomation #GTA #22Automations",
+   "topic": "Wet snow then a cold front in southern Ontario: 'What I bring to the table' meme format for fleet yards, a gate that confirms the truck in the cold",
+   "sources": [
+    "https://www.narcity.com/toronto/ontario-weather-winter-snow-gta-december-17-18",
+    "https://socialbee.com/blog/trending-instagram-memes-this-week/"
    ]
   }
  ]
