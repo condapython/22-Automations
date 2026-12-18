@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-19-wet-snow-jobsite-gate",
+ "product": "rs3",
+ "accent": "gold",
+ "voice": "af_nicole",
+ "speed": 1.15,
+ "publish_at": "2026-12-19T16:11:00Z",
+ "topic": "Weekend clippers bring snow Saturday night and wet snow/rain mix Sunday in the GTA: a jobsite gate that checks what's there before it moves, through slush and spray",
+ "sources": [
+  "https://www.theweathernetwork.com/en/news/weather/forecasts/series-of-clippers-bring-a-weekend-snow-risk-to-ontario"
+ ],
+ "caption": "Wet snow this weekend? Is your jobsite gate guessing?\nThe Weather Network (Dec 18, 2026): a quick burst of snow across southern Ontario Saturday night, then a chance of wet snow or a rain/snow mix in the GTA on Sunday.\nIndusEye RS3 checks your gate three ways: 24 GHz radar, an infrared sensor and an HD camera. It confirms it's a truck before the gate moves, and drives a 1,000 lb mag-lock.\nAt a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA, with local parts and engineering support.\nComment GATE and we'll DM you about a 30-day on-site pilot.\n#construction #jobsitesecurity #contractors #gateautomation #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "rain",
+   "camera": "dutch",
+   "vo": "Wet snow this weekend? Is your gate guessing?",
+   "lines": [
+    "WET SNOW?",
+    "IS YOUR GATE",
+    "GUESSING?"
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "camera": "push_in",
+   "vo": "Snow Saturday night, maybe wet snow Sunday.",
+   "lines": [
+    "SAT: SNOW",
+    "SUN: WET SNOW?"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "sensors",
+   "camera": "whip",
+   "vo": "R S 3 checks three ways: radar, infrared, and an H D camera.",
+   "lines": [
+    "3 CHECKS,",
+    "NOT A GUESS"
+   ],
+   "labels": {
+    "radar": "24 GHz radar",
+    "ir": "Reads body heat",
+    "camera": "Confirms what's there"
+   },
+   "gap": 0.2
+  },
+  {
+   "type": "truck",
+   "camera": "tilt_down",
+   "vo": "Truck confirmed, then the gate moves.",
+   "lines": [
+    "TRUCK? YES.",
+    "THEN MOVE."
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "product",
+   "angle": "low",
+   "rain": true,
+   "radar": true,
+   "camera": "pan_right",
+   "vo": "It drives a one thousand pound mag-lock.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "stat",
+   "camera": "tilt_up",
+   "vo": "Fleet depot gate: zero misfires, down to minus thirty-five.",
+   "big": "−35°C",
+   "lines": [
+    "ZERO MISFIRES"
+   ],
+   "source": "Fleet depot perimeter gate field result",
+   "gap": 0.2
+  },
+  {
+   "type": "cta",
+   "camera": "pull_out",
+   "vo": "Comment, gate, for a thirty-day on-site pilot.",
+   "word": "GATE",
+   "sub": "for a 30-day on-site pilot",
+   "gap": 0.2
+  }
+ ]
+}
