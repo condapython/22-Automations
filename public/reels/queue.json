@@ -2,14 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-05-pos-helcim",
-   "publish_at": "2026-12-05T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-05-pos-helcim.mp4",
-   "caption": "Every tap at your counter has a fee. Do you know what yours is?\nOur POS runs on Helcim: Interac debit from 9\u00a2, and credit at interchange-plus, so every fee is on your statement. Accepts tap, chip, Apple Pay and Google Pay.\nHardware $1,199 one-time. Software $599 one-time, or $49.92/mo for 12 months. With both, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#retail #smallbusiness #POS #cardpayments #Toronto #22Automations",
-   "topic": "Card fees for retail shops (POS powered by Helcim)",
-   "sources": []
-  },
-  {
    "id": "2026-12-06-truck-yard-3am",
    "publish_at": "2026-12-06T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-06-truck-yard-3am.mp4",
@@ -163,6 +155,16 @@
    "video_url": "https://22automations.com/reels/2026-12-19-wet-snow-jobsite-gate.mp4",
    "caption": "Wet snow this weekend? Is your jobsite gate guessing?\nThe Weather Network (Dec 18, 2026): a quick burst of snow across southern Ontario Saturday night, then a chance of wet snow or a rain/snow mix in the GTA on Sunday.\nIndusEye RS3 checks your gate three ways: 24 GHz radar, an infrared sensor and an HD camera. It confirms it's a truck before the gate moves, and drives a 1,000 lb mag-lock.\nAt a fleet depot perimeter gate: zero misfires down to \u221235\u00b0C.\nBuilt in the GTA, with local parts and engineering support.\nComment GATE and we'll DM you about a 30-day on-site pilot.\n#construction #jobsitesecurity #contractors #gateautomation #GTA #22Automations",
    "topic": "Weekend clippers bring snow Saturday night and wet snow/rain mix Sunday in the GTA: a jobsite gate that checks what's there before it moves, through slush and spray",
+   "sources": [
+    "https://www.theweathernetwork.com/en/news/weather/forecasts/series-of-clippers-bring-a-weekend-snow-risk-to-ontario"
+   ]
+  },
+  {
+   "id": "2026-12-20-weekend-snow-salt-wash",
+   "publish_at": "2026-12-20T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-20-weekend-snow-salt-wash.mp4",
+   "caption": "Weekend snow means salty cars. Is your car wash entrance ready?\nThe Weather Network (Dec 18, 2026): back-to-back clippers bring bursts of snow to southern Ontario this weekend, with wet snow or a rain-snow mix possible in the GTA. Salt on the roads brings cars back to your wash.\nIndusEye RS3 checks every car three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at a 34-bay car wash: 99.98% detection under heavy foam, zero false stops.\nBuilt in the GTA, with local parts and engineering support.\nComment WASH and we'll DM you about a 30-day on-site pilot.\n#carwash #carwashbusiness #autodetailing #wintercarcare #GTA #22Automations",
+   "topic": "Weekend snow and slush across southern Ontario put salt back on GTA roads: car wash entrances that confirm every car through heavy foam",
    "sources": [
     "https://www.theweathernetwork.com/en/news/weather/forecasts/series-of-clippers-bring-a-weekend-snow-risk-to-ontario"
    ]
