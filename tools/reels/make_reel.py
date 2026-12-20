@@ -353,6 +353,8 @@ def add_to_queue(spec, url):
     q["items"] = [i for i in q["items"] if i["id"] != spec["id"]] + [{
         "id": spec["id"], "publish_at": spec["publish_at"], "video_url": url, "caption": spec["caption"],
         "topic": spec.get("topic", ""), "sources": spec.get("sources", [])}]
+    seen = set()
+    q["items"] = [i for i in q["items"] if not (i["id"] in seen or seen.add(i["id"]))]
     q["items"].sort(key=lambda i: i["publish_at"])
     json.dump(q, open(qp, "w"), indent=1)
 
