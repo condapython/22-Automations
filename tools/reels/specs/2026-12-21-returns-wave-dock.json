@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-21-returns-wave-dock",
+ "product": "rs3",
+ "style": "ad",
+ "accent": "cyan",
+ "pill": [
+  "CHRISTMAS IS FRIDAY.",
+  "RETURNS START SATURDAY."
+ ],
+ "pill_scenes": 2,
+ "voice": "af_bella",
+ "speed": 1.13,
+ "publish_at": "2026-12-21T16:11:00Z",
+ "topic": "Christmas week, then the returns wave: returns open Saturday Dec 26, so the trucks keep coming to warehouse loading docks. A dock door that confirms the truck",
+ "sources": [
+  "https://trocglobal.com/holiday-retail-final-stretch/"
+ ],
+ "caption": "Christmas is Friday. The returns start Saturday. Is your loading dock ready?\nT-ROC (Dec 2026), citing NRF and Happy Returns: 17% of U.S. holiday sales come back as returns, and the wave starts Dec 26. Those returns travel back by truck.\nIndusEye RS3 confirms the truck at your dock door with 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at an 18-bay logistics site: 4.2 min faster.\nBuilt in the GTA, with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #reverselogistics #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Christmas is Friday. Returns start Saturday. Is your loading dock ready?",
+   "warm": false,
+   "camera": "pan_right"
+  },
+  {
+   "type": "stat",
+   "vo": "In the U S, seventeen percent of holiday sales come back as returns.",
+   "cap": "In the U.S., 17% of holiday sales come back as returns.",
+   "big": "17%",
+   "lines": [
+    "OF HOLIDAY SALES",
+    "COME BACK"
+   ],
+   "source": "U.S. data: NRF & Happy Returns, via T-ROC 2026",
+   "camera": "dutch"
+  },
+  {
+   "type": "truck",
+   "vo": "R S 3 confirms the truck at your dock door with radar, infrared and an H D camera.",
+   "cap": "RS3 confirms the truck at your dock door with radar, infrared and an HD camera.",
+   "lines": [
+    "TRUCK",
+    "CONFIRMED."
+   ],
+   "camera": "push_in"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "At an eighteen bay logistics site: four point two minutes faster.",
+   "cap": "At an 18-bay logistics site: 4.2 min faster.",
+   "warm": false,
+   "screen": {
+    "title": "18-bay logistics site",
+    "big": "4.2 min",
+    "small": "faster",
+    "rows": [
+     "Radar",
+     "Infrared",
+     "HD camera",
+     "Field result"
+    ],
+    "button": "Truck confirmed"
+   },
+   "camera": "handheld"
+  },
+  {
+   "type": "product",
+   "vo": "It wires into standard relays and P L Cs.",
+   "cap": "It wires into standard relays and PLCs.",
+   "lines": [
+    "RELAYS",
+    "+ PLCs"
+   ],
+   "radar": true,
+   "angle": "closeup",
+   "camera": "tilt_down"
+  },
+  {
+   "type": "pcb",
+   "vo": "Built in the G T A, with local engineering support.",
+   "cap": "Built in the GTA, with local engineering support.",
+   "lines": [
+    "BUILT IN",
+    "THE GTA."
+   ],
+   "captions": false,
+   "camera": "whip"
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment pilot, and we'll D M you about a thirty day on-site pilot.",
+   "cap": "Comment PILOT, and we'll DM you about a 30-day on-site pilot.",
+   "checks": [
+    "Radar + IR + HD camera",
+    "4.2 min faster (18 bays)",
+    "Built in the GTA"
+   ],
+   "button": "COMMENT “PILOT”",
+   "sub": "30-day on-site pilot",
+   "camera": "static"
+  }
+ ]
+}

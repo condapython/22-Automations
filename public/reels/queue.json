@@ -2,17 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-06-truck-yard-3am",
-   "publish_at": "2026-12-06T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-06-truck-yard-3am.mp4",
-   "caption": "3 AM at your truck yard. Do you know what's at the gate?\nThis fall, York Regional Police recovered 37 stolen or re-VINed tractor-trailers, worth an estimated $3.6M, from one GTA trucking yard.\nIndusEye RS3 checks what's at your gate with radar, infrared and an HD camera, and drives a 1,000 lb mag-lock. At a fleet depot perimeter gate: zero misfires down to \u221235\u00b0C.\nBuilt in the GTA. Comment PILOT and we'll DM you about a 30-day on-site pilot.\n#fleetmanagement #trucking #cargotheft #yardsecurity #GTA #22Automations",
-   "topic": "Truck yard theft in the GTA: know what's at your yard gate at 3 AM",
-   "sources": [
-    "https://www.yrp.ca/news/four-charged-two-wanted-36-million-stolen-tractor-trailers-investigation",
-    "https://www.trucknews.com/transportation/police-recover-stolen-trucks-trailers-worth-3-6-million-from-brampton-ont-yard/1003225160/"
-   ]
-  },
-  {
    "id": "2026-12-07-holiday-checkout-rush",
    "publish_at": "2026-12-07T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-07-holiday-checkout-rush.mp4",
@@ -156,6 +145,16 @@
    "topic": "Weekend snow and slush across southern Ontario put salt back on GTA roads: car wash entrances that confirm every car through heavy foam",
    "sources": [
     "https://www.theweathernetwork.com/en/news/weather/forecasts/series-of-clippers-bring-a-weekend-snow-risk-to-ontario"
+   ]
+  },
+  {
+   "id": "2026-12-21-returns-wave-dock",
+   "publish_at": "2026-12-21T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-21-returns-wave-dock.mp4",
+   "caption": "Christmas is Friday. The returns start Saturday. Is your loading dock ready?\nT-ROC (Dec 2026), citing NRF and Happy Returns: 17% of U.S. holiday sales come back as returns, and the wave starts Dec 26. Those returns travel back by truck.\nIndusEye RS3 confirms the truck at your dock door with 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at an 18-bay logistics site: 4.2 min faster.\nBuilt in the GTA, with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #reverselogistics #GTA #22Automations",
+   "topic": "Christmas week, then the returns wave: returns open Saturday Dec 26, so the trucks keep coming to warehouse loading docks. A dock door that confirms the truck",
+   "sources": [
+    "https://trocglobal.com/holiday-retail-final-stretch/"
    ]
   }
  ]
