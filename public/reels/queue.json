@@ -2,16 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-07-holiday-checkout-rush",
-   "publish_at": "2026-12-07T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-07-holiday-checkout-rush.mp4",
-   "caption": "POV: the holiday rush hits your counter.\nMastercard forecasts Canadian holiday retail sales up 3.5% this season. Everyone in line pays a different way.\nOur POS takes tap, chip, Apple Pay and Google Pay, with card payments powered by Helcim. It also accepts crypto through our own checkout.\nHardware $1,199 one-time. Software $599 one-time, or $49.92/mo for 12 months. With both, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#retail #smallbusiness #holidayshopping #POS #Toronto #22Automations",
-   "topic": "Holiday checkout rush: take every way your customers pay (POS powered by Helcim)",
-   "sources": [
-    "https://www.mastercard.com/ca/en/news-and-trends/press/2026/november/from-early-lists-to-last-minute-gifts.html"
-   ]
-  },
-  {
    "id": "2026-12-08-dock-peak-week",
    "publish_at": "2026-12-08T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-08-dock-peak-week.mp4",
@@ -155,6 +145,16 @@
    "topic": "Christmas week, then the returns wave: returns open Saturday Dec 26, so the trucks keep coming to warehouse loading docks. A dock door that confirms the truck",
    "sources": [
     "https://trocglobal.com/holiday-retail-final-stretch/"
+   ]
+  },
+  {
+   "id": "2026-12-22-closed-xmas-jewellery-door",
+   "publish_at": "2026-12-22T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-22-closed-xmas-jewellery-door.mp4",
+   "caption": "Store closed for Christmas. Who's at the door?\nCP24 (Dec 7, 2026): a third GTA trading card store was broken into this month. Small stock, big value. Jewellery stores know that feeling.\nIndusEye RS3 watches your entry door three ways: 24 GHz radar, an infrared sensor and an HD camera. It drives a 1,000 lb mag-lock and wires into standard relays and PLCs.\nBuilt in the GTA, with local parts and engineering support.\nComment DOOR and we'll DM you about a 30-day on-site pilot.\n#jewellerystore #jewelrystore #retailsecurity #smallbusiness #GTAbusiness #22Automations",
+   "topic": "Holiday closures + a string of GTA storefront break-ins this month (third trading card store hit, CP24): jewellery stores closing for Christmas, know who's at the entry door",
+   "sources": [
+    "https://www.cp24.com/local/toronto/2026/12/07/third-gta-trading-card-store-targeted-in-break-and-enter-this-month/"
    ]
   }
  ]

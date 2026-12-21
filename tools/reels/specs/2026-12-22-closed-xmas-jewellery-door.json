@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-22-closed-xmas-jewellery-door",
+ "product": "rs3",
+ "accent": "gold",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "publish_at": "2026-12-22T16:11:00Z",
+ "topic": "Holiday closures + a string of GTA storefront break-ins this month (third trading card store hit, CP24): jewellery stores closing for Christmas, know who's at the entry door",
+ "sources": [
+  "https://www.cp24.com/local/toronto/2026/12/07/third-gta-trading-card-store-targeted-in-break-and-enter-this-month/"
+ ],
+ "caption": "Store closed for Christmas. Who's at the door?\nCP24 (Dec 7, 2026): a third GTA trading card store was broken into this month. Small stock, big value. Jewellery stores know that feeling.\nIndusEye RS3 watches your entry door three ways: 24 GHz radar, an infrared sensor and an HD camera. It drives a 1,000 lb mag-lock and wires into standard relays and PLCs.\nBuilt in the GTA, with local parts and engineering support.\nComment DOOR and we'll DM you about a 30-day on-site pilot.\n#jewellerystore #jewelrystore #retailsecurity #smallbusiness #GTAbusiness #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "grid",
+   "alert": true,
+   "camera": "push_in",
+   "vo": "Store closed for Christmas. Who's at the door?",
+   "lines": [
+    "STORE CLOSED.",
+    "WHO'S AT",
+    "THE DOOR?"
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "stat",
+   "camera": "pan_left",
+   "vo": "In the G T A, a third trading card store was broken into this month.",
+   "big": "3RD",
+   "lines": [
+    "GTA CARD STORE",
+    "HIT THIS MONTH"
+   ],
+   "source": "CP24, Dec 7, 2026",
+   "gap": 0.2
+  },
+  {
+   "type": "text",
+   "camera": "dutch",
+   "vo": "Small stock, big value. Jewellery stores know that feeling.",
+   "lines": [
+    "SMALL STOCK.",
+    "BIG VALUE."
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "sensors",
+   "camera": "tilt_up",
+   "vo": "R S 3 watches your entry door three ways: radar, infrared, and an H D camera.",
+   "lines": [
+    "3 CHECKS",
+    "AT THE DOOR"
+   ],
+   "labels": {
+    "radar": "24 GHz radar",
+    "ir": "Reads body heat",
+    "camera": "HD camera confirms"
+   },
+   "gap": 0.2
+  },
+  {
+   "type": "product",
+   "angle": "orbit",
+   "radar": true,
+   "camera": "handheld",
+   "vo": "It drives a one thousand pound mag-lock.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "pcb",
+   "camera": "whip",
+   "vo": "Built in the G T A, with local parts and engineering support.",
+   "lines": [
+    "BUILT IN",
+    "THE GTA."
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "cta",
+   "camera": "tilt_down",
+   "vo": "Comment, door, for a thirty-day on-site pilot.",
+   "word": "DOOR",
+   "sub": "for a 30-day on-site pilot",
+   "gap": 0.2
+  }
+ ]
+}
