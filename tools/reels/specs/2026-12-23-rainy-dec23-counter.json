@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-23-rainy-dec23-counter",
+ "product": "pos",
+ "style": "ad",
+ "accent": "green",
+ "pill": [
+  "RAINY DEC 23?",
+  "LAST-MINUTE SHOPPERS INBOUND"
+ ],
+ "pill_scenes": 2,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "publish_at": "2026-12-23T16:11:00Z",
+ "topic": "Rainy, mild Dec 23 in Toronto (The Weather Network): last-minute shoppers duck in from the rain, so take every way they pay at the counter (POS powered by Helcim)",
+ "sources": [
+  "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-23-december"
+ ],
+ "caption": "Rainy Dec 23? Last-minute shoppers are heading your way.\nThe Weather Network calls for rain in Toronto today, two days before Christmas. Whoever ducks in out of the rain wants to tap, insert or pay by phone and get going.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9\u00a2 (12\u00a2 tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nComment POS and we'll DM you the details.\n#lastminuteshopping #smallbusiness #retail #POS #Toronto #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Rainy day, two days before Christmas. Last minute shoppers are heading your way.",
+   "warm": true,
+   "camera": "push_in"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "Let them pay any way they like. Tap, chip, Apple Pay, or Google Pay.",
+   "camera": "tilt_down",
+   "screen": {
+    "title": "Ways to pay",
+    "big": "4",
+    "small": "at one counter",
+    "rows": [
+     "Tap",
+     "Chip",
+     "Apple Pay",
+     "Google Pay"
+    ],
+    "button": "Approved"
+   }
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "In from the rain, pay, approved, and back out the door.",
+   "camera": "pan_left",
+   "card": {
+    "title": "Your counter, Dec 23",
+    "sub": "Payments powered by Helcim",
+    "icon": "card"
+   },
+   "steps": [
+    {
+     "label": "In from the rain",
+     "text": "Shopper at the counter",
+     "icon": "bell"
+    },
+    {
+     "label": "Pays",
+     "text": "Tap \u00b7 chip \u00b7 Apple Pay \u00b7 Google Pay",
+     "icon": "card"
+    },
+    {
+     "label": "Approved",
+     "text": "Back out the door",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "ad_screen",
+   "vo": "Interac debit from nine cents, twelve on tap, and credit at interchange plus.",
+   "camera": "handheld",
+   "screen": {
+    "title": "Interac debit",
+    "big": "9\u00a2",
+    "small": "from \u00b7 12\u00a2 tap",
+    "rows": [
+     "Credit cards",
+     "Interchange-plus",
+     "Powered by Helcim"
+    ],
+    "button": "Approved"
+   },
+   "cap": "Interac debit from 9\u00a2, 12\u00a2 on tap, and credit at interchange-plus."
+  },
+  {
+   "type": "ad_product",
+   "vo": "A P O S from an Ontario team that also takes crypto.",
+   "ok": true,
+   "warm": true,
+   "camera": "whip",
+   "cap": "A POS from an Ontario team that also takes crypto."
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment P O S, and we'll D M you the details.",
+   "camera": "pull_out",
+   "checks": [
+    "Tap, chip, mobile pay.",
+    "Powered by Helcim."
+   ],
+   "button": "COMMENT \u201cPOS\u201d",
+   "sub": "We'll DM you the details",
+   "cap": "Comment POS, and we'll DM you the details."
+  }
+ ]
+}

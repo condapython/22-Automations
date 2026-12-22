@@ -2,17 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-08-dock-peak-week",
-   "publish_at": "2026-12-08T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-08-dock-peak-week.mp4",
-   "caption": "POV: peak shipping week at your loading dock.\nCanada Post's last regular cross-country parcel day is Dec 10 (via PartnParcel, 2026). Every minute a truck waits at the door counts.\nIndusEye RS3 confirms the truck with radar, infrared and an HD camera, and wires into standard relays and PLCs. At an 18-bay logistics site: 4.2 min faster dock entry.\nBuilt in the GTA. Comment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #supplychain #GTA #22Automations",
-   "topic": "Holiday shipping peak at warehouse loading docks: every minute at the dock door counts",
-   "sources": [
-    "https://partnparcel.com/shipping-optimization/holiday-shipping-deadlines-canada/",
-    "https://www.thecanadastory.com/2026/11/canada-post-holiday-shipping-deadlines-2026-domestic-international.html"
-   ]
-  },
-  {
    "id": "2026-12-09-installers-brains",
    "publish_at": "2026-12-09T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-09-installers-brains.mp4",
@@ -155,6 +144,16 @@
    "topic": "Holiday closures + a string of GTA storefront break-ins this month (third trading card store hit, CP24): jewellery stores closing for Christmas, know who's at the entry door",
    "sources": [
     "https://www.cp24.com/local/toronto/2026/12/07/third-gta-trading-card-store-targeted-in-break-and-enter-this-month/"
+   ]
+  },
+  {
+   "id": "2026-12-23-rainy-dec23-counter",
+   "publish_at": "2026-12-23T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-23-rainy-dec23-counter.mp4",
+   "caption": "Rainy Dec 23? Last-minute shoppers are heading your way.\nThe Weather Network calls for rain in Toronto today, two days before Christmas. Whoever ducks in out of the rain wants to tap, insert or pay by phone and get going.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9\u00a2 (12\u00a2 tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nComment POS and we'll DM you the details.\n#lastminuteshopping #smallbusiness #retail #POS #Toronto #22Automations",
+   "topic": "Rainy, mild Dec 23 in Toronto (The Weather Network): last-minute shoppers duck in from the rain, so take every way they pay at the counter (POS powered by Helcim)",
+   "sources": [
+    "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-23-december"
    ]
   }
  ]
