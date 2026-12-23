@@ -2,14 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-09-installers-brains",
-   "publish_at": "2026-12-09T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-09-installers-brains.mp4",
-   "caption": "You install the door. Why not the brains behind it?\nIndusEye RS3 adds radar, infrared and an HD camera to entry doors and gates. It drives a 1,000 lb mag-lock and wires into standard relays and PLCs. Built in the GTA with local parts and engineering support.\nComment PARTNER and we'll DM you the details.\n#windowsanddoors #doorinstaller #patiodoors #contractors #GTA #22Automations",
-   "topic": "Partner offer for door and window installers",
-   "sources": []
-  },
-  {
    "id": "2026-12-10-jobsite-holiday-shutdown",
    "publish_at": "2026-12-10T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-10-jobsite-holiday-shutdown.mp4",
@@ -154,6 +146,16 @@
    "topic": "Rainy, mild Dec 23 in Toronto (The Weather Network): last-minute shoppers duck in from the rain, so take every way they pay at the counter (POS powered by Helcim)",
    "sources": [
     "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-23-december"
+   ]
+  },
+  {
+   "id": "2026-12-24-xmas-eve-wind-gate",
+   "publish_at": "2026-12-24T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-24-xmas-eve-wind-gate.mp4",
+   "caption": "Rain, wind, then a freeze, all on Christmas Eve. Is your depot gate ready?\nCP24 (Dec 2026): Environment Canada has a special weather statement out for Toronto, with rain until Christmas Eve night, gusts of 60 to 80 km/h, and temperatures dropping fast to near freezing.\nIndusEye RS3 checks your gate three ways: 24 GHz radar, an infrared sensor and an HD camera. It confirms the truck before the gate moves, and drives a 1,000 lb mag-lock.\nField result at a fleet depot perimeter gate: zero misfires down to \u221235\u00b0C.\nBuilt in the GTA, with local parts and engineering support.\nComment GATE and we'll DM you about a 30-day on-site pilot.\n#fleetmanagement #trucking #gateautomation #depot #GTA #22Automations",
+   "topic": "Environment Canada special weather statement for Christmas Eve in Toronto (CP24): rain, gusts of 60 to 80 km/h, then a quick drop below freezing. A fleet depot gate that confirms the truck before it moves, wind or freeze",
+   "sources": [
+    "https://www.cp24.com/local/toronto/2026/12/23/toronto-under-special-weather-statement-with-rain-expected-on-christmas-eve/"
    ]
   }
  ]

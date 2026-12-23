@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-24-xmas-eve-wind-gate",
+ "product": "rs3",
+ "accent": "cyan",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "publish_at": "2026-12-24T16:11:00Z",
+ "topic": "Environment Canada special weather statement for Christmas Eve in Toronto (CP24): rain, gusts of 60 to 80 km/h, then a quick drop below freezing. A fleet depot gate that confirms the truck before it moves, wind or freeze",
+ "sources": [
+  "https://www.cp24.com/local/toronto/2026/12/23/toronto-under-special-weather-statement-with-rain-expected-on-christmas-eve/"
+ ],
+ "caption": "Rain, wind, then a freeze, all on Christmas Eve. Is your depot gate ready?\nCP24 (Dec 2026): Environment Canada has a special weather statement out for Toronto, with rain until Christmas Eve night, gusts of 60 to 80 km/h, and temperatures dropping fast to near freezing.\nIndusEye RS3 checks your gate three ways: 24 GHz radar, an infrared sensor and an HD camera. It confirms the truck before the gate moves, and drives a 1,000 lb mag-lock.\nField result at a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA, with local parts and engineering support.\nComment GATE and we'll DM you about a 30-day on-site pilot.\n#fleetmanagement #trucking #gateautomation #depot #GTA #22Automations",
+ "scenes": [
+  {"type": "hook", "bg": "gate", "alert": true, "camera": "whip", "vo": "Rain, wind, then a freeze. All on Christmas Eve.", "lines": ["RAIN. WIND.", "THEN A FREEZE.", "XMAS EVE."], "accent_line": 2, "gap": 0.2},
+  {"type": "stat", "camera": "tilt_down", "vo": "Environment Canada says gusts of sixty to eighty kilometres an hour.", "big": "80 KM/H", "lines": ["GUSTS IN", "TORONTO"], "source": "CP24 / Environment Canada, Dec 2026", "gap": 0.2},
+  {"type": "text", "camera": "handheld", "vo": "Your crew is home for the holidays. Your gate is still on duty.", "lines": ["CREW: HOME.", "GATE: ON DUTY."], "accent_line": 2, "gap": 0.2},
+  {"type": "sensors", "camera": "pan_left", "vo": "R S 3 checks three ways: radar, infrared, and an H D camera.", "lines": ["3 CHECKS", "AT THE GATE"], "labels": {"radar": "24 GHz radar", "ir": "Senses heat", "camera": "HD camera confirms"}, "gap": 0.2},
+  {"type": "truck", "camera": "push_in", "vo": "Truck confirmed first. Then the gate moves.", "lines": ["TRUCK? YES.", "THEN MOVE."], "gap": 0.2},
+  {"type": "product", "angle": "high", "rain": true, "radar": true, "camera": "pull_out", "vo": "It drives a one thousand pound mag-lock.", "lines": ["1,000 LB", "MAG-LOCK"], "gap": 0.2},
+  {"type": "stat", "camera": "static", "vo": "At a fleet depot gate: zero misfires, down to minus thirty-five.", "big": "\u221235\u00b0C", "lines": ["ZERO MISFIRES"], "source": "Fleet depot perimeter gate field result", "gap": 0.2},
+  {"type": "cta", "camera": "tilt_up", "vo": "Comment, gate, for a thirty-day on-site pilot.", "word": "GATE", "sub": "for a 30-day on-site pilot", "gap": 0.2}
+ ]
+}
