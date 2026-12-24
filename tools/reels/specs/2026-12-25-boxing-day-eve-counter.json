@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-25-boxing-day-eve-counter",
+ "product": "pos",
+ "accent": "green",
+ "voice": "am_fenrir",
+ "speed": 1.15,
+ "publish_at": "2026-12-25T16:11:00Z",
+ "topic": "Christmas Day, Boxing Day tomorrow: 31% of Canadian holiday shoppers plan to join Boxing Day (FedEx Canada / Angus Reid, 2026), so get the counter ready for every way they pay (POS powered by Helcim)",
+ "sources": [
+  "https://www.webwire.com/ViewPressRel.asp?aId=365328"
+ ],
+ "caption": "Merry Christmas! Boxing Day is tomorrow. Is your counter ready?\nFedEx Canada's 2026 holiday survey (Angus Reid): 31% of Canadian holiday shoppers plan to take part in Boxing Day.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9¢ (12¢ tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nWith hardware + software, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#boxingday #smallbusiness #retail #POS #Toronto #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "counter",
+   "camera": "pull_out",
+   "vo": "Boxing Day is tomorrow. Is your counter ready?",
+   "lines": [
+    "BOXING DAY:",
+    "TOMORROW.",
+    "COUNTER READY?"
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "stat",
+   "camera": "pan_right",
+   "vo": "Thirty-one percent of Canadian holiday shoppers plan to join Boxing Day.",
+   "big": "31%",
+   "lines": [
+    "PLAN TO SHOP",
+    "BOXING DAY"
+   ],
+   "source": "FedEx Canada / Angus Reid survey, 2026",
+   "gap": 0.2
+  },
+  {
+   "type": "pos_exploded",
+   "camera": "tilt_up",
+   "title": "ONE TERMINAL.",
+   "vo": "Tap, chip, Apple Pay, Google Pay. Powered by Helcim.",
+   "gap": 0.2
+  },
+  {
+   "type": "pos_rates",
+   "camera": "dutch",
+   "vo": "Interac debit from nine cents. Credit at interchange plus.",
+   "gap": 0.2
+  },
+  {
+   "type": "text",
+   "camera": "handheld",
+   "vo": "A P O S from an Ontario team that also takes crypto.",
+   "lines": [
+    "ONTARIO TEAM.",
+    "ALSO TAKES",
+    "CRYPTO."
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "pos_guarantee",
+   "camera": "push_in",
+   "vo": "Get both: one year of hardware replacement and software support.",
+   "gap": 0.2
+  },
+  {
+   "type": "cta",
+   "camera": "whip",
+   "vo": "Comment, P O S, and we'll D M you the details.",
+   "word": "POS",
+   "sub": "and we'll DM you the details",
+   "gap": 0.2
+  }
+ ]
+}

@@ -2,18 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-10-jobsite-holiday-shutdown",
-   "publish_at": "2026-12-10T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-10-jobsite-holiday-shutdown.mp4",
-   "caption": "Dear Santa, my jobsite needs a smarter gate.\nHoliday shutdown is coming, and your site is about to go quiet. Do you know what's at the gate?\nIndusEye RS3 checks with radar, infrared and an HD camera, confirms it's a truck before the gate moves, and drives a 1,000 lb mag-lock. At a fleet depot perimeter gate: zero misfires down to \u221235\u00b0C.\nBuilt in the GTA. Comment GATE and we'll DM you about a 30-day on-site pilot.\n#construction #jobsitesecurity #contractors #gateautomation #GTA #22Automations",
-   "topic": "Construction holiday shutdown: 'Dear Santa' wish for a smarter jobsite gate",
-   "sources": [
-    "https://insurance-edge.net/2026/10/05/winter-warning-thefts-vandalism-risk-on-building-sites/",
-    "https://www.gardaworld.com/news/as-holiday-shutdowns-approach-ecam-urges-construction-firms-to-shift-from-recording-jobsite-theft-to-stopping-it",
-    "https://newengen.com/insights/instagram-trends/"
-   ]
-  },
-  {
    "id": "2026-12-11-jewellery-holiday-door",
    "publish_at": "2026-12-11T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-11-jewellery-holiday-door.mp4",
@@ -156,6 +144,26 @@
    "topic": "Environment Canada special weather statement for Christmas Eve in Toronto (CP24): rain, gusts of 60 to 80 km/h, then a quick drop below freezing. A fleet depot gate that confirms the truck before it moves, wind or freeze",
    "sources": [
     "https://www.cp24.com/local/toronto/2026/12/23/toronto-under-special-weather-statement-with-rain-expected-on-christmas-eve/"
+   ]
+  },
+  {
+   "id": "2026-12-25-boxing-day-eve-counter",
+   "publish_at": "2026-12-25T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-25-boxing-day-eve-counter.mp4",
+   "caption": "Merry Christmas! Boxing Day is tomorrow. Is your counter ready?\nFedEx Canada's 2026 holiday survey (Angus Reid): 31% of Canadian holiday shoppers plan to take part in Boxing Day.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9\u00a2 (12\u00a2 tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nWith hardware + software, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#boxingday #smallbusiness #retail #POS #Toronto #22Automations",
+   "topic": "Christmas Day, Boxing Day tomorrow: 31% of Canadian holiday shoppers plan to join Boxing Day (FedEx Canada / Angus Reid, 2026), so get the counter ready for every way they pay (POS powered by Helcim)",
+   "sources": [
+    "https://www.webwire.com/ViewPressRel.asp?aId=365328"
+   ]
+  },
+  {
+   "id": "2026-12-25-boxing-day-eve-counter",
+   "publish_at": "2026-12-25T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-25-boxing-day-eve-counter.mp4",
+   "caption": "Merry Christmas! Boxing Day is tomorrow. Is your counter ready?\nFedEx Canada's 2026 holiday survey (Angus Reid): 31% of Canadian holiday shoppers plan to take part in Boxing Day.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9\u00a2 (12\u00a2 tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nWith hardware + software, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#boxingday #smallbusiness #retail #POS #Toronto #22Automations",
+   "topic": "Christmas Day, Boxing Day tomorrow: 31% of Canadian holiday shoppers plan to join Boxing Day (FedEx Canada / Angus Reid, 2026), so get the counter ready for every way they pay (POS powered by Helcim)",
+   "sources": [
+    "https://www.webwire.com/ViewPressRel.asp?aId=365328"
    ]
   }
  ]
