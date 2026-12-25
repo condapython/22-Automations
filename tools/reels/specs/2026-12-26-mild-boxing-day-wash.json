@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-26-mild-boxing-day-wash",
+ "product": "rs3",
+ "style": "ad",
+ "accent": "gold",
+ "pill": [
+  "MILD BOXING DAY",
+  "= CAR WASH WEATHER"
+ ],
+ "pill_scenes": 2,
+ "voice": "bm_george",
+ "speed": 1.15,
+ "publish_at": "2026-12-26T16:11:00Z",
+ "topic": "Mild Boxing Day in Toronto (high of 5 C after several days of rain, CP24): car wash weather, so the wash entrance has to confirm every car through heavy foam",
+ "sources": [
+  "https://www.cp24.com/local/toronto/2026/12/25/toronto-sees-flurries-and-chilly-winds-christmas-day/"
+ ],
+ "caption": "Mild Boxing Day after a messy week? That's car wash weather.\nCP24 (Dec 25, 2026): after several days of rain, Toronto warms up to a high of 5°C on Boxing Day. A milder day after a wet week is a good day for a wash.\nIndusEye RS3 checks every car three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at a 34-bay car wash: 99.98% detection under heavy foam, zero false stops.\nBuilt in the GTA, with local parts and engineering support.\nComment WASH and we'll DM you about a 30-day on-site pilot.\n#carwash #carwashbusiness #autodetailing #boxingday #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Mild Boxing Day after a messy week? That's car wash weather.",
+   "warm": true,
+   "camera": "push_in",
+   "gap": 0.25
+  },
+  {
+   "type": "stat",
+   "vo": "C P twenty four says Boxing Day warms to five degrees, after days of rain.",
+   "cap": "CP24 says Boxing Day warms to 5°C, after days of rain.",
+   "big": "5°C",
+   "lines": [
+    "BOXING DAY HIGH",
+    "IN TORONTO"
+   ],
+   "source": "CP24, Dec 25, 2026",
+   "camera": "tilt_down",
+   "gap": 0.25
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "R S 3 checks every car three ways: radar, infrared, H D camera.",
+   "cap": "RS3 checks every car three ways: radar, infrared, HD camera.",
+   "card": {
+    "title": "Wash entrance",
+    "sub": "IndusEye RS3",
+    "icon": "radar"
+   },
+   "steps": [
+    {
+     "label": "Radar",
+     "text": "24 GHz FMCW radar",
+     "icon": "radar"
+    },
+    {
+     "label": "Infrared",
+     "text": "Infrared sensor",
+     "icon": "dot"
+    },
+    {
+     "label": "HD camera",
+     "text": "Car confirmed",
+     "icon": "check"
+    }
+   ],
+   "camera": "pan_right",
+   "gap": 0.25
+  },
+  {
+   "type": "ad_screen",
+   "vo": "At a thirty four bay car wash: ninety nine point nine eight percent detection under heavy foam.",
+   "cap": "At a 34-bay car wash: 99.98% detection under heavy foam.",
+   "warm": true,
+   "screen": {
+    "title": "34-bay car wash",
+    "big": "99.98%",
+    "small": "detection",
+    "rows": [
+     "Under heavy foam",
+     "Zero false stops",
+     "Field result"
+    ],
+    "button": "Confirmed"
+   },
+   "camera": "dutch",
+   "gap": 0.25
+  },
+  {
+   "type": "product",
+   "vo": "It wires into standard relays and P L Cs. Built in the G T A.",
+   "cap": "It wires into standard relays and PLCs. Built in the GTA.",
+   "lines": [
+    "RELAYS + PLCs",
+    "BUILT IN THE GTA"
+   ],
+   "radar": true,
+   "angle": "front",
+   "camera": "handheld",
+   "gap": 0.25
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment wash for a thirty day on-site pilot.",
+   "cap": "Comment WASH for a 30-day on-site pilot.",
+   "checks": [
+    "Radar + IR + HD camera",
+    "99.98% under heavy foam",
+    "Built in the GTA"
+   ],
+   "button": "COMMENT “WASH”",
+   "sub": "30-day on-site pilot",
+   "camera": "tilt_up",
+   "gap": 0.25
+  }
+ ]
+}
