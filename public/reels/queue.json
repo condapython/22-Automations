@@ -2,16 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-12-pos-every-fee-ad",
-   "publish_at": "2026-12-12T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-12-pos-every-fee-ad.mp4",
-   "caption": "Meet the POS that shows you every fee.\nInterac debit from 9\u00a2 a transaction (12\u00a2 tap), credit at interchange-plus, and tap, chip, Apple Pay and Google Pay at the counter. Payments powered by Helcim, set up for GTA shops by 22.Automations.\nComment POS and we'll compare your current statement for free.\n#POS #smallbusiness #Toronto #GTA #retail #22Automations",
-   "topic": "Product-ad style: POS that shows every fee (holiday rush card payments)",
-   "sources": [
-    "https://www.helcim.com/pricing/"
-   ]
-  },
-  {
    "id": "2026-12-13-rainy-sunday-fleet-bay",
    "publish_at": "2026-12-13T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-13-rainy-sunday-fleet-bay.mp4",
@@ -153,6 +143,18 @@
    "topic": "Mild Boxing Day in Toronto (high of 5 C after several days of rain, CP24): car wash weather, so the wash entrance has to confirm every car through heavy foam",
    "sources": [
     "https://www.cp24.com/local/toronto/2026/12/25/toronto-sees-flurries-and-chilly-winds-christmas-day/"
+   ]
+  },
+  {
+   "id": "2026-12-27-shutdown-week-jobsite",
+   "publish_at": "2026-12-27T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-27-shutdown-week-jobsite.mp4",
+   "caption": "Holiday shutdown week. Who's watching your jobsite?\nBetween Christmas and New Year, many GTA sites close for a week or two: the crew is gone, deliveries stop, and equipment, tools and materials sit unattended. Sunday looks chilly and cloudy, with rain showers in the evening (The Weather Network).\nIndusEye RS3 checks your gate three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs, and drives a 1,000 lb mag-lock.\nField result at a fleet depot perimeter gate: zero misfires down to \u221235\u00b0C.\nBuilt in the GTA, with local parts and engineering support.\nComment GATE and we'll DM you about a 30-day on-site pilot.\n#construction #jobsitesecurity #contractors #holidayshutdown #GTA #22Automations",
+   "topic": "Holiday shutdown week: GTA construction sites sit empty between Christmas and New Year, on a chilly Sunday with evening rain (The Weather Network). A jobsite gate that checks what's there before it moves",
+   "sources": [
+    "https://www.torontosecuritycompany.ca/construction-site-holiday-shutdown-security/",
+    "https://www.vbinc.ca/blog-post/construction-site-security-ontario/",
+    "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-27-december"
    ]
   }
  ]

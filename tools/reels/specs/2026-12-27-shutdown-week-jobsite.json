@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-27-shutdown-week-jobsite",
+ "product": "rs3",
+ "accent": "orange",
+ "voice": "af_nicole",
+ "speed": 1.15,
+ "publish_at": "2026-12-27T16:11:00Z",
+ "topic": "Holiday shutdown week: GTA construction sites sit empty between Christmas and New Year, on a chilly Sunday with evening rain (The Weather Network). A jobsite gate that checks what's there before it moves",
+ "sources": [
+  "https://www.torontosecuritycompany.ca/construction-site-holiday-shutdown-security/",
+  "https://www.vbinc.ca/blog-post/construction-site-security-ontario/",
+  "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-27-december"
+ ],
+ "caption": "Holiday shutdown week. Who's watching your jobsite?\nBetween Christmas and New Year, many GTA sites close for a week or two: the crew is gone, deliveries stop, and equipment, tools and materials sit unattended. Sunday looks chilly and cloudy, with rain showers in the evening (The Weather Network).\nIndusEye RS3 checks your gate three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs, and drives a 1,000 lb mag-lock.\nField result at a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA, with local parts and engineering support.\nComment GATE and we'll DM you about a 30-day on-site pilot.\n#construction #jobsitesecurity #contractors #holidayshutdown #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "blueprint",
+   "alert": true,
+   "camera": "push_in",
+   "vo": "Shutdown week. Who's on your site?",
+   "lines": [
+    "SHUTDOWN WEEK.",
+    "WHO'S ON SITE?"
+   ],
+   "accent_line": 2,
+   "gap": 0.12
+  },
+  {
+   "type": "text",
+   "camera": "pan_left",
+   "vo": "Crew's off. The site sits empty.",
+   "lines": [
+    "CREW: OFF.",
+    "SITE: EMPTY."
+   ],
+   "accent_line": 2,
+   "gap": 0.12
+  },
+  {
+   "type": "text",
+   "camera": "tilt_down",
+   "vo": "Chilly Sunday, rain tonight.",
+   "lines": [
+    "CHILLY SUNDAY.",
+    "RAIN TONIGHT."
+   ],
+   "accent_line": 2,
+   "gap": 0.12
+  },
+  {
+   "type": "sensors",
+   "camera": "dutch",
+   "vo": "R S 3 checks with radar, infrared and an H D camera.",
+   "lines": [
+    "3 CHECKS",
+    "AT THE GATE"
+   ],
+   "labels": {
+    "radar": "24 GHz radar",
+    "ir": "Infrared sensor",
+    "camera": "HD camera confirms"
+   },
+   "gap": 0.12
+  },
+  {
+   "type": "product",
+   "angle": "right",
+   "rain": true,
+   "radar": true,
+   "camera": "whip",
+   "vo": "It wires into relays and P L Cs, and drives a thousand pound mag-lock.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK"
+   ],
+   "gap": 0.12,
+   "cap": "It wires into relays and PLCs, and drives a 1,000 lb mag-lock."
+  },
+  {
+   "type": "stat",
+   "camera": "tilt_up",
+   "vo": "Fleet depot gate: zero misfires, down to minus thirty-five.",
+   "big": "−35°C",
+   "lines": [
+    "ZERO MISFIRES"
+   ],
+   "source": "Fleet depot perimeter gate field result",
+   "gap": 0.12
+  },
+  {
+   "type": "cta",
+   "camera": "pull_out",
+   "vo": "Comment gate for a thirty-day pilot.",
+   "word": "GATE",
+   "sub": "for a 30-day on-site pilot",
+   "gap": 0.12
+  }
+ ]
+}
