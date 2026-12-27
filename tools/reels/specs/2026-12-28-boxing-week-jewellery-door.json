@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-28-boxing-week-jewellery-door",
+ "product": "rs3",
+ "style": "ad",
+ "accent": "cyan",
+ "pill": [
+  "BOXING DAY IS NOW",
+  "BOXING WEEK"
+ ],
+ "pill_scenes": 2,
+ "voice": "af_bella",
+ "speed": 1.1,
+ "publish_at": "2026-12-28T16:11:00Z",
+ "topic": "Boxing Day has become Boxing Week: only 20% of Canadians still name Boxing Day their top shopping day (Retail Council of Canada, via CP24/CTV News, Dec 26 2026) and sales stretch across the week, so jewellery stores keep selling all week. Know who's at the entry door",
+ "sources": [
+  "https://www.cp24.com/news/money/2026/12/26/is-canadas-boxing-day-losing-momentum-and-consumers/",
+  "https://time.news/boxing-2026-shoppers-report-quieter-malls-smaller-discounts-across/"
+ ],
+ "caption": "Boxing Day is now Boxing Week. Is your jewellery store door ready?\nCP24 / CTV News (Dec 26, 2026): only 20% of Canadians still name Boxing Day as their top shopping day (Retail Council of Canada). Shoppers now browse early and keep buying through Boxing Week.\nIndusEye RS3 checks the door three ways: 24 GHz radar, an infrared sensor and an HD camera. It drives a 1,000 lb mag-lock and wires into standard relays and PLCs.\nBuilt in the GTA, with local parts and engineering support.\nComment DOOR and we'll DM you about a 30-day on-site pilot.\n#jewellerystore #jewelrystore #boxingweek #retailsecurity #GTAbusiness #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Boxing Day is now Boxing Week. Is your jewellery store door ready?",
+   "warm": true,
+   "camera": "pan_right",
+   "gap": 0.25
+  },
+  {
+   "type": "stat",
+   "vo": "Only twenty percent of Canadians still name Boxing Day their top shopping day. Sales stretch across the week.",
+   "cap": "Only 20% of Canadians still name Boxing Day their top shopping day. Sales stretch across the week.",
+   "big": "20%",
+   "lines": [
+    "NAME BOXING DAY",
+    "THEIR TOP DAY"
+   ],
+   "source": "Retail Council of Canada, via CP24, 2026",
+   "camera": "whip",
+   "gap": 0.25
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "R S 3 checks your entry door three ways: radar, infrared, H D camera.",
+   "cap": "RS3 checks your entry door three ways: radar, infrared, HD camera.",
+   "card": {
+    "title": "Entry door",
+    "sub": "IndusEye RS3",
+    "icon": "radar"
+   },
+   "steps": [
+    {
+     "label": "Radar",
+     "text": "24 GHz FMCW radar",
+     "icon": "radar"
+    },
+    {
+     "label": "Infrared",
+     "text": "Infrared sensor",
+     "icon": "dot"
+    },
+    {
+     "label": "HD camera",
+     "text": "Camera confirms",
+     "icon": "check"
+    }
+   ],
+   "camera": "tilt_up",
+   "gap": 0.25
+  },
+  {
+   "type": "product",
+   "vo": "It drives a one thousand pound mag-lock.",
+   "cap": "It drives a 1,000 lb mag-lock.",
+   "lines": [
+    "1,000 LB",
+    "MAG-LOCK"
+   ],
+   "radar": true,
+   "angle": "low",
+   "camera": "push_in",
+   "gap": 0.25
+  },
+  {
+   "type": "pcb",
+   "vo": "It wires into standard relays and P L Cs. Built in the G T A.",
+   "cap": "It wires into standard relays and PLCs. Built in the GTA.",
+   "lines": [
+    "RELAYS + PLCs",
+    "BUILT IN THE GTA"
+   ],
+   "camera": "pan_left",
+   "gap": 0.25
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment door for a thirty day on-site pilot.",
+   "cap": "Comment DOOR for a 30-day on-site pilot.",
+   "checks": [
+    "Radar + IR + HD camera",
+    "1,000 lb mag-lock",
+    "Built in the GTA"
+   ],
+   "button": "COMMENT “DOOR”",
+   "sub": "30-day on-site pilot",
+   "camera": "handheld",
+   "gap": 0.25
+  }
+ ]
+}
