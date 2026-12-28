@@ -2,17 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-14-rain-to-flurries-wash",
-   "publish_at": "2026-12-14T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-14-rain-to-flurries-wash.mp4",
-   "caption": "Rain today, flurries next. Is your car wash line ready?\nToronto's forecast goes from rain today to a chance of flurries next (Environment Canada). When the salt goes back on the roads, cars come back to your wash.\nIndusEye RS3 confirms every car three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at a 34-bay car wash: 99.98% detection under heavy foam, zero false stops.\nBuilt in the GTA. Comment WASH and we'll DM you about a 30-day on-site pilot.\n#carwash #carwashbusiness #autodetailing #wintercarcare #GTA #22Automations",
-   "topic": "Rain-to-flurries swing in Toronto: car wash entrances that confirm every car through foam and spray",
-   "sources": [
-    "https://weather.gc.ca/en/location/index.html?coords=43.655%2C-79.383",
-    "https://www.netnewsledger.com/2026/12/12/december-12-14-2026-toronto-to-winnipeg-travel-weather-snow-squalls-freezing-drizzle-and-icy-road-risks/"
-   ]
-  },
-  {
    "id": "2026-12-15-listing-door-december",
    "publish_at": "2026-12-15T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-15-listing-door-december.mp4",
@@ -156,6 +145,17 @@
    "sources": [
     "https://www.cp24.com/news/money/2026/12/26/is-canadas-boxing-day-losing-momentum-and-consumers/",
     "https://time.news/boxing-2026-shoppers-report-quieter-malls-smaller-discounts-across/"
+   ]
+  },
+  {
+   "id": "2026-12-29-freeze-thaw-doors",
+   "publish_at": "2026-12-29T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-29-freeze-thaw-doors.mp4",
+   "caption": "Thaw by day, freeze by night. Is your door ready?\nToronto's forecast for Tuesday: about 3°C by day, dropping to −3°C overnight, with flurries possible on New Year's Eve (The Weather Network, 2026). That means slush and frost at every doorway.\nIndusEye RS3 checks three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nField result at a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA, with local parts and engineering support.\nInstall doors? Comment DOOR and we'll DM you the partner details.\n#doorinstaller #automaticdoors #windowsanddoors #freezethaw #GTA #22Automations",
+   "topic": "Freeze-thaw week in Toronto: about 3 C by day and -3 C overnight on Tuesday, flurries possible on New Year's Eve (The Weather Network). Slush and frost at every doorway, for door installers: an RS3 that checks three ways",
+   "sources": [
+    "https://www.theweathernetwork.com/en/city/ca/ontario/toronto/7-days",
+    "https://turkville.ca/en/news/there-is-a-chance-of-light-snow-in-toronto-montreal-and-ottawa-on-new-year-s-eve-while-rain-is-expected-in-vancouver-at-plus-2-degrees"
    ]
   }
  ]

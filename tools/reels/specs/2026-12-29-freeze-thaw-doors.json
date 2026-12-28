@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-29-freeze-thaw-doors",
+ "product": "rs3",
+ "accent": "gold",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "publish_at": "2026-12-29T16:11:00Z",
+ "topic": "Freeze-thaw week in Toronto: about 3 C by day and -3 C overnight on Tuesday, flurries possible on New Year's Eve (The Weather Network). Slush and frost at every doorway, for door installers: an RS3 that checks three ways",
+ "sources": [
+  "https://www.theweathernetwork.com/en/city/ca/ontario/toronto/7-days",
+  "https://turkville.ca/en/news/there-is-a-chance-of-light-snow-in-toronto-montreal-and-ottawa-on-new-year-s-eve-while-rain-is-expected-in-vancouver-at-plus-2-degrees"
+ ],
+ "caption": "Thaw by day, freeze by night. Is your door ready?\nToronto's forecast for Tuesday: about 3°C by day, dropping to −3°C overnight, with flurries possible on New Year's Eve (The Weather Network, 2026). That means slush and frost at every doorway.\nIndusEye RS3 checks three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nField result at a fleet depot perimeter gate: zero misfires down to −35°C.\nBuilt in the GTA, with local parts and engineering support.\nInstall doors? Comment DOOR and we'll DM you the partner details.\n#doorinstaller #automaticdoors #windowsanddoors #freezethaw #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "door",
+   "alert": true,
+   "camera": "pull_out",
+   "vo": "Thaw by day. Freeze by night.",
+   "lines": [
+    "THAW BY DAY.",
+    "FREEZE BY NIGHT."
+   ],
+   "accent_line": 2,
+   "gap": 0.12
+  },
+  {
+   "type": "stat",
+   "camera": "handheld",
+   "vo": "Tuesday in Toronto: about three degrees by day, minus three tonight.",
+   "cap": "Tuesday in Toronto: about 3°C by day, −3°C tonight.",
+   "big": "−3°C",
+   "lines": [
+    "TUESDAY NIGHT",
+    "AFTER A +3°C DAY"
+   ],
+   "source": "The Weather Network forecast, 2026",
+   "gap": 0.12
+  },
+  {
+   "type": "text",
+   "camera": "tilt_up",
+   "vo": "Slush and frost at every doorway.",
+   "lines": [
+    "SLUSH. FROST.",
+    "EVERY DOORWAY."
+   ],
+   "accent_line": 2,
+   "gap": 0.12
+  },
+  {
+   "type": "sensors",
+   "camera": "pan_right",
+   "vo": "R S 3 checks three ways: radar, infrared and an H D camera.",
+   "cap": "RS3 checks three ways: radar, infrared and an HD camera.",
+   "lines": [
+    "3 CHECKS",
+    "AT THE DOOR"
+   ],
+   "labels": {
+    "radar": "24 GHz radar",
+    "ir": "Infrared sensor",
+    "camera": "HD camera confirms"
+   },
+   "gap": 0.12
+  },
+  {
+   "type": "product",
+   "angle": "orbit",
+   "radar": true,
+   "camera": "dutch",
+   "vo": "It wires into standard relays and P L Cs, and drives a thousand pound mag-lock.",
+   "cap": "It wires into standard relays and PLCs, and drives a 1,000 lb mag-lock.",
+   "lines": [
+    "RELAYS + PLCs",
+    "1,000 LB MAG-LOCK"
+   ],
+   "gap": 0.12
+  },
+  {
+   "type": "pcb",
+   "camera": "tilt_down",
+   "vo": "E S P thirty-two S three controller, ten amp relay. Built in the G T A.",
+   "cap": "ESP32-S3 controller, 10A relay. Built in the GTA.",
+   "lines": [
+    "ESP32-S3 + 10A RELAY",
+    "BUILT IN THE GTA"
+   ],
+   "gap": 0.12
+  },
+  {
+   "type": "cta",
+   "camera": "push_in",
+   "vo": "Install doors? Comment, door.",
+   "word": "DOOR",
+   "sub": "and we'll DM you the partner details",
+   "gap": 0.12
+  }
+ ]
+}
