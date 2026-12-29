@@ -2,17 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-15-listing-door-december",
-   "publish_at": "2026-12-15T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-15-listing-door-december.mp4",
-   "caption": "POV: you're selling a GTA home in December.\n22,396 homes were for sale across the GTA in November (TRREB via CP24, 2026). Showings, lockboxes, quiet nights: do you know who's at the door?\nIndusEye RS3 checks the entry door with 24 GHz radar, an infrared sensor and an HD camera, and drives a 1,000 lb mag-lock. It wires into standard relays and PLCs.\nBuilt in the GTA, with local parts and engineering support.\nComment SECURE and we'll DM you about a 30-day on-site pilot.\n#realtor #realestate #torontorealestate #homesecurity #GTA #22Automations",
-   "topic": "Realtors: 22,396 GTA homes for sale in a slow December market, know who's at the listing's door",
-   "sources": [
-    "https://www.cp24.com/local/toronto/2026/12/03/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027/",
-    "https://www.bnnbloomberg.ca/press-releases/2026/12/03/trreb-consumer-confidence-remains-key-factor-in-november-gta-real-estate-market/"
-   ]
-  },
-  {
    "id": "2026-12-16-windy-day-doors",
    "publish_at": "2026-12-16T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-16-windy-day-doors.mp4",
@@ -156,6 +145,26 @@
    "sources": [
     "https://www.theweathernetwork.com/en/city/ca/ontario/toronto/7-days",
     "https://turkville.ca/en/news/there-is-a-chance-of-light-snow-in-toronto-montreal-and-ottawa-on-new-year-s-eve-while-rain-is-expected-in-vancouver-at-plus-2-degrees"
+   ]
+  },
+  {
+   "id": "2026-12-30-counter-top-nine",
+   "publish_at": "2026-12-30T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-30-counter-top-nine.mp4",
+   "caption": "Everyone's posting their 2026 Top Nine. Here's your counter's, for 2027.\n1-4: tap, chip, Apple Pay and Google Pay. 5: crypto. 6-7: Interac debit from 9¢ (12¢ tap). 8: credit at interchange-plus, with payments powered by Helcim. 9: with hardware + software, 1 year of hardware replacement + software support.\nHardware is $1,199 one-time; software is $599 one-time or $49.92/month for 12 months. It's a POS from an Ontario team that also takes crypto.\nComment POS and we'll DM you the details.\n#topnine #smallbusiness #retail #POS #Toronto #22Automations",
+   "topic": "Year-end 'Top Nine' recap trend is back on Instagram (Digital Camera World, Dec 19 2026): a Top Nine for your counter, nine things the POS brings into 2027 (POS powered by Helcim)",
+   "sources": [
+    "https://www.digitalcameraworld.com/tech/social-media/miss-instagrams-viral-top-nine-trend-its-back-these-apps-gather-your-top-photos-and-videos-of-2026"
+   ]
+  },
+  {
+   "id": "2026-12-30-counter-top-nine",
+   "publish_at": "2026-12-30T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-30-counter-top-nine.mp4",
+   "caption": "Everyone's posting their 2026 Top Nine. Here's your counter's, for 2027.\n1-4: tap, chip, Apple Pay and Google Pay. 5: crypto. 6-7: Interac debit from 9¢ (12¢ tap). 8: credit at interchange-plus, with payments powered by Helcim. 9: with hardware + software, 1 year of hardware replacement + software support.\nHardware is $1,199 one-time; software is $599 one-time or $49.92/month for 12 months. It's a POS from an Ontario team that also takes crypto.\nComment POS and we'll DM you the details.\n#topnine #smallbusiness #retail #POS #Toronto #22Automations",
+   "topic": "Year-end 'Top Nine' recap trend is back on Instagram (Digital Camera World, Dec 19 2026): a Top Nine for your counter, nine things the POS brings into 2027 (POS powered by Helcim)",
+   "sources": [
+    "https://www.digitalcameraworld.com/tech/social-media/miss-instagrams-viral-top-nine-trend-its-back-these-apps-gather-your-top-photos-and-videos-of-2026"
    ]
   }
  ]

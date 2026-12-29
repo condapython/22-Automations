@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-30-counter-top-nine",
+ "product": "pos",
+ "style": "ad",
+ "accent": "green",
+ "pill": [
+  "EVERYONE'S POSTING",
+  "THEIR 2026 TOP NINE"
+ ],
+ "pill_scenes": 2,
+ "voice": "af_heart",
+ "speed": 1.12,
+ "publish_at": "2026-12-30T16:11:00Z",
+ "topic": "Year-end 'Top Nine' recap trend is back on Instagram (Digital Camera World, Dec 19 2026): a Top Nine for your counter, nine things the POS brings into 2027 (POS powered by Helcim)",
+ "sources": [
+  "https://www.digitalcameraworld.com/tech/social-media/miss-instagrams-viral-top-nine-trend-its-back-these-apps-gather-your-top-photos-and-videos-of-2026"
+ ],
+ "caption": "Everyone's posting their 2026 Top Nine. Here's your counter's, for 2027.\n1-4: tap, chip, Apple Pay and Google Pay. 5: crypto. 6-7: Interac debit from 9¢ (12¢ tap). 8: credit at interchange-plus, with payments powered by Helcim. 9: with hardware + software, 1 year of hardware replacement + software support.\nHardware is $1,199 one-time; software is $599 one-time or $49.92/month for 12 months. It's a POS from an Ontario team that also takes crypto.\nComment POS and we'll DM you the details.\n#topnine #smallbusiness #retail #POS #Toronto #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Everyone's posting their twenty twenty-six Top Nine. Here's your counter's.",
+   "cap": "Everyone's posting their 2026 Top Nine. Here's your counter's.",
+   "warm": true,
+   "camera": "pan_right"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "Tap, chip, Apple Pay, Google Pay, and crypto.",
+   "camera": "tilt_up",
+   "screen": {
+    "title": "Top Nine",
+    "big": "9",
+    "small": "for 2027",
+    "rows": [
+     "Tap · Chip",
+     "Apple Pay",
+     "Google Pay",
+     "Crypto"
+    ],
+    "button": "Approved"
+   }
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "Debit from nine cents, twelve on tap, and credit at interchange plus.",
+   "cap": "Debit from 9¢, 12¢ on tap, and credit at interchange-plus.",
+   "camera": "dutch",
+   "card": {
+    "title": "Top Nine, 2027",
+    "sub": "Payments powered by Helcim",
+    "icon": "card"
+   },
+   "steps": [
+    {
+     "label": "#1-4",
+     "text": "Tap · chip · Apple Pay · Google Pay",
+     "icon": "card"
+    },
+    {
+     "label": "#5",
+     "text": "Crypto checkout",
+     "icon": "dot"
+    },
+    {
+     "label": "#6-7",
+     "text": "Interac debit from 9¢ · 12¢ tap",
+     "icon": "check"
+    },
+    {
+     "label": "#8",
+     "text": "Credit at interchange-plus",
+     "icon": "check"
+    }
+   ]
+  },
+  {
+   "type": "ad_screen",
+   "vo": "Hardware is eleven ninety-nine, one time. Software, five ninety-nine, or forty-nine ninety-two a month for twelve months.",
+   "cap": "Hardware is $1,199 one-time. Software: $599, or $49.92 a month for 12 months.",
+   "camera": "push_in",
+   "screen": {
+    "title": "Hardware",
+    "big": "$1,199",
+    "small": "one-time",
+    "rows": [
+     "Software $599",
+     "or $49.92/mo × 12",
+     "Powered by Helcim"
+    ],
+    "button": "Approved"
+   }
+  },
+  {
+   "type": "ad_product",
+   "vo": "And number nine: with hardware and software, one year of hardware replacement and software support.",
+   "cap": "And #9: with hardware + software, 1 year of hardware replacement + software support.",
+   "ok": true,
+   "warm": true,
+   "camera": "handheld"
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment P O S, and we'll D M you the details.",
+   "cap": "Comment POS, and we'll DM you the details.",
+   "camera": "tilt_down",
+   "checks": [
+    "Your 2027 Top Nine.",
+    "Powered by Helcim."
+   ],
+   "button": "COMMENT “POS”",
+   "sub": "We'll DM you the details"
+  }
+ ]
+}
