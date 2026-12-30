@@ -2,16 +2,6 @@
  "paused": false,
  "items": [
   {
-   "id": "2026-12-16-windy-day-doors",
-   "publish_at": "2026-12-16T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-16-windy-day-doors.mp4",
-   "caption": "Windy day. Is your automatic door opening for nobody?\nToronto's forecast: gusts up to 46 km/h today (The Weather Network, 2026). Blowing leaves and debris can fool a basic motion sensor, and the cold walks right in.\nIndusEye RS3 checks three ways: 24 GHz radar for motion, an infrared sensor for body heat, and an HD camera to confirm. It wires into standard relays and PLCs and drives a 1,000 lb mag-lock.\nBuilt in the GTA, with local parts and engineering support.\nInstall doors? Comment PARTNER and we'll DM you the details.\n#doorinstaller #automaticdoors #windowsanddoors #contractors #GTA #22Automations",
-   "topic": "Windy day in Toronto (gusts to 46 km/h): automatic doors that confirm a person before they open, for door installers",
-   "sources": [
-    "https://www.theweathernetwork.com/en/news/weather/local-forecasts/toronto-on-weather-forecast-16-december"
-   ]
-  },
-  {
    "id": "2026-12-17-flurries-shop-local",
    "publish_at": "2026-12-17T16:11:00Z",
    "video_url": "https://22automations.com/reels/2026-12-17-flurries-shop-local.mp4",
@@ -158,13 +148,23 @@
    ]
   },
   {
-   "id": "2026-12-30-counter-top-nine",
-   "publish_at": "2026-12-30T16:11:00Z",
-   "video_url": "https://22automations.com/reels/2026-12-30-counter-top-nine.mp4",
-   "caption": "Everyone's posting their 2026 Top Nine. Here's your counter's, for 2027.\n1-4: tap, chip, Apple Pay and Google Pay. 5: crypto. 6-7: Interac debit from 9¢ (12¢ tap). 8: credit at interchange-plus, with payments powered by Helcim. 9: with hardware + software, 1 year of hardware replacement + software support.\nHardware is $1,199 one-time; software is $599 one-time or $49.92/month for 12 months. It's a POS from an Ontario team that also takes crypto.\nComment POS and we'll DM you the details.\n#topnine #smallbusiness #retail #POS #Toronto #22Automations",
-   "topic": "Year-end 'Top Nine' recap trend is back on Instagram (Digital Camera World, Dec 19 2026): a Top Nine for your counter, nine things the POS brings into 2027 (POS powered by Helcim)",
+   "id": "2026-12-31-leave-it-2026-dock",
+   "publish_at": "2026-12-31T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-31-leave-it-2026-dock.mp4",
+   "caption": "Leaving it in 2026: guessing what's at the dock door.\nIt's the week for \"things I'm leaving behind in 2026\" reels. Here's one for warehouse and logistics docks.\nIndusEye RS3 confirms the truck at your dock door three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at an 18-bay logistics site: 4.2 min faster.\nBuilt in the GTA, with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #newyear #GTA #22Automations",
+   "topic": "New Year's Eve 'Things I'm leaving behind in 2026' reel format (Mean CEO Reels trends, updated Dec 29 2026): a loading dock leaves guesswork in 2026, with a dock door that confirms the truck three ways",
    "sources": [
-    "https://www.digitalcameraworld.com/tech/social-media/miss-instagrams-viral-top-nine-trend-its-back-these-apps-gather-your-top-photos-and-videos-of-2026"
+    "https://blog.mean.ceo/instagram-reels-trends-december-2026/"
+   ]
+  },
+  {
+   "id": "2026-12-31-leave-it-2026-dock",
+   "publish_at": "2026-12-31T16:11:00Z",
+   "video_url": "https://22automations.com/reels/2026-12-31-leave-it-2026-dock.mp4",
+   "caption": "Leaving it in 2026: guessing what's at the dock door.\nIt's the week for \"things I'm leaving behind in 2026\" reels. Here's one for warehouse and logistics docks.\nIndusEye RS3 confirms the truck at your dock door three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at an 18-bay logistics site: 4.2 min faster.\nBuilt in the GTA, with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #newyear #GTA #22Automations",
+   "topic": "New Year's Eve 'Things I'm leaving behind in 2026' reel format (Mean CEO Reels trends, updated Dec 29 2026): a loading dock leaves guesswork in 2026, with a dock door that confirms the truck three ways",
+   "sources": [
+    "https://blog.mean.ceo/instagram-reels-trends-december-2026/"
    ]
   }
  ]

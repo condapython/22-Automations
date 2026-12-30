@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-31-leave-it-2026-dock",
+ "product": "rs3",
+ "accent": "cyan",
+ "voice": "am_fenrir",
+ "speed": 1.1,
+ "publish_at": "2026-12-31T16:11:00Z",
+ "topic": "New Year's Eve 'Things I'm leaving behind in 2026' reel format (Mean CEO Reels trends, updated Dec 29 2026): a loading dock leaves guesswork in 2026, with a dock door that confirms the truck three ways",
+ "sources": [
+  "https://blog.mean.ceo/instagram-reels-trends-december-2026/"
+ ],
+ "caption": "Leaving it in 2026: guessing what's at the dock door.\nIt's the week for \"things I'm leaving behind in 2026\" reels. Here's one for warehouse and logistics docks.\nIndusEye RS3 confirms the truck at your dock door three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at an 18-bay logistics site: 4.2 min faster.\nBuilt in the GTA, with local parts and engineering support.\nComment PILOT and we'll DM you about a 30-day on-site pilot.\n#logistics #warehouse #loadingdock #newyear #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "grid",
+   "alert": true,
+   "camera": "pan_left",
+   "vo": "Things my loading dock is leaving behind in twenty twenty-six.",
+   "lines": [
+    "LEAVING IT",
+    "IN 2026:",
+    "GUESSWORK"
+   ],
+   "accent_line": 3,
+   "gap": 0.2
+  },
+  {
+   "type": "text",
+   "camera": "tilt_up",
+   "vo": "Number one: guessing what's at the dock door.",
+   "lines": [
+    "NO. 1:",
+    "IS IT A TRUCK?",
+    "NO IDEA."
+   ],
+   "accent_line": 3,
+   "gap": 0.2
+  },
+  {
+   "type": "sensors",
+   "camera": "push_in",
+   "vo": "In twenty twenty-seven, R S 3 checks three ways: radar, infrared, and an H D camera.",
+   "lines": [
+    "2027:",
+    "3 CHECKS"
+   ],
+   "labels": {
+    "radar": "24 GHz radar",
+    "ir": "Senses heat",
+    "camera": "HD camera confirms"
+   },
+   "gap": 0.2
+  },
+  {
+   "type": "truck",
+   "camera": "handheld",
+   "vo": "Truck confirmed first. Then it moves.",
+   "lines": [
+    "TRUCK?",
+    "CONFIRMED."
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "stat",
+   "camera": "whip",
+   "vo": "At an eighteen-bay logistics site: four point two minutes faster.",
+   "big": "4.2 MIN",
+   "lines": [
+    "FASTER"
+   ],
+   "source": "18-bay logistics site field result",
+   "gap": 0.2
+  },
+  {
+   "type": "product",
+   "angle": "closeup",
+   "radar": true,
+   "camera": "dutch",
+   "vo": "It wires into standard relays and P L Cs.",
+   "lines": [
+    "RELAYS + PLCs",
+    "WIRED IN"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "pcb",
+   "camera": "pull_out",
+   "vo": "Built in the G T A, with local parts and engineering support.",
+   "lines": [
+    "BUILT IN",
+    "THE GTA"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "cta",
+   "camera": "tilt_down",
+   "vo": "Comment, pilot, for a thirty-day on-site pilot.",
+   "word": "PILOT",
+   "sub": "for a 30-day on-site pilot",
+   "gap": 0.2
+  }
+ ]
+}
