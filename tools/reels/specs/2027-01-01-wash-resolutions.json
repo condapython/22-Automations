@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-01-wash-resolutions",
+ "product": "rs3",
+ "accent": "orange",
+ "voice": "bm_george",
+ "speed": 1.15,
+ "publish_at": "2027-01-01T16:11:00Z",
+ "topic": "New Year's Day 'tongue-in-cheek resolution' format (New Engen's New Year 2027 TikTok & Instagram trends): a car wash's 2027 resolutions, starting with no more guessing what's in the foam at the entrance",
+ "sources": [
+  "https://newengen.com/insights/new-years-tiktok-instagram-trends/"
+ ],
+ "caption": "My car wash's 2027 resolutions: stop guessing what's in the foam.\nResolution posts are everywhere this week. Here's a tongue-in-cheek one for car washes and detailers.\nIndusEye RS3 checks every car three ways: 24 GHz radar, an infrared sensor and an HD camera. It wires into standard relays and PLCs.\nField result at a 34-bay car wash: 99.98% detection under heavy foam, zero false stops.\nBuilt in the GTA, with local parts and engineering support.\nComment WASH and we'll DM you about a 30-day on-site pilot.\n#carwash #carwashbusiness #autodetailing #newyear #GTA #22Automations",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "rain",
+   "camera": "tilt_down",
+   "vo": "My car wash's resolutions for twenty twenty-seven.",
+   "lines": [
+    "MY CAR WASH'S",
+    "2027",
+    "RESOLUTIONS"
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "text",
+   "alert": true,
+   "camera": "whip",
+   "vo": "Resolution one: stop guessing what's in the foam.",
+   "lines": [
+    "NO. 1:",
+    "STOP GUESSING",
+    "IN THE FOAM"
+   ],
+   "accent_line": 2,
+   "gap": 0.2
+  },
+  {
+   "type": "sensors",
+   "camera": "pan_right",
+   "vo": "R S 3 checks three ways: radar, infrared, H D camera.",
+   "lines": [
+    "3 CHECKS",
+    "PER CAR"
+   ],
+   "labels": {
+    "radar": "24 GHz radar",
+    "ir": "Infrared sensor",
+    "camera": "HD camera"
+   },
+   "gap": 0.2
+  },
+  {
+   "type": "product",
+   "angle": "low",
+   "rain": true,
+   "radar": true,
+   "camera": "push_in",
+   "vo": "Resolution two: check the car, not just the spray.",
+   "lines": [
+    "NO. 2:",
+    "CHECK THE CAR"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "stat",
+   "camera": "handheld",
+   "vo": "At a thirty-four bay car wash: ninety-nine point nine eight percent detection under heavy foam.",
+   "big": "99.98%",
+   "lines": [
+    "DETECTION",
+    "UNDER HEAVY FOAM"
+   ],
+   "source": "34-bay car wash field result",
+   "gap": 0.2
+  },
+  {
+   "type": "pcb",
+   "camera": "pull_out",
+   "vo": "It wires into standard relays and P L Cs, built in the G T A.",
+   "lines": [
+    "RELAYS + PLCs",
+    "BUILT IN GTA"
+   ],
+   "gap": 0.2
+  },
+  {
+   "type": "cta",
+   "camera": "tilt_up",
+   "vo": "Comment, wash, for a thirty-day on-site pilot.",
+   "word": "WASH",
+   "sub": "for a 30-day on-site pilot",
+   "gap": 0.2
+  }
+ ]
+}
