@@ -1,0 +1,97 @@
+{
+ "id": "2027-01-02-mindful-2027-fees",
+ "product": "pos",
+ "style": "ad",
+ "accent": "green",
+ "pill": [
+  "YOUR CUSTOMERS ARE",
+  "WATCHING EVERY DOLLAR"
+ ],
+ "pill_scenes": 2,
+ "voice": "af_nicole",
+ "speed": 1.15,
+ "publish_at": "2027-01-02T16:11:00Z",
+ "topic": "New-year money mindset: 71% of Canadians want to spend less and be more mindful of purchases in 2027 (NerdWallet Canada / Angus Reid, Dec 2026). If customers are watching every dollar, shops should watch their card fees too (POS powered by Helcim)",
+ "sources": [
+  "https://www.wealthprofessional.ca/news/industry-news/canadians-want-better-finances-in-2027-but-sales-are-making-it-harder/394257"
+ ],
+ "caption": "Your customers are watching every dollar in 2027. Are you watching your fees?\nNerdWallet Canada / Angus Reid (Dec 2026): 71% of Canadians want to spend less and be more mindful of their purchases.\nOur POS takes tap, chip, Apple Pay and Google Pay, with payments powered by Helcim: Interac debit from 9¢ (12¢ tap) and credit at interchange-plus. It's a POS from an Ontario team that also takes crypto.\nWith hardware + software, you get 1 year of hardware replacement + software support.\nComment POS and we'll DM you the details.\n#smallbusiness #retail #POS #newyear #Toronto #22Automations",
+ "scenes": [
+  {
+   "type": "ad_product",
+   "vo": "Your customers are watching every dollar in twenty twenty-seven.",
+   "cap": "Your customers are watching every dollar in 2027.",
+   "warm": true,
+   "camera": "pull_out"
+  },
+  {
+   "type": "stat",
+   "camera": "whip",
+   "vo": "Seventy-one percent of Canadians want to spend less and be more mindful.",
+   "cap": "71% of Canadians want to spend less and be more mindful.",
+   "big": "71%",
+   "lines": [
+    "WANT TO SPEND LESS",
+    "& BE MORE MINDFUL"
+   ],
+   "source": "NerdWallet Canada / Angus Reid, 2026"
+  },
+  {
+   "type": "ad_screen",
+   "vo": "So watch your fees too. Debit from nine cents, twelve on tap.",
+   "cap": "So watch your fees too. Debit from 9¢, 12¢ on tap.",
+   "camera": "tilt_down",
+   "screen": {
+    "title": "Interac debit",
+    "big": "9¢",
+    "small": "from 9¢ · 12¢ tap",
+    "rows": [
+     "Credit cards:",
+     "interchange-plus",
+     "Powered by Helcim"
+    ],
+    "button": "Approved"
+   }
+  },
+  {
+   "type": "ad_timeline",
+   "vo": "Credit at interchange plus. Tap, chip, Apple Pay, Google Pay, or crypto.",
+   "cap": "Credit at interchange-plus. Tap, chip, Apple Pay, Google Pay, or crypto.",
+   "camera": "pan_left",
+   "card": {
+    "title": "Mindful checkout",
+    "sub": "Payments powered by Helcim",
+    "icon": "card"
+   },
+   "steps": [
+    {
+     "label": "Customer pays",
+     "text": "Tap · chip · Apple Pay · Google Pay",
+     "icon": "check"
+    },
+    {
+     "label": "Credit cards",
+     "text": "Interchange-plus pricing",
+     "icon": "card"
+    },
+    {
+     "label": "Want crypto?",
+     "text": "Our own crypto checkout",
+     "icon": "dot"
+    }
+   ]
+  },
+  {
+   "type": "ad_checks",
+   "vo": "Comment P O S, and we'll D M you the details.",
+   "cap": "Comment POS, and we'll DM you the details.",
+   "camera": "handheld",
+   "checks": [
+    "Every dollar counts.",
+    "Powered by Helcim."
+   ],
+   "button": "COMMENT “POS”",
+   "sub": "We'll DM you the details"
+  }
+ ]
+}
